@@ -1,0 +1,994 @@
+{
+  "date": "2026-11-30",
+  "readMinutes": 5,
+  "news": [
+    {
+      "id": "galaxy-m7-yuanhang-launch",
+      "brand": "吉利银河",
+      "category": "新车上市",
+      "title": "银河 M7 远航家新增两款 251 公里版本",
+      "eventDate": "2026-11-30",
+      "facts": "两款新增版本于 30 日上市，限时指导价分别为 11.98 万元和 12.98 万元，CLTC 纯电续航为 251 公里。 领航 Pro 和探索+ Pro 的官方指导价分别为 12.98 万和 13.98 万元。两款车都换用 30.71 kWh 电池，电机最大功率提升至 185 kW。此前 225 公里版已在售，此次增加的是两个版型。首销权益同时约束下定和提车时间，须在 12 月 31 日（含）前完成。",
+      "topics": [
+        "上市权益"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "label": "查看原文及发布资料",
+          "url": "https://m.ithome.com/html/1034313.htm",
+          "supports": "事件内容与时间",
+          "publishedOn": "2026-11-30"
+        },
+        {
+          "id": "terms",
+          "name": "汽车简报AuuToo",
+          "label": "查看首销权益说明",
+          "url": "https://kandian.sina.cn/article_6508338068_183ed5b9400101m3wu.html",
+          "supports": "限时权益条件",
+          "publishedOn": "2026-11-30"
+        },
+        {
+          "id": "upgrade",
+          "name": "汽车之家",
+          "label": "查看新增版本动力与配置",
+          "url": "https://www.autohome.com.cn/news/202611/1318760.html",
+          "supports": "电池容量、电机功率与版本变化",
+          "publishedOn": "2026-11-30"
+        },
+        {
+          "id": "teaser",
+          "name": "汽车之家",
+          "label": "阅读 28 日官图预告",
+          "url": "https://www.autohome.com.cn/news/202611/1318722.html",
+          "supports": "上市前已公开的信息",
+          "publishedOn": "2026-11-28"
+        },
+        {
+          "id": "owner",
+          "name": "永西镇 · 汽车之家口碑",
+          "label": "阅读星舰版车主记录",
+          "url": "https://k.autohome.com.cn/detail/view_01m4djz1j76mwk6css6mr00000.html",
+          "supports": "前序版本车主自述的充电频率",
+          "publishedOn": "2026-10-08"
+        }
+      ],
+      "summarySources": [
+        "source",
+        "upgrade",
+        "terms"
+      ],
+      "sections": [
+        {
+          "title": "同样是 251 公里，买家怎样理解一万元差价？",
+          "paragraphs": [
+            "续航海报解释了新旧版本的差异。面对两款新车，消费者还有第二个选择：哪个版本提供高速领航和泊车辅助？后续可以对照官网选配页、门店展签和试驾讲解，看三处是否都写明对应版型和功能的适用条件。"
+          ],
+          "sources": [
+            "source",
+            "upgrade"
+          ]
+        },
+        {
+          "title": "多出的 26 公里，能让车主少充一次电吗？",
+          "paragraphs": [
+            "一位太原的 225 公里版车主记录，日常上下班约 30 公里，有家充时约五六天补一次电。跟踪新版本时，可以找路线、气温和充电条件相近的车主，比较两次充电之间实际走了多少天。上市参数本身还不足以回答这个问题。"
+          ],
+          "sources": [
+            "owner",
+            "source"
+          ]
+        },
+        {
+          "title": "接近首销截止日时，买家能否提前判断自己有无资格？",
+          "paragraphs": [
+            "首销说明把大定和提车都纳入截止条件。对于年底订车的人，关键在于报价时能否知道预计交付日，以及排期变化后权益如何处理。后续可用带日期的门店书面报价与公开交付说明核对。"
+          ],
+          "sources": [
+            "terms"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/galaxy-m7-launch-preview.jpg",
+          "width": 1080,
+          "height": 608,
+          "alt": "吉利银河发布资料配图",
+          "caption": "吉利银河发布资料配图",
+          "credit": "IT之家",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/93355b99-4b19-4f91-8d29-93d25f5857c7.jpg",
+          "label": "查看完整长图",
+          "openFullImage": true
+        },
+        {
+          "image": "assets/media/galaxy-m7-yuanhang-launch-1.jpg",
+          "width": 1100,
+          "height": 622,
+          "alt": "吉利银河发布资料配图",
+          "caption": "吉利银河发布资料配图",
+          "credit": "IT之家",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/4/3db03911-341c-41a5-8f10-cb3cc3d3e28d.png?x-bce-process=image/auto-orient,o_1",
+          "label": "查看原始物料"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "conclusion": "市场反馈｜报道用通勤解释续航升级，也用车色呈现新旧版本的外观差异。",
+            "focus": "以下为媒体及汽车内容账号的报道角度。",
+            "entries": [
+              {
+                "author": "汽车简报AuuToo",
+                "platform": "新浪看点",
+                "date": "2026-11-30",
+                "quote": "充分覆盖城市通勤",
+                "url": "https://kandian.sina.cn/article_6508338068_183ed5b9400101m3wu.html"
+              },
+              {
+                "author": "答答买车",
+                "platform": "新浪看点",
+                "date": "2026-11-30",
+                "quote": "四个版本的纯电续航均为225km",
+                "url": "https://kandian.sina.cn/article_6569466249_18792198900102bi6e.html"
+              },
+              {
+                "author": "易车",
+                "platform": "新浪看点",
+                "date": "2026-11-30",
+                "quote": "新车延续现款车型设计，新增专属紫色车漆。",
+                "url": "https://kandian.sina.cn/article_1912222221_71fa320d04001sr9o.html"
+              }
+            ],
+            "detailConclusion": "市场反馈｜通勤是报道解释续航升级的主要场景。涉及两款新车如何选时，轮圈、辅助驾驶和座舱配置比共同的续航数字更有区分度。",
+            "detailEntries": [
+              {
+                "author": "郭辰",
+                "platform": "汽车之家",
+                "date": "2026-11-30",
+                "url": "https://www.autohome.com.cn/news/202611/1318760.html",
+                "text": "把两档轮圈尺寸和辅助驾驶配置分开列出，方便读者对照版本。"
+              },
+              {
+                "author": "霜月",
+                "platform": "快科技",
+                "date": "2026-11-30",
+                "url": "https://news.mydrivers.com/1/1169/1169555.htm",
+                "text": "以高速领航、泊车辅助和抬头显示说明高配版在驾驶场景中的变化。"
+              },
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "date": "2026-11-30",
+                "url": "https://m.ithome.com/html/1034313.htm",
+                "text": "并列列出两款新车的限时指导价和相同的 CLTC 纯电续航，方便比较入手门槛。"
+              }
+            ]
+          },
+          {
+            "conclusion": "用户反馈｜225 公里在售版车主更常用每天的通勤路线、充电条件和全家出游的行李解释购车选择。",
+            "focus": "以下为 225 公里版车主自述，供理解家庭用车需求。251 公里新增版本的实际续航与充电频率仍待跟踪。",
+            "entries": [
+              {
+                "author": "天门阁",
+                "date": "2026-11-04",
+                "platform": "汽车之家口碑",
+                "url": "https://k.autohome.com.cn/detail/view_01m6jep1rw6mwkachq70s00000.html",
+                "text": "家中车位可以安装充电桩，晚上补电降低了日常开支。"
+              },
+              {
+                "author": "给您嘻嘻嘻",
+                "date": "2026-11-04",
+                "platform": "汽车之家口碑",
+                "url": "https://k.autohome.com.cn/detail/view_01m6jqq8zh6mwkachr74r00000.html",
+                "text": "上下班主要用电，但一家人跑远路时，希望后排靠背能再向后调。"
+              },
+              {
+                "author": "三餐四季美美哒",
+                "date": "2026-11-04",
+                "platform": "汽车之家口碑",
+                "url": "https://k.autohome.com.cn/detail/view_01m6jn58wc6mwkachr6mt00000.html",
+                "text": "把纯电里程、车内空间以及家庭常用配置放在一起考虑。"
+              },
+              {
+                "author": "袁玉山",
+                "date": "2026-09-07",
+                "platform": "汽车之家口碑",
+                "url": "https://k.autohome.com.cn/detail/view_01m1xw0nwt6mwk2d9q70r00000.html",
+                "text": "带两个孩子出行时，滑板车和玩具会挤占放大件行李的位置。"
+              },
+              {
+                "author": "你冤枉我",
+                "date": "2026-10-09",
+                "platform": "汽车之家口碑",
+                "url": "https://k.autohome.com.cn/detail/view_01m4g3eyz26mwk6d1n6ctg0000.html",
+                "text": "认为前后排都能留出足够空间，乘坐时较少感到拥挤。"
+              },
+              {
+                "author": "超长蛋挞",
+                "date": "2026-09-22",
+                "platform": "汽车之家口碑",
+                "url": "https://k.autohome.com.cn/detail/view_01m33rk6pc6mwk4d1n6mv00000.html",
+                "text": "选车时比较了同价位车型，对 M7 的空间和配置组合评价较高。"
+              }
+            ],
+            "detailConclusion": "用户反馈｜前序版本车主把续航换算成几天充一次电。家庭出行还要考虑后排坐得久不久、童车和行李能否一起装下。",
+            "detailEntries": [
+              {
+                "author": "神仙下凡问土地",
+                "platform": "汽车之家口碑",
+                "date": "2026-09-12",
+                "url": "https://k.autohome.com.cn/detail/view_01m2acg3vn6mwk2e1n6rw00000.html",
+                "text": "看重混动出行的安心感，也把车内空间列为满意之处。"
+              },
+              {
+                "author": "小心翼翼的活",
+                "platform": "汽车之家口碑",
+                "date": "2026-09-10",
+                "url": "https://k.autohome.com.cn/detail/view_01m24wbe266mwk2dsh6ww00000.html",
+                "text": "买车主要供伴侣日常代步和接送孩子。"
+              },
+              {
+                "author": "一百的油一格不能掉",
+                "platform": "汽车之家口碑",
+                "date": "2026-09-26",
+                "url": "https://k.autohome.com.cn/detail/view_01m3e4mrc86mwk4dsm74v00000.html",
+                "text": "从两个孩子一起出行的需要评价 M7，认为空间适合自己的家庭。"
+              },
+              {
+                "author": "永西镇",
+                "platform": "汽车之家口碑",
+                "date": "2026-10-08",
+                "url": "https://k.autohome.com.cn/detail/view_01m4djz1j76mwk6css6mr00000.html",
+                "text": "上下班一天约 30 公里，有家充时五六天补一次电。全家远行时，希望后排靠背能调角度。"
+              }
+            ]
+          }
+        ]
+      },
+      "detailIntro": [
+        "11 月 28 日，吉利银河公布 M7 远航家新增版本的官图，并预告 30 日上市。30 日的上市资料补全了价格和版本：251 公里领航 Pro 指导价 12.98 万元，限时指导价 11.98 万元；251 公里探索+ Pro 指导价 13.98 万元，限时指导价 12.98 万元。首销权益要求购买者在 12 月 31 日（含）前完成大定并提车。",
+        "此前在售版本的 CLTC 纯电续航为 225 公里。新增的两个版本均配备 30.71 kWh 电池，电机最大功率为 185 kW，同一测试口径下续航增加 26 公里。两款新车之间的一万元差价体现在配置上。领航 Pro 配 19 英寸轮圈，探索+ Pro 配 20 英寸轮圈，并提供千里浩瀚 H3 辅助驾驶系统。"
+      ]
+    },
+    {
+      "id": "xpeng-vla3-tech-day-recap",
+      "brand": "小鹏",
+      "category": "技术传播",
+      "title": "小鹏官网详解图灵架构的海外验证与车端应用",
+      "eventDate": "2026-11-30",
+      "facts": "小鹏 11 月 30 日刊发技术详解，梳理第二代 VLA 在德国、荷兰、法国的道路验证，以及巴黎门店在 11 月向公众开放试驾的进展。 这份材料回顾了 11 月 25 日广州科技日公布的图灵具身智能架构。小鹏把模型规划、实时动作与硬件控制放在同一套架构下解释，汽车和人形机器人是两种应用。汽车端的海外验证自 7 月起陆续进行，11 月才增加巴黎门店的公众体验环节。",
+      "topics": [
+        "技术传播"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "小鹏官网",
+          "label": "查看原文及发布资料",
+          "url": "https://www.xiaopeng.com/news/company_news/5628.html",
+          "supports": "事件内容与时间",
+          "publishedOn": "2026-11-30"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "从海外道路测试到门店公开试驾",
+          "paragraphs": [
+            "官网详解列出德国、荷兰、法国的道路测试，并提到巴黎门店 11 月开展公开试驾。门店试驾说明体验入口已出现，实际覆盖范围与交付进度仍需后续资料。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/xpeng-vla3-tech-day-recap-0.jpg",
+          "width": 1100,
+          "height": 305,
+          "alt": "小鹏发布资料配图",
+          "caption": "小鹏发布资料配图",
+          "credit": "小鹏官网",
+          "url": "https://xps01.xiaopeng.com/cms/content/pic/2026/11-30/11-45-390441-263173603.png",
+          "label": "查看原始物料"
+        },
+        {
+          "image": "./assets/media/xpeng-ai-day.webp",
+          "width": 1728,
+          "height": 1152,
+          "alt": "蓝色舞台灯光下，何小鹏与人形机器人 IRON 站在小鹏科技日台上",
+          "caption": "2026 小鹏科技日现场",
+          "credit": "小鹏官方图",
+          "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-25/c4c0a69170df4faa97f6111a4cdcc7b0.jpg?name=news261125",
+          "label": "查看小鹏官方现场图"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "conclusion": "市场反馈｜媒体分别抓住共享技术底座、海外道路验证和机器人进店的时间表，三种报道角度对应企业定位、用户体验与商业落地。",
+            "entries": [
+              {
+                "author": "北京日报客户端",
+                "platform": "媒体报道",
+                "date": "2026-11-25",
+                "url": "https://xinwen.bjd.com.cn/content/6a69688fd5de1bddfaa0edb1/s6b06d38ee4b0e42f8f0358a5.html",
+                "text": "从汽车与机器人共享技术架构切入，并关注老款车型的升级路径。"
+              },
+              {
+                "author": "澎湃新闻",
+                "platform": "媒体报道",
+                "date": "2026-11-30",
+                "url": "https://www.thepaper.cn/newsDetail_forward_34571891",
+                "text": "把欧洲本地道路验证和巴黎门店体验放在同一条时间线上。"
+              },
+              {
+                "author": "新浪财经刊载",
+                "platform": "媒体报道",
+                "date": "2026-11-25",
+                "url": "https://finance.sina.com.cn/jjxw/2026-11-25/doc-inizxxye8599586.shtml",
+                "text": "报道重点包括 IRON 的现场互动，以及次年进入小鹏门店实习的计划。"
+              }
+            ]
+          },
+          {
+            "conclusion": "用户反馈｜老车主最关心现有硬件能否继续升级，也有人关注机器人和海外道路验证。以下为科技日之后、官网详解刊出之前的社区发声。",
+            "entries": [
+              {
+                "author": "木杉+",
+                "platform": "小鹏汽车社区",
+                "date": "2026-11-27",
+                "quote": "最打动我的是科技非常落地。",
+                "url": "https://bbs.xiaopeng.com/article/3991160?tidType=1"
+              },
+              {
+                "author": "小鹏G7一路平安",
+                "platform": "小鹏汽车社区",
+                "date": "2026-11-26",
+                "quote": "不用换硬件，就能给老车主带来更快的充电体验",
+                "url": "https://bbs.xiaopeng.com/article/3990625?tidType=1"
+              },
+              {
+                "author": "P7深圳鹏友：骆铁",
+                "platform": "小鹏汽车社区",
+                "date": "2026-11-26",
+                "quote": "中国智驾真正走出国门，这份自豪感是实实在在的。",
+                "url": "https://bbs.xiaopeng.com/article/3990640?tidType=1"
+              },
+              {
+                "author": "🦊狐狸🦊",
+                "platform": "小鹏汽车社区",
+                "date": "2026-11-26",
+                "text": "作者将双 Orin-X 车型的更新安排视为品牌仍在照顾老车主的信号。",
+                "url": "https://bbs.xiaopeng.com/article/3990587?tidType=1"
+              },
+              {
+                "author": "130sc.G",
+                "platform": "小鹏汽车社区",
+                "date": "2026-11-26",
+                "text": "最关注蒸馏版上车，希望旧车型也能持续得到新功能。",
+                "url": "https://bbs.xiaopeng.com/article/3990871?tidType=1"
+              },
+              {
+                "author": "52Hz的海",
+                "platform": "小鹏汽车社区",
+                "date": "2026-11-26",
+                "text": "在机器人、Robotaxi 和飞行汽车的展示中，感受到概念逐渐进入具体产品。",
+                "url": "https://bbs.xiaopeng.com/article/3991004?tidType=1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bmw-i3-delivery-qa",
+      "brand": "宝马",
+      "category": "渠道与交付",
+      "title": "宝马公布新世代 i3 分版本交付计划",
+      "facts": "三款车型均可订购。40L 计划于 2027 年 1 月交付，30L 和 50L 计划于 4 月起陆续交付。 11 月 27 日广州车展上市时，30L、40L、50L 的全国统一售价分别为 24.99 万、27.99 万和 31.99 万元。宝马在 30 日答网友问中说明，展车已陆续到店，试驾车计划从次年 1 月起到店。三款车均为后驱，先开始客户交付的是中间价位的 40L。",
+      "eventDate": "2026-11-30",
+      "topics": [
+        "渠道与交付",
+        "从看展车到试驾再到提车"
+      ],
+      "sources": [
+        {
+          "id": "report",
+          "name": "IT之家",
+          "label": "阅读报道与发布资料",
+          "url": "https://www.ithome.com/1/034/722.htm",
+          "supports": "从看展车到试驾再到提车",
+          "publishedOn": "2026-11-30"
+        }
+      ],
+      "sections": [
+        {
+          "title": "从看展车到试驾再到提车",
+          "paragraphs": [
+            "11 月 27 日上市后，宝马中国在 30 日答网友问中区分了三个节点。展车已陆续到店，门店试驾车计划次年 1 月起到店，客户交付另按版型排期。"
+          ],
+          "sources": [
+            "report"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/1130-722-0.jpg",
+          "width": 1100,
+          "height": 832,
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/3b789584-4f32-40d6-8815-31f3227e5533.png",
+          "credit": "IT之家报道配图",
+          "label": "查看原始图片",
+          "alt": "宝马公布新世代 i3 分版本交付计划配图",
+          "caption": "宝马 · 从看展车到试驾再到提车（1）"
+        }
+      ]
+    },
+    {
+      "id": "vw-accenture-iav",
+      "brand": "大众集团",
+      "category": "重大合作",
+      "topics": [
+        "工程研发",
+        "合资经营"
+      ],
+      "title": "大众集团与埃森哲签署 IAV 工程合资协议",
+      "facts": "11 月 30 日，大众集团与埃森哲宣布签署协议，计划将德国工程服务企业 IAV 转型为提供 AI 工程服务的合资公司。按协议，埃森哲将持股 70% 并主导运营，大众集团保留 30%。业务将覆盖软件定义汽车与其他软件定义产品。",
+      "eventDate": "2026-11-30",
+      "sources": [
+        {
+          "id": "official",
+          "name": "大众集团官网",
+          "label": "阅读合资协议公告",
+          "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture-20905",
+          "supports": "协议、股权安排与服务范围",
+          "publishedOn": "2026-11-30"
+        }
+      ],
+      "sections": [
+        {
+          "title": "IAV 的工程能力将如何组合",
+          "paragraphs": [
+            "IAV 原有业务集中在汽车工程开发。新安排将其产品工程经验与埃森哲的数据、软件研发和全球交付能力结合，客户范围也计划向汽车以外的行业拓展。公告所述持股比例为协议安排。"
+          ],
+          "sources": [
+            "official"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/vw-iav-release.jpg",
+          "width": 595,
+          "height": 842,
+          "alt": "大众集团合资协议新闻公告首页",
+          "caption": "IAV 合资协议新闻公告首页",
+          "credit": "大众集团",
+          "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture-20905",
+          "label": "查看官方资料"
+        }
+      ]
+    },
+    {
+      "id": "zeekr-million-production",
+      "brand": "极氪",
+      "category": "品牌里程碑",
+      "title": "极氪宣布第 100 万辆量产车下线",
+      "facts": "极氪公布品牌累计生产达到百万辆。首辆量产车极氪 001 于 2021 年 10 月下线。 极氪另披露，2026 年前十个月品牌交付 320,887 辆，10 月单月交付 32,483 辆。前者覆盖多年的生产累计数，交付数据则按当年或当月统计。",
+      "eventDate": "2026-11-30",
+      "topics": [
+        "品牌里程碑",
+        "百万辆数字的统计边界"
+      ],
+      "sources": [
+        {
+          "id": "report",
+          "name": "IT之家",
+          "label": "阅读报道与发布资料",
+          "url": "https://www.ithome.com/1/034/639.htm",
+          "supports": "百万辆数字的统计边界",
+          "publishedOn": "2026-11-30"
+        }
+      ],
+      "sections": [
+        {
+          "title": "百万辆数字的统计边界",
+          "paragraphs": [
+            "从首辆 001 到本次下线历时五年多。报道另列今年前十个月品牌交付 320,887 辆，两个数字分别对应累计生产与期间交付。"
+          ],
+          "sources": [
+            "report"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/1130-639-0.jpg",
+          "width": 825,
+          "height": 1100,
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/d5e235d5-d801-460c-b302-b45b1056ce0f.jpg?x-bce-process=image/format,f_auto",
+          "credit": "IT之家报道配图",
+          "label": "查看原始图片",
+          "alt": "极氪宣布第 100 万辆量产车下线配图",
+          "caption": "极氪 · 百万辆数字的统计边界（1）"
+        }
+      ]
+    },
+    {
+      "id": "onvo-l60-120k",
+      "brand": "乐道",
+      "category": "用户活动",
+      "title": "乐道宣布 L60 第 12 万台交付，徐杰成为车主",
+      "facts": "乐道 30 日披露，L60 于 29 日交付第 12 万台。篮球运动员徐杰同时成为黑骑士版首批交付车主。 L60 于 2024 年 9 月上市，2026 年 8 月交付第 11 万台。这次交车仪式将累计交付和黑骑士版首批交付合在一起。徐杰在此次活动中以车主身份出现。",
+      "eventDate": "2026-11-29",
+      "topics": [
+        "用户活动",
+        "车主身份与版型"
+      ],
+      "sources": [
+        {
+          "id": "report",
+          "name": "IT之家",
+          "label": "阅读报道与发布资料",
+          "url": "https://www.ithome.com/1/034/368.htm",
+          "supports": "车主身份与版型",
+          "publishedOn": "2026-11-30"
+        }
+      ],
+      "sections": [
+        {
+          "title": "车主身份与版型",
+          "paragraphs": [
+            "L60 于 2024 年 9 月上市，今年 8 月交付第 11 万台。本次里程碑与黑骑士版首批交付重合，一张交付照片便能同时交代车型、人物和时间。"
+          ],
+          "sources": [
+            "report"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/1130-368-0.jpg",
+          "width": 455,
+          "height": 1100,
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/d06db04d-02dd-402f-9b61-e45f1aedc337.jpg",
+          "credit": "IT之家报道配图",
+          "label": "查看原始图片",
+          "alt": "乐道宣布 L60 第 12 万台交付，徐杰成为车主配图",
+          "caption": "乐道 · 车主身份与版型（1）"
+        }
+      ]
+    },
+    {
+      "id": "aito-m7-design-details",
+      "brand": "问界",
+      "category": "产品设计传播",
+      "title": "问界公布新 M7 迎宾踏板与座舱设计细节",
+      "facts": "预热图展示全新迎宾电动踏板和 HUAWEI Sound 音响，外观延续家族鲲鹏展翼设计。 本轮是在新 M7 开启预售之后披露细节。早前发布的两款新增车色为翡冷翠和暖阳金。座舱延续环抱式对称布局，前排副驾屏与出风口也有调整。",
+      "eventDate": "2026-11-30",
+      "topics": [
+        "产品设计传播",
+        "预售后的第二轮信息"
+      ],
+      "sources": [
+        {
+          "id": "report",
+          "name": "IT之家",
+          "label": "阅读报道与发布资料",
+          "url": "https://www.ithome.com/1/034/317.htm",
+          "supports": "预售后的第二轮信息",
+          "publishedOn": "2026-11-30"
+        }
+      ],
+      "sections": [
+        {
+          "title": "预售后的第二轮信息",
+          "paragraphs": [
+            "新 M7 此前已开启预售。此次聚焦设计，沿用家族轮廓帮助用户识别车型，再通过局部展示说明这次更新具体改变了哪里。"
+          ],
+          "sources": [
+            "report"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/aito-m7-design-preview.jpg",
+          "width": 690,
+          "height": 388,
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/6933e841-3946-4926-b9a4-c37391d1b75a.png?x-bce-process=image/format,f_auto",
+          "credit": "IT之家报道配图",
+          "label": "查看完整长图",
+          "alt": "问界公布新 M7 迎宾踏板与座舱设计细节配图",
+          "caption": "问界 · 预售后的第二轮信息（1）",
+          "openFullImage": true
+        }
+      ]
+    },
+    {
+      "id": "yijing-unitree-partnership",
+      "brand": "奕境",
+      "category": "重大合作",
+      "title": "奕境宣布与宇树科技建立战略合作",
+      "facts": "奕境官宣双方成为战略合作伙伴。机器人进店导购及工厂改造等细节来自媒体引述的知情人士。 媒体提及的合作方向覆盖门店、联合研发和制造。门店设想包括迎宾、导购与互动陪伴，产品端涉及汽车和机器人协同开发。具体哪些门店率先使用、何时开放体验，官宣当天尚未给出安排。",
+      "eventDate": "2026-11-30",
+      "topics": [
+        "重大合作",
+        "合作公告与门店部署"
+      ],
+      "sources": [
+        {
+          "id": "report",
+          "name": "IT之家",
+          "label": "阅读报道与发布资料",
+          "url": "https://www.ithome.com/1/034/397.htm",
+          "supports": "合作公告与门店部署",
+          "publishedOn": "2026-11-30"
+        }
+      ],
+      "sections": [
+        {
+          "title": "合作公告与门店部署",
+          "paragraphs": [
+            "30 日公开信息确认了合作双方。媒体提及迎宾、导购和互动陪伴等设想，首批门店和服务时间仍待品牌公布。"
+          ],
+          "sources": [
+            "report"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/1130-397-0.jpg",
+          "width": 825,
+          "height": 1100,
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/692e46bf-2166-47e2-985a-eef2d7e4adad.jpg",
+          "credit": "IT之家报道配图",
+          "label": "查看原始图片",
+          "alt": "奕境宣布与宇树科技建立战略合作配图",
+          "caption": "奕境 · 合作公告与门店部署（1）"
+        }
+      ]
+    },
+    {
+      "id": "leapmotor-recall-clarification",
+      "brand": "零跑",
+      "category": "品牌声誉",
+      "title": "零跑声明有人冒用品牌发送虚假召回通知",
+      "facts": "针对假借召回发放 4800 元补偿的短信，零跑于 30 日晚澄清，所附网址及印章均系冒用。 短信声称未办理将影响质保，并引导车主到外部页面登记。零跑表示印章系伪造，车主可经零跑 App、授权门店、官方热线或监管部门召回查询入口核实车辆情况。",
+      "eventDate": "2026-11-30",
+      "topics": [
+        "品牌声誉",
+        "车主如何核实通知"
+      ],
+      "sources": [
+        {
+          "id": "report",
+          "name": "IT之家",
+          "label": "阅读报道与发布资料",
+          "url": "https://www.ithome.com/1/034/713.htm",
+          "supports": "车主如何核实通知",
+          "publishedOn": "2026-11-30"
+        }
+      ],
+      "sections": [
+        {
+          "title": "车主如何核实通知",
+          "paragraphs": [
+            "声明列出缺陷产品召回技术中心官网、零跑 App、官方服务热线和授权门店。用户可以自行进入这些渠道核实车辆情况。"
+          ],
+          "sources": [
+            "report"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/1130-713-0.jpg",
+          "width": 736,
+          "height": 1100,
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/84354d96-2cb9-4a70-ae00-7b69dc8bca9b.jpg?x-bce-process=image/format,f_auto",
+          "credit": "IT之家报道配图",
+          "label": "查看原始图片",
+          "alt": "零跑声明有人冒用品牌发送虚假召回通知配图",
+          "caption": "零跑 · 车主如何核实通知（1）"
+        }
+      ]
+    },
+    {
+      "id": "nio-li-bin-ev-outlook",
+      "brand": "蔚来",
+      "category": "经营策略",
+      "title": "李斌预计 12 月纯电新车占比将突破五成",
+      "facts": "11 月 30 日刊出的车展采访报道中，李斌谈到原材料成本压力、补能网络和纯电车需求，并给出对 12 月市场的预测。 采访中，他将判断与充换电网络逐步完善联系起来，并谈到存储芯片、锂和铜的成本压力。对企业经营，他强调通过技术创新和提高效率应对成本波动。五成是他对 12 月销量结构的预测。",
+      "eventDate": "2026-11-30",
+      "topics": [
+        "经营策略",
+        "采访所指的市场范围"
+      ],
+      "sources": [
+        {
+          "id": "report",
+          "name": "IT之家",
+          "label": "阅读报道与发布资料",
+          "url": "https://www.ithome.com/1/034/729.htm",
+          "supports": "采访所指的市场范围",
+          "publishedOn": "2026-11-30"
+        }
+      ],
+      "sections": [
+        {
+          "title": "采访所指的市场范围",
+          "paragraphs": [
+            "预测针对纯电车型占新车销量的比例。报道同时提到新能源车渗透率，后者还包括插混等车型。采访发生于车展期间，本条日期按报道公开日记录。"
+          ],
+          "sources": [
+            "report"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/1130-729-0.jpg",
+          "width": 825,
+          "height": 1100,
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/cac3d5cd-6167-427e-9d40-86cff00f202d.png",
+          "credit": "IT之家报道配图",
+          "label": "查看原始图片",
+          "alt": "据报道，李斌预计 12 月纯电新车占比将突破五成配图",
+          "caption": "蔚来 · 采访所指的市场范围（1）"
+        }
+      ]
+    }
+  ],
+  "cross": [
+    {
+      "id": "fcnt-rakuraku-f53g",
+      "brand": "FCNT",
+      "category": "人群定位",
+      "title": "FCNT 在日本发布面向老年用户的 F-53G",
+      "facts": "这款 Rakuraku 系列手机用可区分轻触与按压的屏幕减少误触，并可在检测到潜在诈骗通话时用屏幕和振动提示。 F-53G 配有 5.4 英寸屏幕、两种主屏布局和实体 Home 键。通话时可以放慢对方语速、降低背景噪音；用户还可以选择将步数和电量分享给家人。产品把长者独立操作和家人远程照应放在同一套使用流程里。",
+      "why": "品牌若主张“全家都好用”，可把长者与成年子女同时设为传播对象。短片让长者自己完成上车、调温和求助，镜头保留手部操作与系统回应；门店邀请家庭成员交换座位体验。把同一组动作做成短视频、展车演示和交车教学，用户才容易把“体贴”与这个品牌联系起来。",
+      "eventDate": "2026-11-30",
+      "topics": [
+        "人群定位",
+        "把目标人群落实到操作动作"
+      ],
+      "sources": [
+        {
+          "id": "report",
+          "name": "IT之家",
+          "label": "阅读报道与发布资料",
+          "url": "https://www.ithome.com/1/034/300.htm",
+          "supports": "把目标人群落实到操作动作",
+          "publishedOn": "2026-11-30"
+        }
+      ],
+      "sections": [
+        {
+          "title": "把目标人群落实到操作动作",
+          "paragraphs": [
+            "手机提供两种主屏布局，并保留实体 Home 键。针对不同使用习惯，发布材料可以直接展示从误触到纠正的过程。"
+          ],
+          "sources": [
+            "report"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/1130-300-0.jpg",
+          "width": 1100,
+          "height": 751,
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/76cd2b7f-8bc5-403a-82eb-24b701ef7185.png?x-bce-process=image/format,f_auto",
+          "credit": "IT之家报道配图",
+          "label": "查看原始图片",
+          "alt": "据报道，FCNT 在日本发布面向老年用户的 F-53G配图",
+          "caption": "FCNT · 把目标人群落实到操作动作（1）"
+        },
+        {
+          "image": "assets/media/1130-300-1.jpg",
+          "width": 1100,
+          "height": 608,
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/851c220b-fdf8-42d8-acd9-d77454a89335.jpg?x-bce-process=image/format,f_auto",
+          "credit": "IT之家报道配图",
+          "label": "查看原始图片",
+          "alt": "据报道，FCNT 在日本发布面向老年用户的 F-53G配图",
+          "caption": "FCNT · 把目标人群落实到操作动作（2）"
+        }
+      ]
+    },
+    {
+      "id": "huawei-freeclip-shipment",
+      "brand": "华为",
+      "category": "品类传播",
+      "title": "华为公布 FreeClip 系列累计发货突破一千万台",
+      "facts": "华为在音频创新技术沟通会上披露，从 2024 年开售起，耳夹耳机 FreeClip 系列发货量已突破一千万台。 首代于 2023 年底发布，二代于 2025 年推出，2026 年又增加典藏版。华为选在音频技术沟通会上发布系列累计数据，媒体用二代实拍配合展示耳夹形态，让销量数字有了可辨认的产品对象。",
+      "why": "车企做系列周年传播，可以沿用一个识别角度串起历代车型，逐代标出一项用户能感受到的改变，再邀请不同年款车主拍摄同一使用场景。累计数字适合放在片尾，承担证明系列有延续性的作用；固定镜头、车型命名和车主故事则帮助用户记住具体是哪一个系列。",
+      "eventDate": "2026-11-30",
+      "topics": [
+        "品类传播",
+        "系列发货量覆盖多代产品"
+      ],
+      "sources": [
+        {
+          "id": "report",
+          "name": "IT之家",
+          "label": "阅读报道与发布资料",
+          "url": "https://www.ithome.com/1/034/572.htm",
+          "supports": "系列发货量覆盖多代产品",
+          "publishedOn": "2026-11-30"
+        }
+      ],
+      "sections": [
+        {
+          "title": "系列发货量覆盖多代产品",
+          "paragraphs": [
+            "首款 FreeClip 在 2023 年底发布，二代于 2025 年推出，随后增加典藏版。本次披露口径为系列累计发货，终端购买人数是另一项指标。"
+          ],
+          "sources": [
+            "report"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/1130-572-0.jpg",
+          "width": 1100,
+          "height": 825,
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/ccf069f2-efb2-4199-b396-90eecb17bd14.jpg?x-bce-process=image/format,f_auto",
+          "credit": "IT之家报道配图",
+          "label": "查看原始图片",
+          "alt": "华为公布 FreeClip 系列累计发货突破一千万台配图",
+          "caption": "华为 · 系列发货量覆盖多代产品（1）"
+        },
+        {
+          "image": "assets/media/1130-572-1.jpg",
+          "width": 1100,
+          "height": 825,
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/5274909c-b9b6-4d58-9fef-30a7277e6b11.jpg?x-bce-process=image/format,f_auto",
+          "credit": "IT之家报道配图",
+          "label": "查看原始图片",
+          "alt": "华为公布 FreeClip 系列累计发货突破一千万台配图",
+          "caption": "华为 · 系列发货量覆盖多代产品（2）"
+        }
+      ]
+    },
+    {
+      "id": "mijia-508l-presale",
+      "brand": "米家",
+      "category": "产品预售",
+      "title": "米家开启 508L 冰箱预售，以橱柜深度解释大容量",
+      "facts": "新品提供十字门和法式门两款，预售到手价分别为 2799 元和 2999 元。机身深 597 毫米，配合底部散热可嵌入 60 厘米深橱柜。 机身宽 792 毫米、高 1925 毫米，采用底部散热。发布资料把安装深度、门型、容量和到手价放在同一购买场景里，两种开门方式对应同一容量下的不同选择。",
+      "why": "空间营销可以从消费者家里已有的物件入手。为家庭 SUV 拍一套真实装载图，选童车、登机箱和露营箱作为固定参照，标清座椅位置；在车型页、社媒和展厅重复同一套装载顺序。长期复用这些参照物，可以让“空间好用”成为用户认得出的品牌表达，也便于销售回答不同家庭的具体问题。",
+      "eventDate": "2026-11-30",
+      "topics": [
+        "产品预售",
+        "相同容量下怎样选款"
+      ],
+      "sources": [
+        {
+          "id": "report",
+          "name": "IT之家",
+          "label": "阅读报道与发布资料",
+          "url": "https://www.ithome.com/1/034/706.htm",
+          "supports": "相同容量下怎样选款",
+          "publishedOn": "2026-11-30"
+        }
+      ],
+      "sections": [
+        {
+          "title": "相同容量下怎样选款",
+          "paragraphs": [
+            "两款共用 508L 容量，购买差异落在开门方式与价格上。对零售物料来说，先呈现厨房安装条件，再比较门型，能减少用户在相似规格间来回查找。"
+          ],
+          "sources": [
+            "report"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/1130-706-0.jpg",
+          "width": 825,
+          "height": 1100,
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/bd7efce9-f3f3-485d-8364-8e528fbefc98.png",
+          "credit": "IT之家报道配图",
+          "label": "查看原始图片",
+          "alt": "米家开启 508L 冰箱预售，以橱柜深度解释大容量配图",
+          "caption": "米家 · 相同容量下怎样选款（1）"
+        },
+        {
+          "image": "assets/media/1130-706-1.jpg",
+          "width": 532,
+          "height": 1100,
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/182b2951-0e3a-4c08-a383-a9fdbc2d9aa7.png",
+          "credit": "IT之家报道配图",
+          "label": "查看原始图片",
+          "alt": "米家开启 508L 冰箱预售，以橱柜深度解释大容量配图",
+          "caption": "米家 · 相同容量下怎样选款（2）"
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "points": [
+      {
+        "title": "家庭消费的比较单位正变得更具体",
+        "text": "从 M7 前序车主谈家充和童车，到米家用橱柜深度解释大容量、FCNT 让长者独立完成操作，本期案例提示了一种购买逻辑：同一家庭会用自己的生活条件检验品牌承诺。家庭车型营销可按通勤、接送和长途三种任务组织素材，留下充电条件、座位和行李的实拍证据。复盘时看用户能否复述适用条件，以及哪种家庭愿意预约体验。",
+        "cases": [
+          {
+            "id": "galaxy-m7-yuanhang-launch",
+            "sources": [
+              "source"
+            ]
+          },
+          {
+            "id": "mijia-508l-presale",
+            "sources": [
+              "report"
+            ]
+          },
+          {
+            "id": "fcnt-rakuraku-f53g",
+            "sources": [
+              "report"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "软件交付正在延长车企与车主的关系",
+        "text": "小鹏老车主在新架构发布后追问现有硬件何时升级，大众与埃森哲则把软件工程能力放入长期合作。两件事分别反映需求和供给侧的变化。品牌运营可把不同硬件版本的适用范围、开放时间和变更原因整理成长期维护的页面，由研发确认、客服与门店共用。下一次 OTA 后，跟踪旧版车型咨询量和重复投诉，检验说明是否解决了问题。",
+        "cases": [
+          {
+            "id": "xpeng-vla3-tech-day-recap",
+            "sources": [
+              "source"
+            ]
+          },
+          {
+            "id": "vw-accenture-iav",
+            "sources": [
+              "official"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "品牌信任要靠发布会之后的服务来维护",
+        "text": "宝马用问答拆开看车、试驾与交付的日期，银河限时价同时要求锁单与提车，零跑在遭遇冒名短信时给出多个核验渠道。共同难题在于用户看到承诺后如何安全地采取下一步。总部可以为海报、门店价签、客服话术设同一有效期与官方核验入口；排期或权益变动时同步更新，并追踪旧物料是否仍在引发错单。",
+        "cases": [
+          {
+            "id": "bmw-i3-delivery-qa",
+            "sources": [
+              "report"
+            ]
+          },
+          {
+            "id": "galaxy-m7-yuanhang-launch",
+            "sources": [
+              "source"
+            ]
+          },
+          {
+            "id": "leapmotor-recall-clarification",
+            "sources": [
+              "report"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "updatedOn": "2026-12-02",
+  "leadCount": 2,
+  "coverageNote": "本期收录 10 条汽车新闻及 3 个跨界案例。用户反馈注明所涉车型、版本及适用范围。"
+}

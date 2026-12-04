@@ -1,0 +1,882 @@
+{
+  "date": "2026-12-02",
+  "leadCount": 2,
+  "readMinutes": 4,
+  "news": [
+    {
+      "id": "shark-d2",
+      "brand": "方程豹",
+      "category": "新车上市",
+      "title": "方程豹鲨鱼在成都上市，指导价 21.68 万元",
+      "eventDate": "2026-12-02",
+      "facts": "12 月 2 日，方程豹鲨鱼混动皮卡在成都正式上市。国内首发提供一款配置，官方指导价 21.68 万元，品牌同步公布六项购车权益。",
+      "topics": [
+        "新车上市"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "凤凰网汽车",
+          "url": "https://auto.ifeng.com/c/8yXLA4dzzwG",
+          "publishedOn": "2026-12-02",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "从海外销售转向国内上市",
+          "paragraphs": [
+            "这款车已在海外以 BYD SHARK 名称销售，国内进入方程豹品牌。发布主张以生活场景呈现皮卡的工具性和乘用属性。"
+          ],
+          "sources": [
+            "source"
+          ]
+        },
+        {
+          "title": "户外传播能否转化成实际用车",
+          "paragraphs": [
+            "上市后的走访可记录不同城市的通行规定、试驾用途和装载需求。后续重点看订单来自家庭休闲、工具用车还是现有皮卡置换。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-shark-d2-0.jpg",
+          "url": "https://x0.ifengimg.com/ucms/2026_49/95216978BBDF48BDCEDCF2957621AC2C9AD2F1E2_size62_w750_h500.jpg",
+          "width": 1150,
+          "height": 766,
+          "alt": "方程豹鲨鱼在成都上市，指导价 21.68 万元",
+          "caption": "方程豹鲨鱼在成都上市，指导价 21.68 万元",
+          "credit": "凤凰网汽车",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-shark-d2-2.jpg",
+          "url": "https://x0.ifengimg.com/ucms/2026_49/B04563F0C208416A8D02BEAB64C74216C32D9B15_size605_w1500_h844.jpg",
+          "width": 1150,
+          "height": 647,
+          "alt": "方程豹鲨鱼在成都上市，指导价 21.68 万元",
+          "caption": "方程豹鲨鱼在成都上市，指导价 21.68 万元",
+          "credit": "凤凰网汽车",
+          "label": "查看原始配图"
+        }
+      ],
+      "detailIntro": [
+        "12 月 2 日，方程豹鲨鱼混动皮卡在成都正式上市。国内首发提供一款配置，官方指导价 21.68 万元，品牌同步公布六项购车权益。",
+        "发布会在介绍车型时，把海外销售经历与国内的户外和装载场景放在一起。国内报价对应单一上市配置，购车权益、使用范围和交付条件可对照上市资料逐项核实。"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "conclusion": "市场反馈｜报道以国内价格为共同事实，分别强调海外验证、皮卡使用场景和市场接受度。",
+            "focus": "",
+            "entries": [
+              {
+                "author": "凤凰网汽车",
+                "platform": "凤凰网",
+                "date": "2026-12-02",
+                "url": "https://auto.ifeng.com/c/8yXLA4dzzwG",
+                "text": "把国内定价与澳大利亚等海外市场经历并列，呈现车型的市场背景。"
+              },
+              {
+                "author": "财联社",
+                "platform": "新浪财经",
+                "date": "2026-12-02",
+                "url": "https://cj.sina.com.cn/articles/view/2868676035/aafc85c30200209sh",
+                "text": "从国内新能源皮卡市场能否接受该定价和车型定位切入。"
+              }
+            ],
+            "kind": "market",
+            "detailEntries": [
+              {
+                "author": "ITBear",
+                "platform": "ITBear",
+                "date": "2026-12-02",
+                "url": "https://www.itbear.com.cn/html/2026-12/1608591.html",
+                "text": "记录国内单一配置上市及报价。"
+              },
+              {
+                "author": "汽车之家",
+                "platform": "汽车之家",
+                "date": "2026-12-02",
+                "url": "https://www.autohome.com.cn/news/202612/1318842.html",
+                "text": "从购车角度拆解单一配置的座舱、影像与辅助驾驶功能。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "conclusion": "用户反馈｜短途用电、长途油耗和装载用途，是海外用户衡量这款混动皮卡的主要因素。",
+            "focus": "以下为澳大利亚版 BYD Shark 6 的车主与购车者原帖。国内版配置与用车表现有待实测。",
+            "entries": [
+              {
+                "author": "freebees",
+                "platform": "OzBargain",
+                "date": "2026-05-22",
+                "url": "https://www.ozbargain.com.au/node/960050#comment-17598167",
+                "text": "家中只有一辆车，平时可用电，长途旅行则会明显增加用油。"
+              },
+              {
+                "author": "munecito",
+                "platform": "OzBargain",
+                "date": "2026-05-22",
+                "url": "https://www.ozbargain.com.au/node/960050#comment-17597773",
+                "text": "用货斗搬运园艺杂物，自述日常约 80 公里可用纯电完成。"
+              },
+              {
+                "author": "mauricem",
+                "platform": "OzBargain",
+                "date": "2026-05-21",
+                "url": "https://www.ozbargain.com.au/node/960050#comment-17596909",
+                "text": "喜欢露营时能用货斗电源，停车时更依赖环视影像。"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "biratlama",
+                "platform": "OzBargain",
+                "date": "2026-05-21",
+                "url": "https://www.ozbargain.com.au/node/960050",
+                "text": "试驾后喜欢座舱的安静感，想了解每天约 50 公里通勤、偶尔长途是否适合。"
+              },
+              {
+                "author": "CarExpert R.",
+                "platform": "CarExpert 车主口碑",
+                "date": "2026-08-23",
+                "url": "https://www.carexpert.com.au/owner-reviews/the-byd-shark-6-represents-the-chinese-tidal-wave",
+                "text": "澳洲版 Dynamic 车主称，短途燃油消耗较少，高速长途和拖挂会增加用油。"
+              },
+              {
+                "author": "Inspirational_Nam3",
+                "platform": "Reddit",
+                "date": "2026-11-09",
+                "url": "https://www.reddit.com/r/BYDShark_AUS_owners/comments/1xrjbnm/finally_got_my_shark_6/",
+                "text": "在昆士兰提车，计划把 Shark 6 用作日常代步。此帖没有给出后续用车数据。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "honda2-d2",
+      "brand": "本田",
+      "category": "海外新车发布",
+      "title": "本田 Alpha 在印度发布并开启预订",
+      "eventDate": "2026-12-02",
+      "facts": "12 月 2 日，本田在印度发布纯电 SUV Alpha 并开启预订。当地整车购买起价 18.99 万卢比，电池租赁方案的车价起点为 10.89 万卢比，另按使用里程计费。",
+      "topics": [
+        "海外新车发布"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "CarWale",
+          "url": "https://www.carwale.com/news/live/honda-alpha-live-launch-updates/",
+          "publishedOn": "2026-12-02",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        },
+        {
+          "id": "price",
+          "name": "Autocar India",
+          "url": "https://www.autocarindia.com/car-news/honda-alpha-launched-at-rs-19-lakh-441472",
+          "publishedOn": "2026-12-02",
+          "label": "阅读原文",
+          "supports": "两种报价与预订信息"
+        },
+        {
+          "id": "local",
+          "name": "India Today",
+          "url": "https://www.indiatoday.in/auto/cars/story/honda-alpha-carmakers-first-electric-suv-for-india-debuts-with-502km-range-3051906-2026-12-02",
+          "publishedOn": "2026-12-02",
+          "label": "阅读原文",
+          "supports": "印度发布与续航口径"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "两种报价对应两套支付方式",
+          "paragraphs": [
+            "整车购买含电池。选择电池租赁时，车辆起价之外还需按合同支付电池使用费用，比较成本时应把预计里程和租赁条款放在一起。"
+          ],
+          "sources": [
+            "source"
+          ]
+        },
+        {
+          "title": "消费者能否看懂实际使用成本",
+          "paragraphs": [
+            "按不同年里程计算两种方案的总支出，进一步核实租赁最低里程、提前退出和换车时的责任。可用经销商报价、公开合同条款及实际提车记录交叉验证。"
+          ],
+          "sources": [
+            "source",
+            "price"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-honda2-d2-0.jpg",
+          "url": "https://imgd.aeplcdn.com/642x336/n/cw/ec/232590/alpha-exterior-left-front-three-quarter.jpeg?isig=0&art=1&q=80",
+          "width": 1150,
+          "height": 602,
+          "alt": "本田 Alpha 在印度发布并开启预订",
+          "caption": "本田 Alpha 在印度发布并开启预订",
+          "credit": "CarWale",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-honda2-d2-2.jpg",
+          "url": "https://imgd.aeplcdn.com/642x361/n/cw/ec/232590/alpha-interior-dashboard-30.jpeg?isig=0&q=75",
+          "width": 1150,
+          "height": 646,
+          "alt": "本田 Alpha 在印度发布并开启预订",
+          "caption": "本田 Alpha 在印度发布并开启预订",
+          "credit": "CarWale",
+          "label": "查看原始配图"
+        }
+      ],
+      "detailIntro": [
+        "12 月 2 日，本田在印度发布纯电 SUV Alpha 并开启预订。当地整车购买起价 18.99 万卢比，电池租赁方案的车价起点为 10.89 万卢比，另按使用里程计费。",
+        "发布面向印度买家，报价采用当地展厅价格口径。当前公开节点为本地发布与预订。跟踪后续交付应明确市场范围及租赁、整车购买各自的条款。"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "conclusion": "市场反馈｜印度报道普遍将整车起价与电池租赁报价并列，也关注续航和预订。",
+            "focus": "",
+            "entries": [
+              {
+                "author": "CarWale",
+                "platform": "CarWale",
+                "date": "2026-12-02",
+                "url": "https://www.carwale.com/news/live/honda-alpha-live-launch-updates/",
+                "text": "直播稿展开上市当天各项报价和发布过程。"
+              },
+              {
+                "author": "Autocar India",
+                "platform": "Autocar India",
+                "date": "2026-12-02",
+                "url": "https://www.autocarindia.com/car-news/honda-alpha-launched-at-rs-19-lakh-441472",
+                "text": "以整车起价为标题，并在正文呈现电池租赁方案。"
+              }
+            ],
+            "kind": "market",
+            "detailEntries": [
+              {
+                "author": "India Today",
+                "platform": "India Today",
+                "date": "2026-12-02",
+                "url": "https://www.indiatoday.in/auto/cars/story/honda-alpha-carmakers-first-electric-suv-for-india-debuts-with-502km-range-3051906-2026-12-02",
+                "text": "将印度本地市场定位与 502 公里标称续航一同介绍。"
+              },
+              {
+                "author": "car&bike 编辑部",
+                "platform": "car&bike",
+                "date": "2026-12-02",
+                "url": "https://www.carandbike.com/news/honda-alpha-electric-suv-launched-in-india-at-rs-1899-lakh-4654429",
+                "text": "从印度当地发布切入，对照三款配置及统一的电池规格。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "conclusion": "用户反馈｜有用户认可起价和车身尺寸，也有人更看重电池容量、实际续航或当地落地价。",
+            "focus": "以下为印度版 Honda Alpha 发布后公开讨论，反映购车预期。实际续航需等待独立用车记录。",
+            "entries": [
+              {
+                "author": "Hotwheellz",
+                "platform": "Reddit",
+                "date": "2026-12-02",
+                "url": "https://www.reddit.com/r/CarsIndia/comments/1yaslh5/honda_cooked_this_time/",
+                "text": "认可这一尺寸车型的价格，但认为没有终身电池保修是一项取舍。"
+              },
+              {
+                "author": "Special_Rice_2340",
+                "platform": "Reddit",
+                "date": "2026-12-02",
+                "url": "https://www.reddit.com/r/CarsIndia/comments/1yas3bz/honda_alpha_just_51_kwh_battery/",
+                "text": "把 Alpha 的电池容量和 Tata Sierra 两种电池规格比较，对选择较少表示失望。"
+              },
+              {
+                "author": "ColdCoffe6667",
+                "platform": "Reddit",
+                "date": "2026-12-02",
+                "url": "https://www.reddit.com/r/CarsIndia/comments/1yawcqc/comment/19tii6g5d0qdh/",
+                "text": "追问孟买实际落地价，想知道是否会接近 210 万卢比。"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "Cold_Pineapple6681",
+                "platform": "Reddit",
+                "date": "2026-12-02",
+                "url": "https://www.reddit.com/r/carIndia/comments/1yasfdj/honda_alpha_launched_at_1899_lakhs/",
+                "text": "结合电池容量与同价位车型比较，认为整车报价高于自己的预期。"
+              },
+              {
+                "author": "Excellent_Box_3208",
+                "platform": "Reddit",
+                "date": "2026-12-02",
+                "url": "https://www.reddit.com/r/EVsOfIndia/comments/1yas3zz/honda_alpha_ev_launch_specs/",
+                "text": "在发布讨论中关注 10 年电池保修、标称续航和 Honda Connect 应用。"
+              },
+              {
+                "author": "hellriderboss",
+                "platform": "Reddit",
+                "date": "2026-12-02",
+                "url": "https://www.reddit.com/r/CarsIndia/comments/1yas3bz/comment/19ti6jzluw803/",
+                "text": "用自己驾驶小电池 Kona EV 的经历举例，认为判断 Alpha 还要看整车效率。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bydl3-d2",
+      "brand": "比亚迪",
+      "category": "智能驾驶路测",
+      "title": "比亚迪公布最高时速 120 公里的 L3 道路测试进展",
+      "eventDate": "2026-12-02",
+      "facts": "比亚迪 12 月 2 日宣布，获批的 L3 道路测试速度上限提升至 120 公里/小时，已安排多辆测试车上路实测。",
+      "topics": [
+        "智能驾驶路测"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1035656.htm",
+          "publishedOn": "2026-12-02",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "资格和用途",
+          "paragraphs": [
+            "公开进展针对道路测试及测试车辆。哪些量产车型能向用户开放、运行道路和条件如何，需要对应后续正式准入与发布信息核对。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-bydl3-d2-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/c82644d0-8a96-45d0-b7ea-be05e3b0cf86.png",
+          "width": 647,
+          "height": 1150,
+          "alt": "比亚迪公布最高时速 120 公里的 L3 道路测试进展",
+          "caption": "比亚迪公布最高时速 120 公里的 L3 道路测试进展",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "huajing-d2",
+      "brand": "华境",
+      "category": "补能服务合作",
+      "title": "华境公布接入巧克力换电生态及首车亮相计划",
+      "eventDate": "2026-12-01",
+      "facts": "12 月 2 日，上汽通用五菱旗下华境公布接入宁德时代巧克力换电生态，首款换电车型计划 2027 年第二季度亮相。",
+      "topics": [
+        "补能服务合作"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1035436.htm",
+          "publishedOn": "2026-12-02",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "合作参与方",
+          "paragraphs": [
+            "上汽通用五菱、宁德时代与时代电服于 12 月 1 日签约，12 月 2 日公开合作及华境车型计划。此次公布的是合作和车型亮相计划，服务覆盖城市和费用仍需跟踪。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-huajing-d2-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/c49dceb4-37f6-41fd-a178-8948decf94de.png",
+          "width": 1086,
+          "height": 1150,
+          "alt": "华境公布接入巧克力换电生态及首车亮相计划",
+          "caption": "华境公布接入巧克力换电生态及首车亮相计划",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "stelato-d2",
+      "brand": "享界",
+      "category": "交付与版本结构",
+      "title": "享界 V8 公布全国交付及高配版本选择情况",
+      "eventDate": "2026-12-02",
+      "facts": "12 月 2 日公开消息称，享界 V8 已进入全国大规模交付。华为智选车产品总监彭磊披露，Ultra+ 与 Ultra 合计占比超过八成，纯电占比超过四成。",
+      "topics": [
+        "交付与版本结构"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "新浪新闻",
+          "url": "https://www.sina.cn/gc/article/nkatexq9679852.html",
+          "publishedOn": "2026-12-02",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "区分交付阶段与车型总量",
+          "paragraphs": [
+            "V8 已在 11 月上市并开始交付。本次追加信息是全国交付进展和已披露的版本结构，当前材料未单列 V8 车型 11 月交付总量。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-stelato-d2-0.jpg",
+          "url": "http://n.sinaimg.cn/spider20261202/484/w1191h893/20261202/9c6c-f601948542c661514bc605d0a0a94da2.jpg",
+          "width": 1150,
+          "height": 862,
+          "alt": "享界 V8 公布全国交付及高配版本选择情况",
+          "caption": "享界 V8 公布全国交付及高配版本选择情况",
+          "credit": "新浪新闻",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "changan-d2",
+      "brand": "长安汽车",
+      "category": "集团月销",
+      "title": "长安汽车公布 11 月销量，海外销售 9.34 万辆",
+      "eventDate": "2026-12-02",
+      "facts": "长安汽车公布集团 11 月销售约 24.22 万辆，其中海外约 9.34 万辆。公开数据按集团和品牌分别列示。",
+      "topics": [
+        "集团月销"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "汽车之家",
+          "url": "https://www.autohome.com.cn/news/202612/1318828.html",
+          "publishedOn": "2026-12-02",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "集团销量和品牌交付",
+          "paragraphs": [
+            "公开材料同时提到深蓝及阿维塔等品牌数据。集团批售与各品牌终端交付需分开阅读。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-changan-d2-1.jpg",
+          "url": "http://www2.autoimg.cn/chejiahaodfs/g33/M0B/92/DF/620x0_1_autohomecar__Chto52sPhUSAamJIABfQpTmvoHo376.png",
+          "width": 543,
+          "height": 1150,
+          "alt": "长安汽车公布 11 月销量，海外销售 9.34 万辆",
+          "caption": "长安汽车公布 11 月销量，海外销售 9.34 万辆",
+          "credit": "汽车之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "tesla-d2",
+      "brand": "特斯拉",
+      "category": "工厂里程碑",
+      "title": "特斯拉披露弗里蒙特工厂第 400 万辆整车下线",
+      "eventDate": "2026-12-01",
+      "facts": "特斯拉制造团队在美国当地 12 月 1 日公布弗里蒙特工厂累计下线 400 万辆整车的里程碑。消息于北京时间 12 月 2 日凌晨公开，里程碑车型为 Model Y。",
+      "topics": [
+        "工厂里程碑"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "第一财经",
+          "url": "https://www.yicai.com/brief/103463876.html",
+          "publishedOn": "2026-12-02",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        },
+        {
+          "id": "post",
+          "name": "Tesla Manufacturing",
+          "url": "https://x.com/gigafactories/status/2127849177254109490",
+          "publishedOn": "2026-12-02",
+          "label": "阅读原文",
+          "supports": "工厂下线里程碑原帖"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "产量统计范围",
+          "paragraphs": [
+            "400 万辆对应弗里蒙特工厂累计产量。生产下线、公司全球产量和终端交付是三种统计口径。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-tesla-d2-0.jpg",
+          "url": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-4000000-vehicles-built-at-fremont.webp/76409d343ffca4f19056825166d15bd8/tesla-4000000-vehicles-built-at-fremont.jpg",
+          "width": 1150,
+          "height": 767,
+          "alt": "特斯拉披露弗里蒙特工厂第 400 万辆整车下线",
+          "caption": "特斯拉披露弗里蒙特工厂第 400 万辆整车下线",
+          "credit": "Not a Tesla App",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "rolls-d2",
+      "brand": "劳斯莱斯",
+      "category": "中国市场定制传播",
+      "title": "劳斯莱斯在中国介绍澄心堂纸高定项目",
+      "eventDate": "2026-12-01",
+      "facts": "劳斯莱斯全球新闻稿先行发布，12 月 2 日北京发布的中文内容介绍了品牌与李可染艺术基金会探访安徽传统手工造纸的过程。首批五辆采用相关材质的定制车型计划于 2027 年初亮相。",
+      "topics": [
+        "中国市场定制传播"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "ELLEMEN",
+          "url": "https://www.ellemen.com/information/a74584172/6yen5p6e56ia5liw5lml54niowgjealkwumuwitus5iwigw/",
+          "publishedOn": "2026-12-02",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        },
+        {
+          "id": "official",
+          "name": "劳斯莱斯新闻室",
+          "url": "https://newsroom.rolls-roycemotorcars.com/rolls-royce-introduces-handmade-chinese-paper-as-a-new-medium-for-bespoke/",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "全球公布日期、工艺合作及后续车型计划"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "中文发布与全球公告",
+          "paragraphs": [
+            "北京发布内容提供工艺语境。全球公告为 12 月 1 日当地发布，车型实际亮相仍是后续事件。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-rolls-d2-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/e69294e9-3a32-4abd-9e7b-a3cf6f7a0cf1.png",
+          "width": 1150,
+          "height": 621,
+          "alt": "劳斯莱斯在中国介绍澄心堂纸高定项目",
+          "caption": "劳斯莱斯在中国介绍澄心堂纸高定项目",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    }
+  ],
+  "cross": [
+    {
+      "id": "spot2-d2",
+      "brand": "Spotify",
+      "category": "用户运营",
+      "title": "Spotify 上线 2026 Wrapped 听歌年度报告",
+      "eventDate": "2026-12-02",
+      "facts": "Spotify 12 月 2 日发布 2026 Wrapped。年度报告把用户收听行为整理成个人故事，新增音乐品味匹配等互动内容，并提供面向分享的呈现。",
+      "topics": [
+        "用户运营"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "Spotify 新闻室",
+          "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+          "publishedOn": "2026-12-02",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "从回顾到互动",
+          "paragraphs": [
+            "个性化数据首先服务用户自己的回顾，同时可通过匹配或分享承接社交讨论。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-spot2-d2-0.jpg",
+          "url": "https://storage.googleapis.com/pr-newsroom-wp/1/2026/12/graph.png",
+          "width": 1150,
+          "height": 447,
+          "alt": "Spotify 上线 2026 Wrapped 听歌年度报告",
+          "caption": "Spotify 上线 2026 Wrapped 听歌年度报告",
+          "credit": "Spotify 新闻室",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-spot2-d2-1.jpg",
+          "url": "https://storage.googleapis.com/pr-newsroom-wp/1/2026/12/PR_WrappedParty_INTRO.jpg",
+          "width": 1150,
+          "height": 647,
+          "alt": "Spotify 上线 2026 Wrapped 听歌年度报告",
+          "caption": "Spotify 上线 2026 Wrapped 听歌年度报告",
+          "credit": "Spotify 新闻室",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "车主年报可从真实旅程、补能习惯或车主活动出发，选用户愿意回顾的故事。分享卡片由用户自主选择，发布前检查路线、住址等信息是否会被暴露。"
+    },
+    {
+      "id": "adidas-d2",
+      "brand": "阿迪达斯",
+      "category": "运动零售",
+      "title": "阿迪达斯 Adizero 駅传系列在日本开售",
+      "eventDate": "2026-12-02",
+      "facts": "阿迪达斯把日本长跑接力赛季做成 Adizero 駅传主题系列。12 月 2 日起，通过日本门店与官方线上渠道销售，覆盖竞赛与不同强度的跑步需求。",
+      "topics": [
+        "运动零售"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "阿迪达斯日本新闻稿",
+          "url": "https://prtimes.jp/main/html/rd/p/000001110.000003301.html",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "同主题覆盖训练和比赛",
+          "paragraphs": [
+            "宣传将不同用途的鞋款放进同一个系列，并以日本接力跑场景帮助消费者理解差异。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-adidas-d2-0.jpg",
+          "url": "https://image.sneakerwars.jp/images/35050/files/adidas-adizero-ekiden-collection-2026-01.webp",
+          "width": 1150,
+          "height": 1150,
+          "alt": "阿迪达斯 Adizero 駅传系列在日本开售",
+          "caption": "阿迪达斯 Adizero 駅传系列在日本开售",
+          "credit": "Sneaker Wars",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-adidas-d2-2.jpg",
+          "url": "https://image.sneakerwars.jp/images/35050/larges/adidas-adizero-evo-sl-2-ekiden-lb8797-official-01.webp",
+          "width": 1150,
+          "height": 1150,
+          "alt": "阿迪达斯 Adizero 駅传系列在日本开售",
+          "caption": "阿迪达斯 Adizero 駅传系列在日本开售",
+          "credit": "Sneaker Wars",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "汽车品牌可以围绕一次明确的车主活动推出同主题产品组合，用真实使用场景解释不同版型。门店按任务演示各版本的差别，活动后比较试驾需求和订单结构。"
+    },
+    {
+      "id": "xiaomi-d2",
+      "brand": "小米",
+      "category": "用户活动",
+      "title": "小米开启科技盛会的米粉招募",
+      "eventDate": "2026-12-02",
+      "facts": "小米社区 12 月 2 日宣布邀请 500 位米粉赴北京参加科技盛会，报名持续至 12 月 8 日。具体发布内容以活动当天公布为准。",
+      "topics": [
+        "用户活动"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1036044.htm",
+          "publishedOn": "2026-12-02",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "招募阶段",
+          "paragraphs": [
+            "活动将品牌粉丝转为可参与的人群，公开报名物料可作为后续体验报道的入口。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-xiaomi-d2-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/11e86b46-1796-49c6-b1c0-297f9343a416.jpg",
+          "width": 862,
+          "height": 1150,
+          "alt": "小米开启科技盛会的米粉招募",
+          "caption": "小米开启科技盛会的米粉招募",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-xiaomi-d2-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/2394b252-1a56-4147-b9b1-e770ebb723f7.png",
+          "width": 612,
+          "height": 1150,
+          "alt": "小米开启科技盛会的米粉招募",
+          "caption": "小米开启科技盛会的米粉招募",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "车企在技术活动前可分开设计用户报名、到场体验和活动后反馈三步。提前给出参与条件和能体验的事项，避免活动报名被误解为新品或配置确认。"
+    }
+  ],
+  "reading": {
+    "points": [
+      {
+        "title": "海外成绩要翻译成当地能买、能用的信息",
+        "text": "鲨鱼回到国内需要说明使用和购买门槛；本田在印度同时公布整车和电池租赁报价。传播时应先回答当地用户怎么用，再把每项成本和限制写到同一个入口。",
+        "cases": [
+          {
+            "id": "shark-d2",
+            "sources": [
+              "source"
+            ]
+          },
+          {
+            "id": "honda2-d2",
+            "sources": [
+              "source"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "把技术进展和用户可用时间写清楚",
+        "text": "比亚迪公布 L3 路测进展，华境公布换电合作和首车亮相计划。传播材料可以依次记录测试、上线、适用车型及覆盖的地点，让后续进展有同一套可查口径。",
+        "cases": [
+          {
+            "id": "bydl3-d2",
+            "sources": [
+              "source"
+            ]
+          },
+          {
+            "id": "huajing-d2",
+            "sources": [
+              "source"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "把用户参与变成可以复盘的行为",
+        "text": "小米用招募把科技盛会变成用户可以参加的活动，阿迪达斯把接力赛季变成选鞋场景。汽车品牌可用报名、到场试驾及后续咨询检验参与设计是否有效。",
+        "cases": [
+          {
+            "id": "xiaomi-d2",
+            "sources": [
+              "source"
+            ]
+          },
+          {
+            "id": "adidas-d2",
+            "sources": [
+              "source"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "updatedOn": "2026-12-03",
+  "coverageNote": "本期为短报，覆盖 12 月 2 日，收录 8 条汽车新闻及 3 个跨界案例。"
+}

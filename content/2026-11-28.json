@@ -1,0 +1,918 @@
+{
+  "date": "2026-11-28",
+  "readMinutes": 4,
+  "news": [
+    {
+      "id": "tank400",
+      "brand": "坦克",
+      "category": "新车上市",
+      "title": "2027 款坦克 400 在广州车展上市",
+      "eventDate": "2026-11-28",
+      "facts": "长城在广州车展推出 2027 款坦克 400 家族，共五款，售价 24.98 万至 31.98 万元。新车公开了 VLA 辅助驾驶方案。",
+      "topics": [
+        "新车上市"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1033843.htm",
+          "publishedOn": "2026-11-28",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "公开价格与技术",
+          "paragraphs": [
+            "发布会给出了整个车系的价格区间。VLA 属于辅助驾驶，具体适用配置、场景和交付版本按上市配置表核对。"
+          ],
+          "sources": [
+            "source"
+          ]
+        },
+        {
+          "title": "哪些功能能随车交付",
+          "paragraphs": [
+            "跟踪配置表和试驾车实际软件，逐项核对 VLA 功能对应的版型、道路和驾驶员监督要求。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-tank400-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/f2572bfc-89e8-466b-bdbe-e09e36305428.jpg",
+          "width": 337,
+          "height": 189,
+          "alt": "2027 款坦克 400 在广州车展上市",
+          "caption": "2027 款坦克 400 在广州车展上市",
+          "credit": "IT之家",
+          "label": "查看完整长图",
+          "openFullImage": true
+        },
+        {
+          "image": "assets/media/dec-recap-tank400-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/4bafda60-1f1e-4a9c-bfcc-5b5008584231.jpg",
+          "width": 298,
+          "height": 167,
+          "alt": "2027 款坦克 400 在广州车展上市",
+          "caption": "2027 款坦克 400 在广州车展上市",
+          "credit": "IT之家",
+          "label": "查看完整长图",
+          "openFullImage": true
+        }
+      ],
+      "detailIntro": [
+        "长城在广州车展推出 2027 款坦克 400 家族，共五款，售价 24.98 万至 31.98 万元。新车公开了 VLA 辅助驾驶方案。",
+        "其中五款的起售价和顶配价格都已公布。传播同时面向越野车用户和关注公路辅助驾驶的潜在买家。"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "conclusion": "市场反馈｜上市传播同时面向传统越野用户和关心公路辅助驾驶的买家。",
+            "focus": "媒体报道与公开评论摘要。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "date": "2026-11-28",
+                "url": "https://m.ithome.com/html/1033843.htm",
+                "text": "以五款版型、价格区间和 VLA 方案介绍新车。"
+              },
+              {
+                "author": "小羊侃财",
+                "platform": "Apple 播客",
+                "date": "2026-11-28",
+                "url": "https://podcasts.apple.com/cn/podcast/id1613114997?i=1000804557175",
+                "text": "把车型上市与坦克品牌百万用户庆典放在一起，关注品牌用户规模。"
+              },
+              {
+                "author": "什么值得买",
+                "platform": "什么值得买",
+                "date": "2026-11-28",
+                "url": "https://post.smzdm.com/p/a03v5vm8/",
+                "text": "从家庭乘坐切入，关注后排加热、座椅加厚及不同版型是否提供同样配置。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "d99",
+      "brand": "零跑",
+      "category": "车主共创",
+      "title": "零跑 D99 黑金定制版在广州车展亮相",
+      "eventDate": "2026-11-28",
+      "facts": "11 月 28 日零跑在广州车展公开展示 D99 黑金定制版。易车现场稿称设计来自 D99 车主团队大家车言论 DJC Design 设计中心。",
+      "topics": [
+        "车主共创"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "易车",
+          "url": "https://www.bitauto.com/article/1003115026765/",
+          "publishedOn": "2026-11-28",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        },
+        {
+          "id": "preview",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1033031.htm",
+          "publishedOn": "2026-11-26",
+          "label": "阅读原文",
+          "supports": "展前官图、定制车身份"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "车主设计进入展台",
+          "paragraphs": [
+            "车身采用黑色配金色饰件，并以低趴姿态强化运动感。26 日已公开官图，28 日有了实车展示。"
+          ],
+          "sources": [
+            "source"
+          ]
+        },
+        {
+          "title": "展示项目会不会转成可订配置",
+          "paragraphs": [
+            "继续确认品牌是否公开套件来源、合规改装范围和订购渠道，可用订单配置页及交付车照片验证。"
+          ],
+          "sources": [
+            "source",
+            "preview"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-d99-1.jpg",
+          "url": "https://global-img.bitauto.com/yhzx/20261128/177/587127517712060.jpg",
+          "width": 1150,
+          "height": 764,
+          "alt": "零跑 D99 黑金定制版在广州车展亮相",
+          "caption": "零跑 D99 黑金定制版在广州车展亮相",
+          "credit": "易车",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-d99-2.jpg",
+          "url": "https://global-img.bitauto.com/yhzx/20261128/201/587127620101275.jpg",
+          "width": 1150,
+          "height": 862,
+          "alt": "零跑 D99 黑金定制版在广州车展亮相",
+          "caption": "零跑 D99 黑金定制版在广州车展亮相",
+          "credit": "易车",
+          "label": "查看原始配图"
+        }
+      ],
+      "detailIntro": [
+        "11 月 28 日零跑在广州车展公开展示 D99 黑金定制版。易车现场稿称设计来自 D99 车主团队大家车言论 DJC Design 设计中心。",
+        "这次是车主设计进入车展，公开材料暂未给出选装价或量产交付计划。对照 26 日官图，现场传播增加了可观察的实车和设计方信息。"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "conclusion": "市场反馈｜展台报道集中在车主设计身份及黑金方案在实车上的呈现。",
+            "focus": "媒体报道与公开评论摘要。",
+            "entries": [
+              {
+                "author": "易车",
+                "platform": "易车",
+                "date": "2026-11-28",
+                "url": "https://www.bitauto.com/article/1003115026765/",
+                "text": "现场报道沿用车主共创线索，记录定制车在展台亮相。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "aito-guangzhou-public-day",
+      "brand": "问界",
+      "category": "重大活动",
+      "title": "赛力斯康波发布问界广州车展展台现场图",
+      "eventDate": "2026-11-28",
+      "facts": "11 月 28 日，赛力斯康波发布广州车展 4.2 馆问界展台照片，邀请到场观众体验。按主办方日程，28、29 日面向专业观众，30 日开始向普通观众开放。",
+      "why": "这条帖文同时给出展馆位置和现场照片。对于看展路线已经排满的观众，这两项信息直接影响能否找到展台。",
+      "topics": [
+        "重大活动"
+      ],
+      "sources": [
+        {
+          "id": "post",
+          "name": "赛力斯康波 · 微博",
+          "url": "https://www.sina.cn/news/detail/5370272721145015.html",
+          "label": "阅读原文",
+          "publishedOn": "2026-11-28",
+          "supports": "问界展位及现场照片"
+        },
+        {
+          "id": "schedule",
+          "name": "广州国际车展",
+          "url": "https://www.autoguangzhou.org.cn/auto/richenganpai/",
+          "label": "查看观众日程",
+          "supports": "观众类型与开放时间"
+        }
+      ],
+      "summarySources": [
+        "post",
+        "schedule"
+      ],
+      "sections": [
+        {
+          "title": "从现场照片到参观入口",
+          "paragraphs": [
+            "发帖人给出 4.2 馆的位置和到场邀请。现场照片记录了展位情况，整场客流量与车型关注度仍需对应统计。"
+          ],
+          "sources": [
+            "post"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/aito-guangzhou-public-day-0.jpg",
+          "width": 1100,
+          "height": 733,
+          "alt": "问界发布资料配图",
+          "caption": "问界发布资料配图",
+          "credit": "赛力斯康波 · 微博",
+          "url": "https://wx1.sinaimg.cn/middle/008DfolOgy1iji0dwi1zjj338o25sqv7.jpg",
+          "label": "查看原始物料"
+        },
+        {
+          "image": "assets/media/aito-guangzhou-public-day-1.jpg",
+          "width": 1100,
+          "height": 733,
+          "alt": "问界发布资料配图",
+          "caption": "问界发布资料配图",
+          "credit": "赛力斯康波 · 微博",
+          "url": "https://wx4.sinaimg.cn/middle/008DfolOgy1iji0e34ic5j33j92cwe84.jpg",
+          "label": "查看原始物料"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-m7-yuanhang-preview",
+      "brand": "吉利银河",
+      "category": "新车预告",
+      "title": "银河 M7 远航家新增版本公布官图",
+      "eventDate": "2026-11-28",
+      "facts": "吉利银河宣布银河 M7 远航家将于 30 日加新上市，并公布新增版本的官图。",
+      "why": "预告将传播重点放在长续航与新增配色。正式发布可对照官图与价格页是否延续同一个卖点。",
+      "topics": [
+        "上市预热"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "汽车之家",
+          "label": "查看原文及发布资料",
+          "url": "https://www.autohome.com.cn/news/202611/1318722.html",
+          "supports": "事件内容与时间",
+          "publishedOn": "2026-11-28"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "先展示产品改动，上市日再公布选择",
+          "paragraphs": [
+            "此次预告公开新增版本官图，并将上市定在 30 日。用户此时可看到配色和产品外观，售价与最终配置留待上市时核对。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/galaxy-m7-yuanhang-preview-0.jpg",
+          "width": 1100,
+          "height": 618,
+          "alt": "吉利银河发布资料配图",
+          "caption": "吉利银河发布资料配图",
+          "credit": "IT之家",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/9aee821f-bcd3-4c7a-b817-725116e19e45.png",
+          "label": "查看原始物料"
+        }
+      ]
+    },
+    {
+      "id": "avancier",
+      "brand": "本田",
+      "category": "智能化合作",
+      "title": "本田公布全新一代混动冠道搭载 Momenta R7",
+      "eventDate": "2026-11-28",
+      "facts": "本田在广州车展展示全新一代混动冠道，公开确认它将搭载与 Momenta 合作的 R7 辅助驾驶方案。",
+      "topics": [
+        "智能化合作"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1033981.htm",
+          "publishedOn": "2026-11-28",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "面向中国发布",
+          "paragraphs": [
+            "车型是本田在中国首款搭载这套高阶辅助驾驶系统的产品。品牌公布了技术合作和亮相信息，上市时间、量产车覆盖的功能仍应跟踪。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-avancier-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/d141b14b-da3d-4dde-bd63-38f4f350180a.jpg?x-bce-process=image/format,f_auto",
+          "width": 1150,
+          "height": 665,
+          "alt": "本田公布全新一代混动冠道搭载 Momenta R7",
+          "caption": "本田公布全新一代混动冠道搭载 Momenta R7",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "custo",
+      "brand": "北京现代",
+      "category": "新车亮相",
+      "title": "北京现代全新库斯途亮相并公布尝鲜价",
+      "eventDate": "2026-11-28",
+      "facts": "中期改款库斯途在广州车展亮相，公布尝鲜价 18.99 万元起。展车展示 27 英寸连屏与 8295 座舱芯片。",
+      "topics": [
+        "新车亮相"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1033845.htm",
+          "publishedOn": "2026-11-28",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "改款内容",
+          "paragraphs": [
+            "此次传播将大屏与座舱计算能力作为可见变化。尝鲜起价对应的版型与配置差异需结合发布价格表查看。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-custo-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/d37681d9-7ff4-4623-bce3-09f8c989c8b5.jpg?x-bce-process=image/format,f_auto",
+          "width": 150,
+          "height": 84,
+          "alt": "北京现代全新库斯途亮相并公布尝鲜价",
+          "caption": "北京现代全新库斯途亮相并公布尝鲜价",
+          "credit": "IT之家",
+          "label": "查看完整长图",
+          "openFullImage": true
+        }
+      ]
+    },
+    {
+      "id": "roewe-pricing",
+      "brand": "荣威",
+      "category": "定位与定价",
+      "title": "荣威张亮在车展采访中谈及十万元以下市场",
+      "eventDate": "2026-11-28",
+      "facts": "上汽乘用车副总经理张亮在广州车展接受媒体采访时表示，荣威大概率不会再推出 10 万元以下的车型，并提到低成本下做好产品的难度。",
+      "topics": [
+        "定位与定价"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1033922.htm",
+          "publishedOn": "2026-11-28",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "信息性质",
+          "paragraphs": [
+            "这是品牌管理层针对价格带给出的判断，后续可结合新车的实际售价与配置确认产品线是否调整。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-roewe-pricing-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/e0456f3c-2be8-49d8-9fd1-8b0a166fbb59.jpg",
+          "width": 1150,
+          "height": 845,
+          "alt": "荣威张亮在车展采访中谈及十万元以下市场",
+          "caption": "荣威张亮在车展采访中谈及十万元以下市场",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "cheese",
+      "brand": "芝士车管家",
+      "category": "服务合作",
+      "title": "芝士车管家在广州车展介绍车生活服务生态",
+      "eventDate": "2026-11-28",
+      "facts": "芝士车管家在广州车展展示其车主服务生态，传播重心是把车主常用服务放进相同的服务入口。",
+      "topics": [
+        "服务合作"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1033962.htm",
+          "publishedOn": "2026-11-28",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "适用范围",
+          "paragraphs": [
+            "对照公开活动资料和实际服务页，可核对展示场景、服务入口及门店覆盖。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-cheese-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/bc912961-ec08-430c-a690-560e009b2ff6.jpg",
+          "width": 1150,
+          "height": 647,
+          "alt": "芝士车管家在广州车展介绍车生活服务生态",
+          "caption": "芝士车管家在广州车展介绍车生活服务生态",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "greatwall-preview",
+      "brand": "长城炮",
+      "category": "车主活动预告",
+      "title": "长城炮公布 300 万全球用户大会安排",
+      "eventDate": "2026-11-28",
+      "facts": "11 月 28 日长城炮宣布，将于次日在广州车展举行 300 万全球用户大会，并安排新款山海炮亮相。",
+      "topics": [
+        "车主活动预告"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1033911.htm",
+          "publishedOn": "2026-11-28",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "从预告到实际首发",
+          "paragraphs": [
+            "这条是 28 日公开的活动安排。车型正式亮相及公开配置收录于次日刊。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-greatwall-preview-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/c57aec22-0f22-474e-b136-bf88d092eded.jpg",
+          "width": 617,
+          "height": 1150,
+          "alt": "长城炮公布 300 万全球用户大会安排",
+          "caption": "长城炮公布 300 万全球用户大会安排",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    }
+  ],
+  "cross": [
+    {
+      "id": "supreme",
+      "brand": "Supreme × The North Face",
+      "category": "运动户外联名",
+      "title": "Supreme 与 The North Face 联名 Bones 系列在亚洲发售",
+      "eventDate": "2026-11-28",
+      "facts": "两家品牌将骨骼图案放进夹克、抓绒、配件等产品，11 月 28 日在亚洲渠道发售。联名以户外机能版型承载醒目的街头图形。",
+      "topics": [
+        "运动户外联名"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "Hypebeast",
+          "url": "https://hypebeast.com/zh/2026/11/supreme-the-north-face-fall-2026-bones-collection-release-info",
+          "publishedOn": "2026-11-24",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "发售节奏",
+          "paragraphs": [
+            "品牌 11 月 23 日公布联名，亚洲发售排在 11 月 28 日。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-supreme-0.jpg",
+          "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F23%2Fsupreme-the-north-face-fall-2026-bones-collection-release-info-001.jpg?q=90&w=800&cbr=1&fit=max",
+          "width": 766,
+          "height": 1150,
+          "alt": "Supreme 与 The North Face 联名 Bones 系列在亚洲发售",
+          "caption": "Supreme 与 The North Face 联名 Bones 系列在亚洲发售",
+          "credit": "Hypebeast",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-supreme-1.jpg",
+          "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F23%2Fsupreme-the-north-face-fall-2026-bones-collection-release-info-002.jpg?q=90&w=800&cbr=1&fit=max",
+          "width": 766,
+          "height": 1150,
+          "alt": "Supreme 与 The North Face 联名 Bones 系列在亚洲发售",
+          "caption": "Supreme 与 The North Face 联名 Bones 系列在亚洲发售",
+          "credit": "Hypebeast",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "汽车品牌可以选一个有辨识度的元素贯穿车漆、配饰与活动。先公开能在实物上看到的细节，再按市场发售，并用各地到店预约量检验关注能否转成体验。"
+    },
+    {
+      "id": "palace",
+      "brand": "Palace",
+      "category": "区域零售",
+      "title": "Palace 冬季首批新品在日本发售",
+      "eventDate": "2026-11-28",
+      "facts": "Palace 的 Holiday 2026 首批新品于 11 月 28 日在日本门店和官网发售，系列图册由品牌团队穿着展示，首发包括冬季外套与针织服。",
+      "topics": [
+        "区域零售"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "UP TO DATE",
+          "url": "https://uptodate.tokyo/palace-skateboards-holiday-26-lookbook-range-week1/",
+          "publishedOn": "2026-11-24",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "发售渠道",
+          "paragraphs": [
+            "日本线上与东京、大阪、福冈等线下门店参与首批发售。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-palace-0.jpg",
+          "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F22%2Fpalace-skateboards-holiday-2026-lookbook-001.jpg?q=90&w=800&cbr=1&fit=max",
+          "width": 766,
+          "height": 1150,
+          "alt": "Palace 冬季首批新品在日本发售",
+          "caption": "Palace 冬季首批新品在日本发售",
+          "credit": "Hypebeast",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-palace-1.jpg",
+          "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F22%2Fpalace-skateboards-holiday-2026-lookbook-002.jpg?q=90&w=800&cbr=1&fit=max",
+          "width": 766,
+          "height": 1150,
+          "alt": "Palace 冬季首批新品在日本发售",
+          "caption": "Palace 冬季首批新品在日本发售",
+          "credit": "Hypebeast",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "区域上市可以沿用一套产品图册，再替换本地门店、预约档期和体验内容。先用统一主张建立识别度，再用本地门店履约检查传播效果。"
+    },
+    {
+      "id": "huawei-wifi",
+      "brand": "华为",
+      "category": "消费电子零售",
+      "title": "华为发售随行 WiFi 6 Pro 轻享年包版",
+      "eventDate": "2026-11-28",
+      "facts": "IT之家 28 日报道，华为为随行 WiFi 6 Pro 推出轻享年包版，定价 1999 元。设备屏幕显示流量使用、信号强度、连接数量和电量。",
+      "topics": [
+        "消费电子零售"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1033831.htm",
+          "publishedOn": "2026-11-28",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "硬件加服务",
+          "paragraphs": [
+            "传播材料将设备和套餐作为同一个零售选择。购买时可分别检查服务周期、用量、续订和实际网络覆盖。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-huawei-wifi-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/058af281-7e97-4cba-8dd2-119cbd856f85.jpg?x-bce-process=image/format,f_auto",
+          "width": 1150,
+          "height": 731,
+          "alt": "华为发售随行 WiFi 6 Pro 轻享年包版",
+          "caption": "华为发售随行 WiFi 6 Pro 轻享年包版",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-huawei-wifi-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/ee55b939-aecd-49d0-a401-160d4e8888eb.jpg?x-bce-process=image/format,f_auto",
+          "width": 1150,
+          "height": 1150,
+          "alt": "华为发售随行 WiFi 6 Pro 轻享年包版",
+          "caption": "华为发售随行 WiFi 6 Pro 轻享年包版",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "车联网权益可以在发布与销售页放在同一张表，讲清期限、使用量和续订，对照车机实际可见的状态。这样套餐承诺在购车后仍可查。"
+    }
+  ],
+  "reading": {
+    "points": [
+      {
+        "title": "车展既能服务下订，也能测试设计偏好",
+        "text": "坦克 400 的上市价格能引导购车决策；零跑黑金版的实车展示能收集设计偏好。两类展品应设置不同的行动入口，分别观察询价与配置意向。",
+        "cases": [
+          {
+            "id": "tank400",
+            "sources": [
+              "source"
+            ]
+          },
+          {
+            "id": "d99",
+            "sources": [
+              "source"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "同一项辅助驾驶技术需要说明合作和适用条件",
+        "text": "坦克和本田都在向参观者讲辅助驾驶，但一个以家族上市为背景，一个强调本田与本土伙伴合作。传播上应同时注明车型、版本和用户可以体验的场景。",
+        "cases": [
+          {
+            "id": "tank400",
+            "sources": [
+              "source"
+            ]
+          },
+          {
+            "id": "avancier",
+            "sources": [
+              "source"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "把特定受众的兴趣做成可见的产品线索",
+        "text": "零跑使用车主参与的黑金设计，Supreme 联名使用统一的骨骼图案。邀请观众指出最想实购的元素，有助于区分拍照传播和配置需求。",
+        "cases": [
+          {
+            "id": "d99",
+            "sources": [
+              "source"
+            ]
+          },
+          {
+            "id": "supreme",
+            "sources": [
+              "source"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "updatedOn": "2026-12-02",
+  "archiveOnly": [
+    {
+      "id": "gac-faw-toyota-nov-disclosure",
+      "brand": "广汽集团",
+      "category": "重大合作",
+      "title": "广汽披露拟收购一汽丰田 50% 股权的进展",
+      "eventDate": "2026-11-28",
+      "facts": "上交所刊载广汽交易进展公告。广汽拟发行股份购买一汽持有的一汽丰田 50% 股权，并募集配套资金。港交所版本于 27 日披露。",
+      "why": "三方此前将两家合资企业的电动化、智能化写入合作框架。可继续追踪车型分工、技术导入或渠道服务何时出现可验证变化。",
+      "topics": [
+        "合资协同"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "上交所",
+          "label": "查看原文及发布资料",
+          "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-28/601238_20261128_8SZ2.pdf",
+          "supports": "事件内容与时间",
+          "publishedOn": "2026-11-28"
+        },
+        {
+          "id": "framework",
+          "name": "广汽官网",
+          "url": "https://www.gacgroup.com/cn/news/detail?baseid=19194",
+          "label": "查看广汽官网原文",
+          "publishedOn": "2026-10-08",
+          "supports": "10 月已公布的三方战略框架"
+        },
+        {
+          "id": "hkex",
+          "name": "港交所",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112700705.pdf",
+          "label": "查看港交所原文",
+          "publishedOn": "2026-11-27",
+          "supports": "港股披露时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "这次披露处在什么阶段",
+          "paragraphs": [
+            "9 月已公布拟发行股份收购股权的安排，10 月三方又签署合作框架。11 月 28 日的披露属于进展更新。车型分工、渠道整合或消费者权益的具体变化，仍应等待后续独立披露。"
+          ],
+          "sources": [
+            "source",
+            "framework",
+            "hkex"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/gac-disclosure.jpg",
+          "width": 595,
+          "height": 842,
+          "alt": "交易进展公告首页",
+          "caption": "交易进展公告首页",
+          "credit": "广汽集团经港交所披露",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112700705.pdf",
+          "label": "查看原始物料"
+        }
+      ]
+    },
+    {
+      "id": "barrie-b1ock-hirst",
+      "brand": "BARRIE",
+      "category": "艺术联名",
+      "title": "BARRIE 与 B1OCK 用快闪呈现 Damien Hirst 联名",
+      "eventDate": "2026-11-17",
+      "facts": "上海恒隆广场限时空间展出波点、蝴蝶主题羊绒作品及品牌经典系列。空间 11 月 17 日开放，品牌星球于 28 日报道。",
+      "why": "让艺术家的视觉语言出现在材料、工艺和陈列三个层面，观众可以从现场看懂合作如何进到产品。",
+      "topics": [
+        "艺术联名"
+      ],
+      "sources": [
+        {
+          "id": "brandstar",
+          "name": "品牌星球",
+          "url": "https://www.brandstar.com.cn/articles/barrie-b1ock-damien-hirst-shanghai-popup-20261117/",
+          "label": "查看品牌星球原文",
+          "publishedOn": "2026-11-28",
+          "supports": "展期、针织作品与现场图"
+        }
+      ],
+      "summarySources": [
+        "brandstar"
+      ],
+      "sections": [
+        {
+          "title": "把图案落到工艺与产品",
+          "paragraphs": [
+            "联名把绘画图案转为针织图案。对车企而言，联名可以先选一个能被触摸或近距离看到的部件，再围绕它组织现场叙事。"
+          ],
+          "sources": [
+            "brandstar"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/barrie-b1ock-hirst-0.jpg",
+          "width": 1100,
+          "height": 733,
+          "alt": "BARRIE发布资料配图",
+          "caption": "BARRIE发布资料配图",
+          "credit": "品牌星球",
+          "url": "https://files.sh.brandstar.com.cn/wordpress/brandstar-static/news-five-20261128/barrie-20261128-62-ff5e5fdbd9d1.jpg",
+          "label": "查看原始物料"
+        },
+        {
+          "image": "assets/media/barrie-b1ock-hirst-1.jpg",
+          "width": 1100,
+          "height": 733,
+          "alt": "BARRIE发布资料配图",
+          "caption": "BARRIE发布资料配图",
+          "credit": "品牌星球",
+          "url": "https://files.sh.brandstar.com.cn/wordpress/brandstar-static/news-five-20261128/barrie-20261128-63-19f4c5076cc9.jpg",
+          "label": "查看原始物料"
+        }
+      ]
+    }
+  ],
+  "leadCount": 2,
+  "coverageNote": "本期为短报，收录 9 条汽车新闻及 3 个跨界案例。头条附可核验的市场反馈，用户原帖样本有限。"
+}

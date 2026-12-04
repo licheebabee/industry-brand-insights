@@ -1,0 +1,911 @@
+{
+  "date": "2026-11-26",
+  "readMinutes": 5,
+  "news": [
+    {
+      "id": "xpeng-ai-day",
+      "brand": "小鹏",
+      "category": "重大活动",
+      "topics": [
+        "品牌定位",
+        "技术传播",
+        "用户权益"
+      ],
+      "title": "小鹏发布图灵架构，IRON 登台演讲",
+      "eventDate": "2026-11-25",
+      "facts": "小鹏在广州科技日发布图灵具身智能架构，介绍汽车和机器人如何共用软硬件。人形机器人 IRON 登台演讲并回答媒体提问。",
+      "why": "IRON 的现场问答让观众看到机器人怎样与人交流。对车主来说，更直接的消息是智驾何时收费、谁能保留原有权益。",
+      "summarySources": [
+        "xpeng",
+        "nbd",
+        "bjnews"
+      ],
+      "sources": [
+        {
+          "id": "xpeng",
+          "name": "小鹏官网",
+          "label": "阅读科技日新闻稿",
+          "supports": "图灵架构、门店试岗和车辆功能推送计划",
+          "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174",
+          "publishedOn": "2026-11-25"
+        },
+        {
+          "id": "nbd",
+          "name": "每日经济新闻",
+          "label": "查看订阅安排",
+          "supports": "计划上线时间、新老车主权益和定价披露安排",
+          "url": "https://www.nbd.com.cn/articles/2026-11-25/4658648.html",
+          "publishedOn": "2026-11-25"
+        },
+        {
+          "id": "bjnews",
+          "name": "新京报",
+          "label": "阅读现场报道",
+          "supports": "IRON 登台演讲和现场互动",
+          "url": "https://www.bjnews.com.cn/detail/1795616825168791.html",
+          "publishedOn": "2026-11-25"
+        }
+      ],
+      "media": [
+        {
+          "image": "./assets/media/xpeng-ai-day.webp",
+          "width": 1728,
+          "height": 1152,
+          "alt": "蓝色舞台灯光下，何小鹏与人形机器人 IRON 站在小鹏科技日台上",
+          "caption": "2026 小鹏科技日现场",
+          "credit": "小鹏官方图",
+          "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-25/c4c0a69170df4faa97f6111a4cdcc7b0.jpg?name=news261125",
+          "label": "查看小鹏官方现场图"
+        },
+        {
+          "image": "./assets/media/xpeng-iron-stage.webp",
+          "width": 1440,
+          "height": 960,
+          "alt": "银白色人形机器人 IRON 和身穿蓝色上衣的何小鹏同台",
+          "caption": "IRON 与何小鹏同台",
+          "credit": "小鹏官方图",
+          "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-25/b2d739b7343d4131b5840eda59f5dc48.jpg",
+          "label": "查看官网原图"
+        }
+      ],
+      "sections": [
+        {
+          "title": "广州科技日公布了什么",
+          "paragraphs": [
+            "11 月 25 日，小鹏在广州发布图灵具身智能架构。按官方说明，这套架构把感知、决策与动作执行连接起来，覆盖智能汽车与人形机器人，分别处理任务规划、实时判断和控制执行。",
+            "IRON 在现场用中英文演讲，与何小鹏对谈并回答媒体提问。小鹏把门店接待列为先期试用场景，计划于 2027 年一季度让 IRON 到门店试岗，目标是二季度正式对外发布。"
+          ],
+          "sources": [
+            "xpeng",
+            "bjnews"
+          ]
+        },
+        {
+          "title": "自适应减速与智驾订阅各有时间表",
+          "paragraphs": [
+            "小鹏在会上展示自适应减速功能。按官方介绍，驾驶员松开加速踏板后，车辆会结合道路状况调整减速和能量回收，首批软件推送计划在 2026 年 12 月开始。",
+            "何小鹏宣布，图灵 AI 智驾订阅计划在 2027 年二季度面向全球新购车用户推出。老车主及订阅服务上线前下订的用户继续享有已有智驾权益，订阅定价与具体方案待公布。"
+          ],
+          "sources": [
+            "xpeng",
+            "nbd"
+          ]
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "conclusion": "发帖者关注收费何时开始、哪些车主保留原有权益。",
+            "entries": [
+              {
+                "author": "王玮晨",
+                "platform": "微博",
+                "date": "2026-11-25",
+                "quote": "小鹏明年第二季度，智驾也要开启付费订阅模式了。",
+                "url": "https://www.sina.cn/news/detail/5369158948882907.html"
+              },
+              {
+                "author": "孙少军09",
+                "platform": "微博",
+                "date": "2026-11-25",
+                "quote": "服务开启前下订用户，智驾权益终身不变。",
+                "url": "https://www.sina.cn/news/detail/5369157711298893.html"
+              }
+            ]
+          },
+          {
+            "conclusion": "对收费本身，有人表示意外，也有人认可订阅模式。",
+            "entries": [
+              {
+                "author": "旌旗超智能",
+                "platform": "微博",
+                "date": "2026-11-25",
+                "quote": "小鹏智驾也要收钱了[傻眼]",
+                "url": "https://www.sina.cn/news/detail/5369154494270308.html"
+              },
+              {
+                "author": "小特叔叔",
+                "platform": "微博",
+                "date": "2026-11-25",
+                "quote": "软件，订阅制才是有出路的。",
+                "url": "https://www.sina.cn/news/detail/5369156997485253.html"
+              }
+            ]
+          }
+        ]
+      },
+      "keyPoints": [
+        {
+          "title": "门店试岗",
+          "text": "小鹏计划让 IRON 于 2027 年一季度到门店试岗，二季度正式对外发布。"
+        },
+        {
+          "title": "智驾订阅",
+          "text": "计划于 2027 年二季度向全球新购车用户推出。老车主及上线前下订用户保留已有权益，价格待公布。"
+        }
+      ]
+    },
+    {
+      "id": "bmw-ix3-china",
+      "brand": "宝马",
+      "category": "新车上市",
+      "topics": [
+        "豪华定位",
+        "渠道定价",
+        "中国本土化"
+      ],
+      "title": "宝马在中国上市新世代 iX3，同步开启交付",
+      "eventDate": "2026-11-25",
+      "facts": "宝马新世代首款国产车型 iX3 正式上市并交付。三款车型的全国统一价为 26.99 万元起，沿用 8 月公布的预订价格。",
+      "why": "预订时就知道上市价，让用户可以提前比较配置和预算。门店、线上订购页和交付环节能否按同一规则报价，关系到消费者对统一定价的信任。",
+      "sources": [
+        {
+          "id": "cctv",
+          "name": "央视网",
+          "label": "阅读上市及交付报道",
+          "supports": "11 月 25 日上市、开启交付和线上订购渠道",
+          "url": "https://auto.cctv.cn/2026/11/26/ARTI87IbEORtH8wmT73ietrP261125.shtml",
+          "publishedOn": "2026-11-26"
+        },
+        {
+          "id": "bmw",
+          "name": "宝马集团新闻中心",
+          "label": "查看官方定价",
+          "supports": "全国统一价、三款车型及预订与上市同价安排",
+          "url": "https://newsroom.bmwgroup.com/apac/zh-chs/XinShiDaibmw-ix3KaiQiYuDingQuanGuoTongYiJie2699MoYuanQi/",
+          "publishedOn": "2026-08-21"
+        }
+      ],
+      "media": {
+        "image": "./assets/media/bmw-ix3.webp",
+        "width": 1280,
+        "height": 960,
+        "alt": "深色宝马新世代 iX3 驶过山间水面",
+        "caption": "新世代 BMW iX3",
+        "credit": "宝马集团官方图",
+        "url": "https://content.presspage.com/uploads/3242/8e7b56e7-2904-4cfa-b4fa-ec5df32ba057/1920_P90652618_highRes_-bmw-ix3-08-2026.jpg?10000",
+        "label": "查看宝马官方原图"
+      },
+      "sections": [
+        {
+          "title": "三款车型价格与订购方式",
+          "paragraphs": [
+            "宝马在 8 月开启预订时公布全国统一起价。30L 为 26.99 万元，40L xDrive 为 29.99 万元，50L xDrive 为 33.99 万元。11 月 25 日正式上市并开启交付，已有小订的客户可转大订。",
+            "消费者可在宝马中国微信小程序、My BMW App 或宝马中国官网订购。央视网报道，试驾车在 11 月陆续到达授权经销商，可联系当地门店预约。"
+          ],
+          "sources": [
+            "bmw",
+            "cctv"
+          ]
+        },
+        {
+          "title": "国产车型的电驱和辅助驾驶配置",
+          "paragraphs": [
+            "iX3 是新世代首款国产车型，全系采用第六代 BMW eDrive 和 800 伏高压平台。30L 搭载磷酸铁锂电池，40L xDrive 和 50L xDrive 采用大圆柱电池。",
+            "全系标配城市及高速领航驾驶辅助。央视网报道，这套系统基于 Momenta R7 世界模型，宝马的车辆控制系统负责协调动力、制动和转向。"
+          ],
+          "sources": [
+            "bmw",
+            "cctv"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aito-m7-presale",
+      "brand": "问界",
+      "category": "新车预售",
+      "topics": [
+        "车展传播",
+        "技术传播",
+        "用户权益"
+      ],
+      "title": "问界开启新 M7 预售，30.98 万元起",
+      "eventDate": "2026-11-26",
+      "facts": "鸿蒙智行宣布问界新 M7 开启预售，首批展车陆续到店。车型搭载华为乾崑智驾 ADS 5，并公布面向 L3 的全域冗余架构。",
+      "why": "问界在车展开幕前先公布预售价，让意向用户到店看车，再用车展介绍新技术。对外说明 ADS 5 时，应同时写清交付时能用的功能，以及 L3 功能开放需要满足的条件。",
+      "sources": [
+        {
+          "id": "presale",
+          "name": "IT之家",
+          "label": "阅读预售报道",
+          "supports": "预售价、到店进度、预订权益和辅助驾驶配置",
+          "url": "https://m.ithome.com/html/1032596.htm",
+          "publishedOn": "2026-11-26"
+        },
+        {
+          "id": "show",
+          "name": "IT之家",
+          "label": "查看车展亮相安排",
+          "supports": "11 月 27 日亮相预告及鸿蒙智行官图",
+          "url": "https://m.ithome.com/html/1031956.htm",
+          "publishedOn": "2026-11-25"
+        }
+      ],
+      "media": {
+        "image": "./assets/media/aito-m7-poster.webp",
+        "width": 624,
+        "height": 1109,
+        "alt": "问界新 M7 广州车展海报，绿色新车停在山景前",
+        "caption": "新 M7 广州车展预告",
+        "credit": "鸿蒙智行官图，IT之家刊载",
+        "url": "https://img.ithome.com/newsuploadfiles/2026/11/add24367-9b67-48c5-9439-632fcbefff2f.jpg",
+        "label": "查看官方海报"
+      },
+      "sections": [
+        {
+          "title": "预售、到店与车展安排",
+          "paragraphs": [
+            "11 月 26 日，鸿蒙智行公布问界新 M7 预售价 30.98 万元起。预订权益为支付 2,000 元意向金抵 5,000 元购车尾款，首批展车陆续到店。",
+            "品牌此前预告，新 M7 将于 11 月 27 日在广州车展亮相。车型延续增程和纯电两条动力路线，报道显示全系采用 800 伏高压架构。"
+          ],
+          "sources": [
+            "presale",
+            "show"
+          ]
+        },
+        {
+          "title": "本次公开的辅助驾驶升级",
+          "paragraphs": [
+            "新 M7 搭载华为乾崑智驾 ADS 5，公布了面向 L3 的全域冗余架构。与在售车型相比，C 柱增加一颗摄像头以补充侧后方感知，翼子板新增用于补盲的激光雷达。",
+            "本次披露的是车型的架构、传感器和预售安排。L3 功能的开放时间与使用范围需以后续准入和交付说明为准。"
+          ],
+          "sources": [
+            "presale"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "li-auto-quarter",
+      "brand": "理想",
+      "category": "公司经营",
+      "topics": [
+        "产品节奏",
+        "公司经营"
+      ],
+      "title": "理想发布三季报，计划拉长车型更新周期",
+      "eventDate": "2026-11-25",
+      "facts": "理想公布未经审计三季报，交付 99,964 辆，同比增长 7.2%。李想在业绩会上说，车型更新节奏将从一年一次调整为约两年一次。",
+      "why": "改款间隔拉长后，消费者更需要知道现款还会销售多久、已购车辆能收到哪些软件更新。门店和车主 App 应能给出一致的答复。",
+      "sources": [
+        {
+          "id": "ir",
+          "name": "理想汽车投资者关系",
+          "label": "阅读三季报",
+          "supports": "季度交付、营收和毛利率",
+          "url": "https://ir.lixiang.com/zh-hant/news-releases/news-release-details/li-auto-inc-announces-unaudited-third-quarter-2026-financial",
+          "publishedOn": "2026-11-25"
+        },
+        {
+          "id": "nbd",
+          "name": "每日经济新闻",
+          "label": "阅读业绩会报道",
+          "supports": "李想对车型更新节奏与新车型安排的说明",
+          "url": "https://www.nbd.com.cn/articles/2026-11-25/4659029.html",
+          "publishedOn": "2026-11-25"
+        }
+      ],
+      "sections": [
+        {
+          "title": "第三季度交付与财务表现",
+          "paragraphs": [
+            "11 月 25 日，理想汽车发布三季度未经审计业绩。报告期交付 99,964 辆，同比增长 7.2%。营收约 288 亿元，同比增长 5.4%，其中汽车销售收入约 271 亿元。",
+            "整体毛利率为 16.7%，净亏损约 3.10 亿元。公司预计四季度交付 11 万至 11.5 万辆，营收在 317 亿至 331 亿元之间。"
+          ],
+          "sources": [
+            "ir"
+          ]
+        },
+        {
+          "title": "业绩电话会公布车型更新安排",
+          "paragraphs": [
+            "李想在电话会上说，理想车型的更新节奏会从每年一次调整为约两年一次。公司仍计划在 2027 年补充 1 至 2 款独立车型，现有阵容按其表述暂无大范围改款安排。",
+            "李想把延长周期与整车验证时间联系起来，提出给车辆更多时间完成冬季和夏季测试。"
+          ],
+          "sources": [
+            "nbd"
+          ]
+        }
+      ],
+      "media": {
+        "image": "./assets/media/li-i6-2026.webp",
+        "width": 1080,
+        "height": 585,
+        "alt": "墨绿色 2026 款理想 i6 停在街旁",
+        "caption": "2026 款理想 i6",
+        "credit": "理想汽车官网图，每日经济新闻刊载",
+        "url": "https://smcos.cdmgiml.com/tx/test/others/200/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE2026-11-25220742-1795615679696_transcode.jpg",
+        "label": "查看理想 i6 配图"
+      }
+    },
+    {
+      "id": "nio-in-2026",
+      "brand": "蔚来",
+      "category": "重大活动",
+      "topics": [
+        "技术传播",
+        "用户权益",
+        "座舱体验"
+      ],
+      "title": "蔚来发布 NWM 3.0 和 NOMI Intelligence 4.0",
+      "eventDate": "2026-11-25",
+      "facts": "蔚来在创新科技日发布新版驾驶世界模型 NWM 3.0 和智能座舱系统 NOMI Intelligence 4.0，计划按不同平台分批推送。NWM 3.0 须待备案完成。",
+      "why": "车主真正需要确认的是自己的车会收到哪项更新、什么时候收到。按车型和软件平台公布进度，可以让发布会上的信息直接用于查询。",
+      "sources": [
+        {
+          "id": "nio",
+          "name": "蔚来官网",
+          "label": "阅读科技日公告",
+          "supports": "两项技术、车型平台和分阶段推送计划",
+          "url": "https://www.nio.com/news/20261125001",
+          "publishedOn": "2026-11-25"
+        }
+      ],
+      "media": {
+        "image": "./assets/media/nio-in-2026.webp",
+        "width": 1280,
+        "height": 960,
+        "alt": "蔚来创新科技日现场的大屏呈现蓝粉色山景与蔚来标识",
+        "caption": "NIO IN 2026 创新科技日现场",
+        "credit": "蔚来官方图",
+        "url": "https://cdn-udp-public.eu.nio.com/www-nio/admin-file-upload/0/2026-11-25/322575/NIO%20Showcases%20Its%20Latest%20Innovative%20Technologies%20at%20NIO%20IN%202026.jpg",
+        "label": "查看科技日官方原图"
+      },
+      "sections": [
+        {
+          "title": "用于辅助驾驶的 NWM 3.0",
+          "paragraphs": [
+            "11 月 25 日，蔚来在广州 NIO IN 创新科技日发布 NWM 3.0。蔚来称，通过算法、芯片与底盘控制协同优化，新版模型改善了车辆处理复杂路况和响应指令的效率。",
+            "蔚来的计划是完成相关备案后，从 12 月起向 Banyan、Cedar、Cedar S 和 Coconut+ 四个平台的用户分批推送。"
+          ],
+          "sources": [
+            "nio"
+          ]
+        },
+        {
+          "title": "NOMI Intelligence 4.0 的车机适配",
+          "paragraphs": [
+            "蔚来介绍，NOMI Intelligence 4.0 可理解用户的目标、规划步骤并调度车内功能。计划先随 Cedar 2.0.0 推出，首个版本于 12 月初提交备案。",
+            "Cedar S 与 Banyan 车型预计在完成适配后于 2027 年二季度更新，乐道的 Coconut 与 Coconut+ 平台计划后续纳入。"
+          ],
+          "sources": [
+            "nio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vw-guangzhou-ev-lineup",
+      "brand": "大众",
+      "category": "车展预告",
+      "topics": [
+        "品牌架构",
+        "中国本土化",
+        "车展传播"
+      ],
+      "title": "大众公布广州车展阵容，计划展出 14 款新能源车",
+      "eventDate": "2026-11-25",
+      "facts": "大众公布广州车展计划，14 款新能源车覆盖纯电、插混和增程，三家在华合资企业各有领衔车型。",
+      "why": "同一展台要讲清三个产品家族分别服务谁。车型数量提供规模感，现场导览和命名能否帮用户找到适合自己的车更值得看。",
+      "sources": [
+        {
+          "id": "vw",
+          "name": "大众汽车中国",
+          "label": "阅读车展阵容公告",
+          "supports": "产品家族、动力类型及展台安排",
+          "url": "https://vwcms.vw.com.cn/Home/PrePressReleaseDetail?id=279",
+          "publishedOn": "2026-11-25"
+        }
+      ],
+      "media": {
+        "image": "./assets/media/vw-guangzhou-2026.webp",
+        "width": 1000,
+        "height": 563,
+        "alt": "大众汽车 2026 广州车展阵容公告配图",
+        "caption": "大众汽车广州车展官方配图",
+        "credit": "大众汽车中国",
+        "url": "https://vwcms.vw.com.cn/Home/PrePressReleaseDetail?id=279",
+        "label": "查看发布原文及配图"
+      },
+      "sections": [
+        {
+          "title": "三个合资产品家族同台",
+          "paragraphs": [
+            "11 月 25 日，大众汽车中国宣布将在广州车展带来 14 款新能源车型。上汽大众由 ID. ERA 5X 领衔，另展出 ID. ERA 8X、9X 和 5S，以及途观 L ePro、帕萨特 ePro。",
+            "一汽-大众由家庭纯电轿车 ID. AURA L5 带队，ID. AURA T6 与两款插混车型同台。大众安徽以与众 09 为重点，同时展出与众 06、07、08。"
+          ],
+          "sources": [
+            "vw"
+          ]
+        },
+        {
+          "title": "车展发布与展示安排",
+          "paragraphs": [
+            "公告将品牌发布会排在 11 月 27 日 9:20 至 9:40。展台在广交会展馆 1.1 号馆，参展车从 11 月 27 日展至 12 月 6 日。",
+            "大众计划用 V 形布局展示三个新能源家族，并设置单独的科技体验区，集中呈现各车型使用的技术。"
+          ],
+          "sources": [
+            "vw"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "porsche-gt1-tribute",
+      "brand": "保时捷",
+      "category": "车型首发",
+      "topics": [
+        "赛车传承",
+        "中国本土化",
+        "高端定制"
+      ],
+      "title": "保时捷在广州首发 911 GT3 致敬车",
+      "eventDate": "2026-11-25",
+      "facts": "保时捷公布由中国团队发起的 911 GT3 定制项目，纪念 911 GT1 与珠海国际赛车场各自的 30 周年。",
+      "why": "这次本土化选择了具体的赛事和地点，并把赛道、赛车涂装做进实车。观众可以沿着设计细节找到品牌和中国市场的共同历史。",
+      "sources": [
+        {
+          "id": "porsche",
+          "name": "保时捷新闻中心",
+          "label": "阅读车型首发公告",
+          "supports": "首发地点、项目起源和赛车设计细节",
+          "url": "https://newsroom.porsche.com/en/2026/products/porsche-911-gt3-tribute-to-911-gt1-sonderwunsch-43828.html",
+          "publishedOn": "2026-11-25"
+        }
+      ],
+      "media": {
+        "image": "./assets/media/porsche-911-gt1-tribute.webp",
+        "width": 1280,
+        "height": 720,
+        "alt": "带蓝红赛车涂装的保时捷 911 GT3 致敬车",
+        "caption": "911 GT3 Tribute to 911 GT1",
+        "credit": "保时捷官方图",
+        "url": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=342302&w=1935&h=1089&crop=1&public=1&cs=be3f015fdaf52503",
+        "label": "查看保时捷官方图"
+      },
+      "sections": [
+        {
+          "title": "从珠海赛道的历史发起定制",
+          "paragraphs": [
+            "911 GT3 Tribute to 911 GT1 于 11 月 25 日在广州全球首发。项目由保时捷中国发起，由 Sonderwunsch 定制团队、Style Porsche 与 Studio F. A. Porsche 合作约一年半完成。",
+            "1996 年，911 GT1 首次亮相，珠海国际赛车场也在同年开放。保时捷新闻稿称，911 GT1 当年在珠海夺冠，这一经历成为本次定制的设计背景。"
+          ],
+          "sources": [
+            "porsche"
+          ]
+        },
+        {
+          "title": "把历史做进车身设计",
+          "paragraphs": [
+            "新车以 911 GT3 为基础，车身手绘涂装取材于当年赛车的蓝、红配色。尾翼侧板绘有珠海国际赛车场的赛道线，白色仪表台饰板和红色内饰细节也呼应当年的 911 GT1。"
+          ],
+          "sources": [
+            "porsche"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeekr-8x-bev-filing",
+      "brand": "极氪",
+      "category": "车型申报",
+      "topics": [
+        "产品矩阵",
+        "新能源技术",
+        "监管申报"
+      ],
+      "title": "极氪 8X 纯电版进入工信部公示",
+      "eventDate": "2026-11-25",
+      "facts": "极氪为 8X 申报纯电版，资料显示有 5 座和 6 座布局，采用前后双电机，合计功率 680 千瓦。",
+      "why": "极氪在同一车系补充纯电动力。后续传播需要用续航、补能和座舱场景解释不同车型如何选择。",
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "label": "阅读极氪 8X 申报报道",
+          "supports": "工信部第 414 批公示及该车申报信息",
+          "url": "https://m.ithome.com/html/1032518.htm",
+          "publishedOn": "2026-11-25"
+        }
+      ],
+      "media": {
+        "image": "./assets/media/zeekr-8x-bev-filing.webp",
+        "width": 666,
+        "height": 500,
+        "alt": "极氪 8X 纯电版申报外观图",
+        "caption": "极氪 8X 纯电版申报图",
+        "credit": "工信部申报资料，IT之家刊载",
+        "url": "https://img.ithome.com/newsuploadfiles/2026/11/8f638376-f674-4732-b397-a52b59e77621.jpg",
+        "label": "查看申报配图"
+      },
+      "sections": [
+        {
+          "title": "公告中的尺寸、座位和动力",
+          "paragraphs": [
+            "11 月 25 日公布的第 414 批拟发布产品信息中出现极氪 8X 纯电版。申报车长 5,100 毫米、宽 2,000 毫米、高 1,780 毫米，轴距为 3,069 毫米，提供 5 座和 6 座布局。",
+            "数据列出 310 千瓦和 370 千瓦两台电机，以及时代吉利供应的三元锂离子电池。申报最高车速为 260 公里/小时。正式售价和销售安排以极氪后续发布为准。"
+          ],
+          "sources": [
+            "ithome"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hyundai-global-ev-charger",
+      "brand": "现代汽车集团",
+      "category": "补能服务",
+      "topics": [
+        "服务标准",
+        "全球化",
+        "补能体验"
+      ],
+      "title": "现代汽车集团公布三品牌共用慢充设备",
+      "eventDate": "2026-11-25",
+      "facts": "现代汽车集团公开面向现代、起亚和捷尼赛思的统一慢充设备，计划 2027 年先在韩国推出，再进入海外市场。",
+      "why": "集团统一的是设备设计和使用流程，充电接口与功率仍按当地条件配置。对多品牌而言，共用标准也能用在售后体验。",
+      "sources": [
+        {
+          "id": "hmg",
+          "name": "现代汽车集团",
+          "label": "阅读慢充设备公告",
+          "supports": "三品牌共用、韩国规格与全球计划",
+          "url": "https://www.hyundaimotorgroup.co.kr/ko/news/hyundai-motor-group-hmg-global-slow-ev-charger-unveiled",
+          "publishedOn": "2026-11-25"
+        }
+      ],
+      "media": {
+        "image": "./assets/media/hyundai-hmg-slow-charger.webp",
+        "width": 1280,
+        "height": 720,
+        "alt": "停车场中的现代汽车集团立式和壁挂式慢充设备",
+        "caption": "HMG 慢充设备安装示意",
+        "credit": "现代汽车集团官方图",
+        "url": "https://www.hyundaimotorgroup.co.kr/image/upload/asset_library/MDA00000000000088018/ceb1e06e1dc1456aa97545f38f380ba9.jpg",
+        "label": "查看现代官方配图"
+      },
+      "sections": [
+        {
+          "title": "统一产品设计，并按市场适配",
+          "paragraphs": [
+            "这套设备由现代汽车与起亚主导规划、技术开发及设计，现代凯菲克参与开发并计划承担量产。面向韩国的版本公布了 7 千瓦及 11 千瓦输出，可做壁挂或落地安装，采用当地常用的 Type 1 接口。",
+            "集团计划于 2027 年从韩国开始投放，再进入美国、欧洲、印度等市场。各地版本会根据当地充电环境调整接口与功率。"
+          ],
+          "sources": [
+            "hmg"
+          ]
+        },
+        {
+          "title": "充电服务和维护功能",
+          "paragraphs": [
+            "设备支持远程控制、故障自检和无线软件更新，并加入可自动认证及结算的即插即充功能。集团计划让三品牌 App 后续支持查询充电状态、充电记录和预约。",
+            "安装布线部分与充电功能部分采用可分离设计，维护时可独立更换部件。设备在设计阶段也考虑了未来与家庭或电网双向供电服务的适配。"
+          ],
+          "sources": [
+            "hmg"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross": [
+    {
+      "id": "nike-gyakusou",
+      "brand": "耐克",
+      "category": "联名合作",
+      "topics": [
+        "联名传播",
+        "社群运营",
+        "场景零售"
+      ],
+      "title": "耐克与高桥盾重启 Gyakusou 跑步系列",
+      "eventDate": "2026-11-25",
+      "facts": "耐克发布 Gyakusou 自 2021 年以来的首个新系列，主打冬季跑步。系列将于 12 月 3 日在上海马拉松博览会等地点首发，并计划于 12 月 11 日在全球发售。",
+      "why": "把联名带到目标用户已经会去的活动，可以让产品当场被试用。汽车品牌做户外联名时，也可以让车主在真实试驾路线上使用配件，看看安装、收纳是否方便。",
+      "sources": [
+        {
+          "id": "nike",
+          "name": "耐克官方新闻中心",
+          "label": "阅读联名发布稿",
+          "supports": "系列回归、冬跑产品与首发场景",
+          "url": "https://about.nike.com/en/newsroom/releases/nike-gyakusou-returns-to-challenge-what-performance-running-looks-like-next",
+          "publishedOn": "2026-11-25"
+        }
+      ],
+      "media": [
+        {
+          "image": "./assets/media/nike-gyakusou.webp",
+          "width": 900,
+          "height": 600,
+          "alt": "身穿浅色 Gyakusou 跑步服的人群站在池塘旁的日式庭院中",
+          "caption": "Gyakusou 系列发布主视觉",
+          "credit": "耐克官方图",
+          "url": "https://about.nike.com/en/newsroom/releases/nike-gyakusou-returns-to-challenge-what-performance-running-looks-like-next",
+          "label": "查看官方图集"
+        },
+        {
+          "image": "./assets/media/nike-gyakusou-runners.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": "俯视画面中，身着浅色 Gyakusou 系列服装的跑者走过斑马线",
+          "caption": "Gyakusou 跑步系列街头视觉",
+          "credit": "耐克官方图",
+          "url": "https://nmp.about.nike.com/about/prod/252ec72b-90f1-4c72-802b-735b57f978a6/nike-gyakusou-2.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjoyNDAwLCJoZWlnaHQiOjMyMDB9LCJyZXNpemUiOnsid2lkdGgiOjM4NDB9fX0%3D&s=6cb93e3a39ce2cf883c40583619ead31eb6dbc9a1e89721517663064f7185066",
+          "label": "查看耐克官方原图"
+        }
+      ],
+      "sections": [
+        {
+          "title": "系列回归与产品组合",
+          "paragraphs": [
+            "耐克与日本设计师高桥盾在 11 月 25 日公布 Gyakusou 自 2021 年以来的首个新系列。产品围绕寒冷天气跑步，包括轻量羽绒外套、背心、跑步紧身裤和手套。",
+            "跑鞋包含 Alphafly 4 SP 和 Vomero Plus SP。官方把前者放在马拉松比赛场景，后者面向需要更高缓震的日常跑步。"
+          ],
+          "sources": [
+            "nike"
+          ]
+        },
+        {
+          "title": "让首发进入跑者已经聚集的地方",
+          "paragraphs": [
+            "系列将于 12 月 3 日在上海马拉松博览会、部分上海耐克门店、Undercover 和伦敦 Dover Street Market 等地点首发，12 月 11 日再通过耐克官网、SNKRS 与指定零售渠道面向全球发售。"
+          ],
+          "sources": [
+            "nike"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "balenciaga-le-city-tokyo",
+      "brand": "巴黎世家",
+      "category": "零售活动",
+      "topics": [
+        "联名传播",
+        "品牌档案",
+        "体验零售"
+      ],
+      "title": "巴黎世家在东京开设 Le City 25 周年快闪",
+      "eventDate": "2026-11-25",
+      "facts": "巴黎世家在伊势丹新宿店开设快闪，展出与达明安·赫斯特合作的 Le City 限量系列，活动至 12 月 1 日。",
+      "why": "周年项目同时给经典产品提供历史档案与新的视觉体验。汽车品牌也可以让历史车型、用户故事和当代设计在同一活动里互相解释。",
+      "sources": [
+        {
+          "id": "isetan",
+          "name": "伊势丹新宿店",
+          "label": "查看快闪活动公告",
+          "supports": "活动日期、地点及联名展示",
+          "url": "https://www.mistore.jp/store/shinjuku/shops/luxury/designer/shopnews_list/shopnews050.html",
+          "publishedOn": "2026-11-25"
+        },
+        {
+          "id": "bal",
+          "name": "巴黎世家日本官网",
+          "label": "查看 Le City 周年项目",
+          "supports": "东京两处活动与品牌档案策展内容",
+          "url": "https://www.balenciaga.com/en-jp/balenciaga-le-city-house-japan"
+        }
+      ],
+      "media": [
+        {
+          "image": "./assets/media/balenciaga-le-city-japan.webp",
+          "width": 1100,
+          "height": 619,
+          "alt": "巴黎世家东京 Le City 周年项目官方视觉",
+          "caption": "东京 Le City 周年项目",
+          "credit": "巴黎世家官方图",
+          "url": "https://balenciaga.dam.kering.com/asset/fbe7b79f-4005-4828-a1b2-7a80f149e09e/Medium/EDITO_DK_TEASER.jpg",
+          "label": "查看周年项目配图"
+        },
+        {
+          "image": "./assets/media/balenciaga-isetan-hirst.webp",
+          "width": 1280,
+          "height": 1280,
+          "alt": "伊势丹快闪展出的巴黎世家与赫斯特联名手袋",
+          "caption": "赫斯特合作系列",
+          "credit": "伊势丹新宿店官网图",
+          "url": "https://www.mistore.jp/shinjuku/shops/luxury/designer/shopnews_list/shopnews050/_jcr_content/root/sectioning_235533930/sectioning/sectioning_374231828/sectioning/sectioning/sectioning_119669614/sectioning_copy/image.coreimg.jpeg/1794720035783/8657602ac1w1184-f.jpeg",
+          "label": "查看活动配图"
+        }
+      ],
+      "sections": [
+        {
+          "title": "新宿快闪如何呈现艺术联名",
+          "paragraphs": [
+            "11 月 25 日至 12 月 1 日，伊势丹新宿店本馆一层 The Stage 举办 Le City 25 周年快闪。受邀合作的艺术家达明安·赫斯特将蝴蝶轮廓和彩色圆点融入系列创作。",
+            "快闪用蝴蝶图案和赫斯特签名霓虹布置橱窗，店内放大陈列联名设计元素，灯箱则展示新一季 Le City 广告视觉。"
+          ],
+          "sources": [
+            "isetan",
+            "bal"
+          ]
+        },
+        {
+          "title": "同一周年项目的青山档案展",
+          "paragraphs": [
+            "巴黎世家从 11 月 18 日起在东京青山旗舰店举办 Le City House。展览用 2001 年以来的时装大片、媒体报道和街拍照片回顾包款历史，还展出收藏者曾放进 Le City 包里的手写便条和旧电子设备。"
+          ],
+          "sources": [
+            "bal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "huawei-mate-x8-launch",
+      "brand": "华为终端",
+      "category": "新品发布",
+      "topics": [
+        "产品家族",
+        "技术传播",
+        "跨设备生态"
+      ],
+      "title": "华为发布 Mate X8 与多款鸿蒙设备",
+      "eventDate": "2026-11-24",
+      "facts": "华为在 Mate X8 发布会上同步亮相轻薄手机、折叠电脑及手表。Mate X8 定价 12,999 元起，计划 12 月 4 日开售。",
+      "why": "以一款旗舰作为发布会入口，可以把不同硬件放进同一套使用场景。汽车品牌展示车、手机和家庭设备的联动，也需要给出一件可以完整演示的任务。",
+      "sources": [
+        {
+          "id": "huawei",
+          "name": "华为官网",
+          "label": "查看新品发布会",
+          "supports": "正式发布的产品与现场内容",
+          "url": "https://consumer.huawei.com/cn/press/events/2026/huawei-mate-x8-and-all-scenario-new-product-launch-event/",
+          "publishedOn": "2026-11-24"
+        },
+        {
+          "id": "xinhua",
+          "name": "新华网",
+          "label": "阅读新品与定价报道",
+          "supports": "发布会日期、产品配置与销售安排",
+          "url": "https://www.xinhuanet.com/tech/20261125/183b44374e6c40c6844c9bcaa8877f66/c.html",
+          "publishedOn": "2026-11-25"
+        }
+      ],
+      "media": [
+        {
+          "image": "./assets/media/huawei-mate-x8.webp",
+          "width": 831,
+          "height": 277,
+          "alt": "华为 Mate X8 发布配图",
+          "caption": "HUAWEI Mate X8 发布配图",
+          "credit": "新华网刊载",
+          "url": "https://www.xinhuanet.com/tech/20261125/183b44374e6c40c6844c9bcaa8877f66/20261125183b44374e6c40c6844c9bcaa8877f66_202611255ceff59c20dd45ee87f2598fc6f7ab48.png",
+          "label": "查看 Mate X8 配图"
+        },
+        {
+          "image": "./assets/media/huawei-mate-90-air.webp",
+          "width": 831,
+          "height": 276,
+          "alt": "华为 Mate 90 Air 发布配图",
+          "caption": "HUAWEI Mate 90 Air 发布配图",
+          "credit": "新华网刊载",
+          "url": "https://www.xinhuanet.com/tech/20261125/183b44374e6c40c6844c9bcaa8877f66/20261125183b44374e6c40c6844c9bcaa8877f66_20261125db0e31555b8841b09f1f11fd0a0a2c45.png",
+          "label": "查看 Mate 90 Air 配图"
+        }
+      ],
+      "sections": [
+        {
+          "title": "折叠旗舰在发布会上亮相",
+          "paragraphs": [
+            "11 月 24 日，华为公布 Mate X8。新品外屏为 6.54 英寸，内屏为 8.2 英寸，推出五款配色，并支持华为睿影 Z10 模块相机。新华网次日报道，Mate X8 建议零售价 12,999 元起，计划在 12 月 4 日 10:08 正式开售。"
+          ],
+          "sources": [
+            "huawei",
+            "xinhua"
+          ]
+        },
+        {
+          "title": "同场发布覆盖手机、电脑与穿戴设备",
+          "paragraphs": [
+            "同场发布的 Mate 90 Air 主打轻薄直板形态，WATCH Air 是华为首款以 Air 命名的穿戴产品。MateBook Fold S 展开后为 14.7 英寸，闭合后是 10.2 英寸形态。",
+            "华为还在现场介绍鸿蒙设备覆盖规模。按新华网转述，华为表示搭载 HarmonyOS 5、6 或 7 的手机、平板和电脑已超过一亿台。"
+          ],
+          "sources": [
+            "huawei",
+            "xinhua"
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "points": [
+      {
+        "title": "智能功能发布要回答谁能用、何时能用",
+        "text": "小鹏给出了自适应减速推送和智驾订阅的两个时间点，蔚来按平台安排辅助驾驶与座舱升级，问界在预售时公布面向 L3 的技术架构。几场发布反映出，智能化传播的重点正在从介绍功能延伸到说明交付安排。品牌发布时可以按车型列出可用功能、预计上线时间和使用条件，让车主查到与自己相关的信息。",
+        "cases": [
+          {
+            "id": "xpeng-ai-day",
+            "sources": [
+              "xpeng",
+              "nbd"
+            ]
+          },
+          {
+            "id": "nio-in-2026",
+            "sources": [
+              "nio"
+            ]
+          },
+          {
+            "id": "aito-m7-presale",
+            "sources": [
+              "presale"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "定价、改款和补能服务都在塑造品牌体验",
+        "text": "宝马沿用全国统一预订价，理想提出约两年一次的车型更新周期，现代旗下三个品牌共用同一款家用充电器设计，再按地区适配接口。报价、改款节奏和服务范围都关系到用户的购买和使用计划。让购车页、门店和车主 App 给出一致的说法，是品牌兑现这些承诺的一部分。",
+        "cases": [
+          {
+            "id": "bmw-ix3-china",
+            "sources": [
+              "bmw"
+            ]
+          },
+          {
+            "id": "li-auto-quarter",
+            "sources": [
+              "nbd"
+            ]
+          },
+          {
+            "id": "hyundai-global-ev-charger",
+            "sources": [
+              "hmg"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "用车展、门店和赛事讲清产品的来历和用途",
+        "text": "保时捷把珠海赛道图案用在致敬车型上，巴黎世家用档案展和艺术联名呈现包款历史，耐克安排冬跑联名在马拉松博览会亮相。车展能让参观者看到设计细节，门店能把新品和旧款档案放在一起，赛事能吸引真正有试用需求的人。衡量活动效果时，可以看用户离场后能否说清设计的出处或产品适合的场景。",
+        "cases": [
+          {
+            "id": "porsche-gt1-tribute",
+            "sources": [
+              "porsche"
+            ]
+          },
+          {
+            "id": "balenciaga-le-city-tokyo",
+            "sources": [
+              "isetan",
+              "bal"
+            ]
+          },
+          {
+            "id": "nike-gyakusou",
+            "sources": [
+              "nike"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

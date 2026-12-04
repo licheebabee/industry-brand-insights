@@ -1,0 +1,850 @@
+{
+  "date": "2026-12-03",
+  "leadCount": 2,
+  "readMinutes": 4,
+  "news": [
+    {
+      "id": "et5t2-d3",
+      "brand": "蔚来",
+      "category": "预订与交付计划",
+      "title": "蔚来公布全新 ET5T 预订、试驾和交付安排",
+      "eventDate": "2026-12-03",
+      "facts": "蔚来联合创始人秦力洪披露，全新 ET5T 计划 12 月 19 日 NIO Day 发布并开启预订，2027 年 3 月开放试驾、4 月正式交付。",
+      "topics": [
+        "预订与交付计划"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "汽车之家",
+          "url": "https://www.autohome.com.cn/news/202612/1318849.html",
+          "publishedOn": "2026-12-03",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        },
+        {
+          "id": "schedule",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1036376.htm",
+          "publishedOn": "2026-12-03",
+          "label": "阅读原文",
+          "supports": "预订、试驾与交付时间"
+        },
+        {
+          "id": "detail",
+          "name": "新浪财经",
+          "url": "https://finance.sina.com.cn/china/gncj/2026-12-03/doc-inkavqek9044709.shtml",
+          "publishedOn": "2026-12-03",
+          "label": "阅读原文",
+          "supports": "公开说明及三阶段计划"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "三个时间点分别对应什么",
+          "paragraphs": [
+            "12 月为发布和预订，次年 3 月可按实际开放安排体验，4 月才进入计划交付。预订资格、退款规则和预计交付顺序需以品牌后续页面为准。"
+          ],
+          "sources": [
+            "source",
+            "detail"
+          ]
+        },
+        {
+          "title": "进一步观察｜预订用户能否提前判断自己的试驾和交付时间",
+          "paragraphs": [
+            "核对 NIO Day 后的预订页与用户协议，再对照 3 月门店试驾预约页和 4 月首批车主交付帖。逐项记录配置、城市和实际时间。"
+          ],
+          "sources": [
+            "schedule",
+            "detail"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-et5t2-d3-1.jpg",
+          "url": "http://www2.autoimg.cn/chejiahaodfs/g33/M07/31/DE/620x0_1_autohomecar__ChxpVWsDpYiAPRvZAAIeZpadEeE535.jpg",
+          "width": 1150,
+          "height": 1070,
+          "alt": "蔚来公布全新 ET5T 预订、试驾和交付安排",
+          "caption": "蔚来公布全新 ET5T 预订、试驾和交付安排",
+          "credit": "汽车之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-et5t2-d3-2.jpg",
+          "url": "http://www2.autoimg.cn/chejiahaodfs/g34/M01/35/0D/620x0_1_autohomecar__ChtpWGsDpU6AOffIABVexsWWN0s357.png",
+          "width": 1150,
+          "height": 821,
+          "alt": "蔚来公布全新 ET5T 预订、试驾和交付安排",
+          "caption": "蔚来公布全新 ET5T 预订、试驾和交付安排",
+          "credit": "汽车之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "detailIntro": [
+        "12 月 3 日，蔚来联合创始人秦力洪介绍全新 ET5T 的计划。12 月 19 日 NIO Day 拟发布并开启预订，2027 年 3 月安排试驾，4 月正式交付。三个时间对应不同的购车阶段。",
+        "这次披露的是中国市场新款的时间表。此次发言未列出售价、完整配置及预订权益。现款车主关于续航、换电和乘坐的记录可帮助理解需求，放到新车上仍需按正式配置和试驾核对。"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "conclusion": "市场反馈｜媒体报道把预订、试驾及交付节点作为新增信息。",
+            "focus": "中国市场全新 ET5T 预订计划",
+            "entries": [
+              {
+                "author": "汽车之家",
+                "platform": "汽车之家",
+                "date": "2026-12-03",
+                "url": "https://www.autohome.com.cn/news/202612/1318849.html",
+                "text": "聚焦 12 月 19 日发布计划与次年 4 月交付。",
+                "scope": "中国市场全新 ET5T 预订计划"
+              },
+              {
+                "author": "观点网",
+                "platform": "观点网",
+                "date": "2026-12-03",
+                "url": "https://www.guandian.hk/article/20261203/10087485.html",
+                "text": "将正式发布、开启预订和计划交付分开标注。",
+                "scope": "中国市场全新 ET5T 预订计划"
+              }
+            ],
+            "kind": "market",
+            "detailEntries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "date": "2026-12-03",
+                "url": "https://m.ithome.com/html/1036376.htm",
+                "text": "报道标出了中国市场新车试驾和提车计划。",
+                "scope": "中国市场全新 ET5T 预订计划"
+              },
+              {
+                "author": "新浪财经",
+                "platform": "新浪财经",
+                "date": "2026-12-03",
+                "url": "https://finance.sina.com.cn/china/gncj/2026-12-03/doc-inkavqek9044709.shtml",
+                "text": "以发布活动、试驾及正式交付三个节点组织报道。",
+                "scope": "中国市场全新 ET5T 预订计划"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "conclusion": "用户反馈｜前序车型车主把旅行车形态、日常补能、座舱舒适和服务放在同一套购车判断里。",
+            "focus": "以下是原帖观点摘要，已标注具体款型或讨论背景。",
+            "entries": [
+              {
+                "author": "心如止水孔AE767D",
+                "platform": "汽车之家口碑",
+                "date": "2026-06-09",
+                "url": "https://k.autohome.com.cn/detail/view_01ktn6734v6mw3cc1n64wg0000.html",
+                "text": "家里已有 SUV，仍选择旅行车，主要看重轿车的驾驶感受。",
+                "scope": "中国｜2026 款自然奇境版 100kWh Touring"
+              },
+              {
+                "author": "kanohjh",
+                "platform": "汽车之家口碑",
+                "date": "2025-08-08",
+                "url": "https://k.autohome.com.cn/detail/view_01k23wjas26mv3cchq64sg0000.html",
+                "text": "家里无法装充电桩，把换电能力作为选车条件。",
+                "scope": "中国｜2025 款 75kWh Touring"
+              },
+              {
+                "author": "itsol",
+                "platform": "汽车之家口碑",
+                "date": "2025-08-25",
+                "url": "https://k.autohome.com.cn/detail/view_01k3fwh1w86mv3ed1h64t00000.html",
+                "text": "对比此前版本，认为座椅和视野有改善，同时仍觉得地台偏高。",
+                "scope": "中国｜2025 款 75kWh Touring"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "石家庄车友6644397",
+                "platform": "汽车之家口碑",
+                "date": "2025-01-28",
+                "url": "https://k.autohome.com.cn/detail/view_01jjnsx6766mtk8d9j64rg0000.html",
+                "text": "看重车尾造型和旅行车的承载空间，家和公司附近的换电站影响了选择。",
+                "scope": "中国｜2024 款 75kWh Touring"
+              },
+              {
+                "author": "Runic华",
+                "platform": "汽车之家口碑",
+                "date": "2025-06-09",
+                "url": "https://k.autohome.com.cn/detail/view_01jx9zgge56mv32e1h6mv00000.html",
+                "text": "提车半年多后结合跨省自驾和通勤回顾补能体验。",
+                "scope": "中国｜2024 款 75kWh Touring"
+              },
+              {
+                "author": "NinaYuYu",
+                "platform": "汽车之家口碑",
+                "date": "2024-11-19",
+                "url": "https://k.autohome.com.cn/detail/view_01jd1t6srx6mt3jchj70vg0000.html",
+                "text": "把机场驾享接送和在线客服响应作为自己最满意的服务体验。",
+                "scope": "中国｜2024 款 75kWh Touring"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "porsche-d3",
+      "brand": "保时捷",
+      "category": "车型设计预告",
+      "title": "保时捷公开纯电 718 Boxster 设计草图",
+      "eventDate": "2026-12-02",
+      "facts": "保时捷公开纯电 718 Boxster 的设计草图，保留双座敞篷形态。完整车型预计于 2027 年一季度亮相。",
+      "topics": [
+        "车型设计预告"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1036071.htm",
+          "publishedOn": "2026-12-03",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        },
+        {
+          "id": "prototype",
+          "name": "保时捷新闻室",
+          "url": "https://pnr-prd2-pub1.newsroom.porsche.com/zh/2026/product/cn-porsche-all-electric-718-boxster-development-43832.html",
+          "publishedOn": "2026-11-24",
+          "label": "阅读原文",
+          "supports": "首发窗口、生产地及研发背景"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "公开配置属于哪个阶段",
+          "paragraphs": [
+            "品牌披露的是原型车和设计方向，本次草图有助于辨认敞篷比例与外观。车型的标配、选装与地区销售范围应等待量产配置表。"
+          ],
+          "sources": [
+            "source",
+            "prototype"
+          ]
+        },
+        {
+          "title": "进一步观察｜纯电车能否延续 718 的驾驶辨识度",
+          "paragraphs": [
+            "首发后把新车配置表与独立试驾逐项对照，查看低坐姿、转向反馈及模拟声浪等体验在各版本如何提供，并记录它们能否吸引现有 Boxster 车主。"
+          ],
+          "sources": [
+            "source",
+            "prototype"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-porsche-d3-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/e2176ad0-28a6-48ea-bdd3-99e44e8414a2.png?x-bce-process=image/format,f_auto",
+          "width": 1150,
+          "height": 645,
+          "alt": "保时捷公开纯电 718 Boxster 设计草图",
+          "caption": "保时捷公开纯电 718 Boxster 设计草图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-porsche-d3-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/75a3ac2e-ada3-408f-8350-929e8b359a18.png?x-bce-process=image/format,f_auto",
+          "width": 1150,
+          "height": 645,
+          "alt": "保时捷公开纯电 718 Boxster 设计草图",
+          "caption": "保时捷公开纯电 718 Boxster 设计草图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "detailIntro": [
+        "保时捷先在 11 月的研发披露中介绍纯电 718 Boxster 的原型车，并确认计划于 2027 年第一季度全球首发。当地时间 12 月 2 日公布设计草图，中文报道于 12 月 3 日刊出。",
+        "草图展示的是双座敞篷的车身形态。保时捷已公开量产地点为斯图加特祖文豪森，最终量产规格、中国市场上市时间及售价仍待公布。"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "conclusion": "市场反馈｜首批报道聚焦双座敞篷比例及纯电车型的发布节奏。",
+            "focus": "全球车型｜纯电 718 Boxster 草图及原型车阶段",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "date": "2026-12-03",
+                "url": "https://m.ithome.com/html/1036071.htm",
+                "text": "以双座敞篷和明年一季度见为重点。",
+                "scope": "全球车型｜纯电 718 Boxster 草图及原型车阶段"
+              },
+              {
+                "author": "网通社",
+                "platform": "网通社",
+                "date": "2026-12-03",
+                "url": "https://auto.news18a.com/news/storys_320803.html",
+                "text": "从车身比例切入，关注品牌如何延续中置跑车的设计思路。",
+                "scope": "全球车型｜纯电 718 Boxster 草图及原型车阶段"
+              }
+            ],
+            "kind": "market",
+            "detailEntries": [
+              {
+                "author": "VNAuto",
+                "platform": "VNAuto",
+                "date": "2026-12-03",
+                "url": "https://vnauto.net/zh/2026/12/03/porsche-officially-unveils-new-generation-718-boxster-electric-sports-car-design-following-prototype-testing/",
+                "text": "将设计披露放在原型车测试之后，介绍品牌对外发布的阶段。",
+                "scope": "全球车型｜纯电 718 Boxster 草图及原型车阶段"
+              },
+              {
+                "author": "VMax.si",
+                "platform": "VMax.si",
+                "date": "2026-12-03",
+                "url": "https://en.vmax.si/2026/12/03/porsche-718-boxster-electric-first-sketch/",
+                "text": "将草图与 Boxster 诞生三十周年的内容放在一起报道。",
+                "scope": "全球车型｜纯电 718 Boxster 草图及原型车阶段"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "conclusion": "用户反馈｜海外购车与原型车讨论集中在车重、驾驶个性、保养和未来价格。",
+            "focus": "以下是原帖观点摘要，已标注具体款型或讨论背景。",
+            "entries": [
+              {
+                "author": "-zthomas-",
+                "platform": "Reddit",
+                "date": "2026-11-24",
+                "url": "https://www.reddit.com/r/Porsche/comments/1y4izx2/",
+                "text": "这位自述为 981 GTS 手动车主的发帖者觉得原型车的动力反馈有趣，仍担心额外重量影响自己的购买意愿。",
+                "scope": "海外讨论｜981 GTS 车主读原型车报道"
+              },
+              {
+                "author": "That_Brown_Man",
+                "platform": "Reddit",
+                "date": "2026-11-24",
+                "url": "https://www.reddit.com/r/Porsche/comments/1y4izx2/comment/19t4of0i2qc5f/",
+                "text": "追问结构化电池可能怎样影响维修或更换成本。",
+                "scope": "海外讨论｜纯电 718 原型车"
+              },
+              {
+                "author": "spas2k",
+                "platform": "Reddit",
+                "date": "2026-10-20",
+                "url": "https://www.reddit.com/r/boxster/comments/1xaxbsy/comment/19red2lrdcffp/",
+                "text": "想等价格回落再考虑购入，讨论重点是未来二手价格。",
+                "scope": "海外讨论｜纯电 718 购车预期"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "CloneClem",
+                "platform": "Reddit",
+                "date": "2026-11-24",
+                "url": "https://www.reddit.com/r/Porsche/comments/1y4izx2/comment/19t4npqf2j11g/",
+                "text": "把帖子讨论的原型车重量和自己现在的车作比较。",
+                "scope": "海外讨论｜纯电 718 原型车"
+              },
+              {
+                "author": "avoidhugeships",
+                "platform": "Reddit",
+                "date": "2026-10-20",
+                "url": "https://www.reddit.com/r/boxster/comments/1xaxbsy/comment/19ri3md1yyty8/",
+                "text": "担心电动化后的车重和驾驶个性，仅依据发布前资料表达预期。",
+                "scope": "海外讨论｜纯电 718 外观预览"
+              },
+              {
+                "author": "ZobeidZuma",
+                "platform": "Reddit",
+                "date": "2026-11-24",
+                "url": "https://www.reddit.com/r/electricvehicles/comments/1y4hv3t/motor_trend_2027_porsche_718_boxster_electric/",
+                "scope": "海外讨论｜电动车用户读纯电 718 原型车试驾",
+                "text": "自述长期驾驶电动车，更喜欢关闭模拟声浪和换挡，并关注电池布局对重量分配的影响。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "jmc-d3",
+      "brand": "江铃汽车",
+      "category": "新车上市",
+      "title": "江铃域虎穿越版上市，指导价 10.58 万元起",
+      "eventDate": "2026-12-03",
+      "facts": "江铃发布域虎穿越版皮卡，四款配置指导价为 10.58 万至 13.18 万元。新车配 2.5T 柴油发动机，提供手动、自动以及两驱和分时四驱选择。",
+      "topics": [
+        "新车上市"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1036600.htm",
+          "publishedOn": "2026-12-03",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "版本和使用条件",
+          "paragraphs": [
+            "销售资料把不同传动形式、货箱版本与防护配置拆开呈现。四驱版选装后桥差速锁的适用条件需逐车确认。"
+          ],
+          "sources": [
+            "source"
+          ]
+        },
+        {
+          "title": "车主需求能否对应不同版本",
+          "paragraphs": [
+            "观察试驾是否分别展示装载和非铺装路面，后续可核对版型订单、货箱使用和四驱选装情况。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-jmc-d3-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/76e07c8e-78b9-4627-bb2b-8d41918c7690.png",
+          "width": 1150,
+          "height": 841,
+          "alt": "江铃域虎穿越版上市，指导价 10.58 万元起",
+          "caption": "江铃域虎穿越版上市，指导价 10.58 万元起",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-jmc-d3-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/09db1947-da20-458d-b571-1006607e0331.png",
+          "width": 1150,
+          "height": 858,
+          "alt": "江铃域虎穿越版上市，指导价 10.58 万元起",
+          "caption": "江铃域虎穿越版上市，指导价 10.58 万元起",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "detailIntro": [
+        "江铃发布域虎穿越版皮卡，四款配置指导价为 10.58 万至 13.18 万元。新车配 2.5T 柴油发动机，提供手动、自动以及两驱和分时四驱选择。",
+        "上市品鉴会在云南西双版纳举行，传播将山区路况及装载场景与底盘防护联系起来。报价时应区分指导价、具体配置与上市权益。"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "conclusion": "市场反馈｜报道将指导价与皮卡在山区、装载和越野场景的用途放在一起。",
+            "focus": "媒体报道与公开评论摘要。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "date": "2026-12-03",
+                "url": "https://m.ithome.com/html/1036600.htm",
+                "text": "列出了四款配置价格及柴油、驱动和变速箱方案。"
+              },
+              {
+                "author": "卡车之家",
+                "platform": "卡车之家",
+                "date": "2026-12-03",
+                "url": "https://www.360che.com/news/261203/210129.html",
+                "text": "报道上市品鉴会，关注底盘护板、侧踏和后保险杠等防护配置。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nio-d3",
+      "brand": "蔚来",
+      "category": "品牌声誉",
+      "title": "蔚来澄清守卫模式自动挪车传言",
+      "eventDate": "2026-12-03",
+      "facts": "蔚来 12 月 3 日回应网传车辆因周边有人烧纸自行挪车的说法，称车辆尚未开放该能力。此前上线的守卫模式可识别部分周边风险并提醒。",
+      "topics": [
+        "品牌声誉"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1036592.htm",
+          "publishedOn": "2026-12-03",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "本次新增公开信息",
+          "paragraphs": [
+            "新版守卫功能此前已发布。当日新增的是品牌对具体传言和功能边界的回应，可继续核验不同车机版本的能力与告警方式。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-nio-d3-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/cbf296fe-bb19-4744-8787-3cccee0c6f11.png?x-bce-process=image/format,f_auto",
+          "width": 1150,
+          "height": 876,
+          "alt": "蔚来澄清守卫模式自动挪车传言",
+          "caption": "蔚来澄清守卫模式自动挪车传言",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "bmw-music-d3",
+      "brand": "宝马集团",
+      "category": "车机服务合作",
+      "title": "宝马和 MINI 将 Apple Music 接入原生车机",
+      "eventDate": "2026-12-03",
+      "facts": "宝马集团公布将 Apple Music 作为原生应用提供给约 200 万辆兼容的宝马与 MINI 车辆。用户可通过车机应用商店获取，具体覆盖取决于系统版本与市场。",
+      "topics": [
+        "车机服务合作"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "宝马集团新闻室",
+          "url": "https://newsroom.bmwgroup.com/global/de/bmw-group-integriert-apple-music-direkt-in-bmw-und-mini-fahrzeuge/",
+          "publishedOn": "2026-12-03",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "面向存量车主的入口",
+          "paragraphs": [
+            "宝马与 MINI 使用各自车机商店。实际可用性、账户与音质能力需按车型软件和地区核对。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-bmw-music-d3-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/676ee545-3b32-47b0-bdbb-43a776c182c1.png",
+          "width": 1150,
+          "height": 781,
+          "alt": "宝马和 MINI 将 Apple Music 接入原生车机",
+          "caption": "宝马和 MINI 将 Apple Music 接入原生车机",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "alpina-d3",
+      "brand": "BMW ALPINA",
+      "category": "品牌产品规划",
+      "title": "BMW ALPINA 确认 2027 年双车阵容",
+      "eventDate": "2026-12-03",
+      "facts": "BMW ALPINA 公布 2027 年将推出 B7 和 XB7，分别对应大型轿车与豪华 SUV。首款亮相车型为 B7。",
+      "topics": [
+        "品牌产品规划"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "宝马集团新闻室",
+          "url": "https://newsroom.bmwgroup.com/emea/bmw-alpina-confirms-model-portfolio-for-2027-bmw-alpina-b7-and-bmw-alpina-xb7/",
+          "publishedOn": "2026-12-03",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "首批阵容与正式售价",
+          "paragraphs": [
+            "这次公布的是独立品牌阵容与亮相顺序，市场投放和价格仍以正式发布为准。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-alpina-d3-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/913f28ff-0602-493e-8549-19a0b69c6dd1.jpg",
+          "width": 1150,
+          "height": 862,
+          "alt": "BMW ALPINA 确认 2027 年双车阵容",
+          "caption": "BMW ALPINA 确认 2027 年双车阵容",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    }
+  ],
+  "cross": [
+    {
+      "id": "maimang-d3",
+      "brand": "中国电信天翼终端",
+      "category": "消费电子发布",
+      "title": "天翼终端发布麦芒 50，定价 2599 元起",
+      "eventDate": "2026-12-03",
+      "facts": "天翼终端公开麦芒 50 的产品与价格，机身重新标注 HUAWEI，面向市场介绍鸿蒙系统、续航及防诈功能。",
+      "topics": [
+        "消费电子发布"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1036401.htm",
+          "publishedOn": "2026-12-03",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "品牌与零售沟通",
+          "paragraphs": [
+            "机身标识、操作系统和售卖主体同时出现在发布信息里。线下展示可将三者对应到消费者会实际接触的服务。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-maimang-d3-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/dbfad327-04c9-44fb-a2e5-5aed37d87032.png",
+          "width": 1150,
+          "height": 739,
+          "alt": "天翼终端发布麦芒 50，定价 2599 元起",
+          "caption": "天翼终端发布麦芒 50，定价 2599 元起",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-maimang-d3-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/0f662c11-05e5-44c1-9e6b-bdcfd6523b58.png",
+          "width": 646,
+          "height": 1150,
+          "alt": "天翼终端发布麦芒 50，定价 2599 元起",
+          "caption": "天翼终端发布麦芒 50，定价 2599 元起",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "联名或技术合作车型可以在海报、车机界面和门店口径分别写清由哪一方提供能力、由谁提供服务，降低跨品牌咨询时的理解成本。"
+    },
+    {
+      "id": "nintendo-d3",
+      "brand": "任天堂",
+      "category": "存量产品升级",
+      "title": "任天堂发售《异度神剑 3》Switch 2 版",
+      "eventDate": "2026-12-03",
+      "facts": "《异度神剑 3》Switch 2 版按任天堂公布的 12 月 3 日档期发售，既面向初次购买者，也面向此前购买过游戏的用户。",
+      "topics": [
+        "存量产品升级"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/000/472.htm",
+          "publishedOn": "2026-09-09",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "存量用户的升级路径",
+          "paragraphs": [
+            "官方将 Switch 2 版与现有游戏的升级方案分开提供，具体差异和可用范围按区域商品页核对。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-nintendo-d3-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/9/f8a54948-983b-4e5a-820b-0c0bd108bc55.jpg?x-bce-process=image/format,f_auto",
+          "width": 1150,
+          "height": 647,
+          "alt": "任天堂发售《异度神剑 3》Switch 2 版",
+          "caption": "任天堂发售《异度神剑 3》Switch 2 版",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-nintendo-d3-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/9/a5f45682-db95-4034-8d96-45cf116efd86.jpg?x-bce-process=image/format,f_auto",
+          "width": 1150,
+          "height": 646,
+          "alt": "任天堂发售《异度神剑 3》Switch 2 版",
+          "caption": "任天堂发售《异度神剑 3》Switch 2 版",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "车机和车主权益更新也可以给旧用户一个独立入口，说明适用版本、是否需付费以及安装后的实际变化。把升级本身作为持续的服务沟通。"
+    },
+    {
+      "id": "nike-d3",
+      "brand": "耐克 × UNDERCOVER",
+      "category": "联名与渠道",
+      "title": "耐克 Gyakusou 跑步联名在指定渠道先行发售",
+      "eventDate": "2026-12-03",
+      "facts": "Gyakusou 系列于 12 月 3 日在 UNDERCOVER 指定门店及线上、上海马拉松博览会等渠道先行发售，全球公开发售安排在 12 月 11 日。",
+      "topics": [
+        "联名与渠道"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "香港01",
+          "url": "https://www.hk01.com/%E4%B8%80%E7%89%A9/60416775/12%E6%9C%88%E6%B3%A2%E9%9E%8B-kith%E8%81%96%E8%AA%95air-max-95-%E6%9C%AB%E6%97%A5%E5%8D%9A%E5%A3%ABae3-asics%E8%81%AF%E5%90%8D%E7%89%88%E8%96%84%E5%BA%95%E9%9E%8B",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "从公布联名到专项零售",
+          "paragraphs": [
+            "11 月已发布合作，本期新增的是跑步活动和部分门店实际承接发售。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "./assets/media/nike-gyakusou.webp",
+          "width": 900,
+          "height": 600,
+          "alt": "身穿浅色 Gyakusou 跑步服的人群站在池塘旁的日式庭院中",
+          "caption": "Gyakusou 系列发布主视觉",
+          "credit": "耐克官方图",
+          "url": "https://about.nike.com/en/newsroom/releases/nike-gyakusou-returns-to-challenge-what-performance-running-looks-like-next",
+          "label": "查看官方图集"
+        },
+        {
+          "image": "./assets/media/nike-gyakusou-runners.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": "俯视画面中，身着浅色 Gyakusou 系列服装的跑者走过斑马线",
+          "caption": "Gyakusou 跑步系列街头视觉",
+          "credit": "耐克官方图",
+          "url": "https://nmp.about.nike.com/about/prod/252ec72b-90f1-4c72-802b-735b57f978a6/nike-gyakusou-2.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjoyNDAwLCJoZWlnaHQiOjMyMDB9LCJyZXNpemUiOnsid2lkdGgiOjM4NDB9fX0%3D&s=6cb93e3a39ce2cf883c40583619ead31eb6dbc9a1e89721517663064f7185066",
+          "label": "查看耐克官方原图"
+        }
+      ],
+      "why": "品牌联名可以先在真实使用场景开放体验，通过现场预约与实际购买检验渠道效果，再扩大覆盖。"
+    }
+  ],
+  "reading": {
+    "points": [
+      {
+        "title": "电动化更新同时影响产品表达与交付节奏",
+        "text": "保时捷用草图提前展示跑车形态，江铃已给到明确的车型价格和配置。车企可以按阶段给读者一个明确的下一步，分别承接看设计、问配置和预约试驾。",
+        "cases": [
+          {
+            "id": "porsche-d3",
+            "sources": [
+              "source"
+            ]
+          },
+          {
+            "id": "jmc-d3",
+            "sources": [
+              "source"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "车端功能需要明确入口和适用范围",
+        "text": "蔚来澄清的是守卫功能边界，宝马发布的是原生应用入口。把适用软件、车型与触发条件写在同一处，可让车主在实际使用时对照。",
+        "cases": [
+          {
+            "id": "nio-d3",
+            "sources": [
+              "source"
+            ]
+          },
+          {
+            "id": "bmw-music-d3",
+            "sources": [
+              "source"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "合作品牌的服务责任要在购买前说清",
+        "text": "麦芒将设备标识、软件与销售渠道放在一起，宝马和 MINI 的音乐服务也涉及品牌、软件与账户。用同一张说明覆盖销售、客服和实际使用。",
+        "cases": [
+          {
+            "id": "maimang-d3",
+            "sources": [
+              "source"
+            ]
+          },
+          {
+            "id": "bmw-music-d3",
+            "sources": [
+              "source"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "updatedOn": "2026-12-04",
+  "coverageNote": "本期为短报，覆盖 12 月 3 日，收录 6 条汽车新闻及 3 个跨界案例。两条头条的反馈样本及适用范围见各自案例。"
+}

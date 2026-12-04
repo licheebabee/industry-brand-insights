@@ -1,0 +1,1571 @@
+{
+  "date": "2026-11-27",
+  "readMinutes": 5,
+  "news": [
+    {
+      "id": "xpeng-iron-guangzhou",
+      "brand": "小鹏",
+      "category": "重大活动",
+      "title": "小鹏让 IRON 在广州车展展台上岗",
+      "eventDate": "2026-11-27",
+      "facts": "8 台 IRON 首次公开亮相，在展台承担迎宾、导览与车辆讲解。小鹏计划于 2027 年下半年全球上市。",
+      "why": "小鹏把物理 AI 放进观众原本就需要的展台服务，让观众通过实际互动理解机器人的用途。",
+      "topics": [
+        "技术传播"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "小鹏官网",
+          "label": "查看原文及发布资料",
+          "url": "https://www.xiaopeng.com/news/company_news/5627.html",
+          "supports": "事件内容与时间",
+          "publishedOn": "2026-11-27"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "让展台服务承担技术演示",
+          "paragraphs": [
+            "把机器人安排在迎宾、导览、讲车三个已有环节，观众可以用具体任务判断它的表现。阿维塔做技术型展陈时，也可以先确定一个观众体验后能复述的任务。"
+          ],
+          "sources": [
+            "source"
+          ]
+        },
+        {
+          "title": "同一展台如何交代集团与车型",
+          "paragraphs": [
+            "小鹏以物理 AI 为展台主题，机器人负责提供服务，GX、G9L、P7 和 MONA 等车型仍承担产品展示。P7 同期公布两款外观选装色和一款内饰色。机器人演示与车型颜色更新分别服务于集团技术认知和具体购车选择。"
+          ],
+          "sources": [
+            "source"
+          ]
+        },
+        {
+          "title": "活动结束后能复用哪些服务",
+          "paragraphs": [
+            "记录哪些问题可由机器人独立处理、哪些需要工作人员接手，并关注未来展台是否持续采用相同流程。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/xpeng-iron-guangzhou-0.jpg",
+          "width": 1100,
+          "height": 595,
+          "alt": "小鹏发布资料配图",
+          "caption": "小鹏发布资料配图",
+          "credit": "小鹏官网",
+          "url": "https://xps01.xiaopeng.com/cms/content/pic/2026/11-27/11-10-440631-838513678.jpg",
+          "label": "查看原始物料"
+        },
+        {
+          "image": "assets/media/xpeng-iron-guangzhou-1.jpg",
+          "width": 1100,
+          "height": 733,
+          "alt": "小鹏发布资料配图",
+          "caption": "小鹏发布资料配图",
+          "credit": "小鹏官网",
+          "url": "https://xps01.xiaopeng.com/cms/content/pic/2026/11-27/11-08-2901881337903176.jpg",
+          "label": "查看原始物料"
+        }
+      ],
+      "detailIntro": [
+        "8 台 IRON 首次公开亮相，在展台承担迎宾、导览与车辆讲解。小鹏计划于 2027 年下半年全球上市。",
+        "公开亮相发生在广州车展。品牌安排 8 台 IRON 参与迎宾、导览与车辆讲解，公众会在展台服务流程中接触机器人。"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "conclusion": "市场反馈｜媒体把重点放在观众能否在展台真正接触机器人，以及走出展台的品牌互动。",
+            "focus": "媒体报道与公开评论摘要。",
+            "entries": [
+              {
+                "author": "新浪汽车",
+                "platform": "新浪汽车",
+                "date": "2026-11-27",
+                "url": "https://auto.sina.com.cn/newcar/2026-11-27/detail-inkaewua5433584.shtml",
+                "text": "报道 8 台 IRON 集体亮相并承担展台服务。"
+              },
+              {
+                "author": "每日经济新闻",
+                "platform": "新浪财经",
+                "date": "2026-11-27",
+                "url": "https://finance.sina.cn/stock/jdts/2026-11-27/detail-inkaesnc3152935.d.html?wm=3049_0015",
+                "text": "记录何小鹏带 IRON 到小米展台，与小米车展团队互动。"
+              },
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "date": "2026-11-27",
+                "url": "https://m.ithome.com/html/1033334.htm",
+                "text": "从巡展互动与近距离体验切入，说明展台的接待与导览角色。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "zeekr-7x-2027-launch",
+      "brand": "极氪",
+      "category": "新车上市",
+      "title": "2027 款极氪 7X 上市",
+      "eventDate": "2026-11-27",
+      "facts": "新车推出三款配置，官方零售价 22.98 万元起，限时权益价 21.68 万元起。",
+      "why": "限时起售价与官方零售起价相差 1.30 万元。官网、海报和店端价签需要让用户一眼认出报价对应的版本和权益条件。",
+      "topics": [
+        "上市权益"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "观点网",
+          "label": "阅读原文",
+          "url": "https://www.guandian.hk/article/20261127/10079960.html",
+          "supports": "上市日期、版型与价格范围",
+          "publishedOn": "2026-11-27"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "三档零售价与首销权益",
+          "paragraphs": [
+            "极氪公布后驱 Max、后驱 Max+ 和四驱 Ultra 三款版型，官方零售价区间为 22.98 万至 26.98 万元，限时售价从 21.68 万元起。对用户而言，选择顺序是先确定驱动形式和配置，再核对对应的价格条件。"
+          ],
+          "sources": [
+            "source"
+          ]
+        },
+        {
+          "title": "检查权益在门店是否能被准确解释",
+          "paragraphs": [
+            "追踪经销端公开价目表，核对 21.68 万元起对应的版型、适用条件及有效期。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/zeekr-7x-2027-launch-0.jpg",
+          "width": 713,
+          "height": 1100,
+          "alt": "上市前公开的极氪 7X 车型图",
+          "caption": "上市前公开的极氪 7X 车型图",
+          "credit": "IT之家",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/0dd33b47-80b2-4b10-9146-dee4b703caac.png",
+          "label": "查看原始物料"
+        },
+        {
+          "image": "assets/media/dec-recap-zeekr3-2.jpg",
+          "url": "http://www2.autoimg.cn/chejiahaodfs/g33/M04/44/8C/620x0_1_autohomecar__ChxpVmsFYaOAQ7HhAAWMDjN3Q7I018.jpg",
+          "width": 1150,
+          "height": 860,
+          "alt": "广州车展展前探馆：2027 款极氪 7X",
+          "caption": "广州车展展前探馆：2027 款极氪 7X",
+          "credit": "汽车之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "detailIntro": [
+        "新车推出三款配置，官方零售价 22.98 万元起，限时权益价 21.68 万元起。",
+        "本次是 2027 款 7X 的上市信息，三款配置同时公布。官方零售价和限时权益价分开披露，均为起价。"
+      ],
+      "detailMedia": [
+        {
+          "image": "assets/media/zeekr-7x-2027-launch-0.jpg",
+          "width": 713,
+          "height": 1100,
+          "alt": "上市前公开的极氪 7X 车型图",
+          "caption": "上市前公开的极氪 7X 车型图",
+          "credit": "IT之家",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/0dd33b47-80b2-4b10-9146-dee4b703caac.png",
+          "label": "查看原始物料"
+        },
+        {
+          "image": "assets/media/dec-recap-zeekr3-2.jpg",
+          "url": "http://www2.autoimg.cn/chejiahaodfs/g33/M04/44/8C/620x0_1_autohomecar__ChxpVmsFYaOAQ7HhAAWMDjN3Q7I018.jpg",
+          "width": 1150,
+          "height": 860,
+          "alt": "广州车展展前探馆：2027 款极氪 7X",
+          "caption": "广州车展展前探馆：2027 款极氪 7X",
+          "credit": "汽车之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "conclusion": "市场反馈｜首批报道突出权益起价和动力规格变化，口径仍需按版型对照。",
+            "focus": "媒体报道与公开评论摘要。",
+            "entries": [
+              {
+                "author": "观点网",
+                "platform": "观点网",
+                "date": "2026-11-27",
+                "url": "https://www.guandian.hk/article/20261127/10079960.html",
+                "text": "列出三款车型及限时权益起价。"
+              },
+              {
+                "author": "汽车之家车家号",
+                "platform": "汽车之家",
+                "date": "2026-11-27",
+                "url": "https://v.autohome.com.cn/v-2261257.html",
+                "text": "将新增 85 kWh 电池版本作为内容重点。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nissan-nx7-launch",
+      "brand": "东风日产",
+      "category": "新车上市",
+      "title": "东风日产 NX7 在广州车展上市",
+      "eventDate": "2026-11-27",
+      "facts": "东风日产在广州车展宣布全新 NX7 正式上市。日产在发布稿中将它纳入在华新能源产品矩阵。",
+      "why": "日产把单车发布放进连续投放的产品时间线，以车型阵容呈现合资品牌在华新能源转型进度。",
+      "topics": [
+        "品牌转型"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "日产官网",
+          "label": "查看原文及发布资料",
+          "url": "https://www.nissan.com.cn/all-news/all-pressrelease/6052",
+          "supports": "事件内容与时间",
+          "publishedOn": "2026-11-27"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "让用户看见新能源产品投放的连续性",
+          "paragraphs": [
+            "日产新闻稿把 NX7 与此前推出的 N7、N6、NX8 等产品列在一起。对品牌团队而言，这提供了一种车型发布写法：在清楚交代新车角色的同时，让用户知道它与同系列产品怎样分工。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/nissan-nx7-launch-0.jpg",
+          "width": 1100,
+          "height": 618,
+          "alt": "东风日产发布资料配图",
+          "caption": "东风日产发布资料配图",
+          "credit": "日产官网",
+          "url": "https://resource.nissan.com.cn/upload/image/202611/7b62ae3937504c689e0758f69d42ab8a.jpg",
+          "label": "查看原始物料"
+        }
+      ]
+    },
+    {
+      "id": "gac-toyota-first-reev-preview",
+      "brand": "广汽丰田",
+      "category": "车展预告",
+      "title": "广汽丰田将第五代汉兰达定名为汉兰达 9X",
+      "facts": "广汽丰田在广州车展公布全新第五代汉兰达的中文车型名「汉兰达 9X」，计划 2027 年一季度全球首发。广汽丰田将为其开发丰田品牌首款增程车型。",
+      "why": "丰田给增程路线安排了独立的预热和发布节点。后续可看它怎样用家庭用车需求解释新增动力路线，以及如何向习惯丰田混动的用户介绍差异。",
+      "eventDate": "2026-11-27",
+      "topics": [
+        "产品矩阵",
+        "车展传播",
+        "中国本土化"
+      ],
+      "sources": [
+        {
+          "id": "net",
+          "name": "网通社",
+          "label": "阅读展前预告",
+          "url": "https://auto.ifeng.com/c/8yMzeplj9l4",
+          "supports": "品牌官宣、首发安排和发布时间",
+          "publishedOn": "2026-11-26"
+        },
+        {
+          "id": "poster",
+          "name": "快科技",
+          "label": "查看广汽丰田预热物料",
+          "url": "https://tech.ifeng.com/c/8yMydnsNU1m",
+          "supports": "官宣帖文、车辆剪影和传播主题",
+          "publishedOn": "2026-11-26"
+        },
+        {
+          "id": "launch",
+          "name": "每日经济新闻",
+          "url": "https://www.nbd.com.cn/articles/2026-11-27/4661324.html",
+          "publishedOn": "2026-11-27",
+          "label": "阅读原文",
+          "supports": "定名、增程规划与首发时间"
+        }
+      ],
+      "sections": [
+        {
+          "title": "由预告进入定名阶段",
+          "paragraphs": [
+            "26 日车展海报只交代了增程车型的发布计划。27 日公开了车型名及下一个首发节点，届时再跟进配置、上市范围和交付时间。"
+          ],
+          "sources": [
+            "launch"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/20261127-toyota-second.webp",
+          "width": 600,
+          "height": 334,
+          "alt": "广汽丰田预热物料中的车身侧面剪影",
+          "caption": "丰田首款增程车型预热剪影",
+          "credit": "广汽丰田供图，快科技刊载",
+          "url": "https://tech.ifeng.com/c/8yMydnsNU1m",
+          "label": "查看预热海报"
+        }
+      ],
+      "summarySources": [
+        "launch"
+      ]
+    },
+    {
+      "id": "aistaland-brand-shield",
+      "brand": "启境",
+      "category": "视觉焕新",
+      "title": "启境在广州车展展示新标识与品牌服务",
+      "facts": "启境在车展展示新盾形标识，并面向现场观众发布品牌服务信息。盾形标识已于 26 日晚发布，本期关注展台曝光及服务说明。",
+      "why": "徽章同时承担说明广汽与华为如何合作、让用户识别启境品牌的任务。车标、展台与销售触点如何统一使用，将决定新标识能否被用户记住。",
+      "eventDate": "2026-11-27",
+      "topics": [
+        "视觉识别",
+        "用户共创",
+        "品牌定位"
+      ],
+      "sources": [
+        {
+          "id": "design",
+          "name": "IT之家",
+          "label": "阅读标识设计与共创说明",
+          "url": "https://m.ithome.com/html/1033092.htm",
+          "supports": "视觉构成、用户参与及广州车展亮相",
+          "publishedOn": "2026-11-26"
+        },
+        {
+          "id": "brief",
+          "name": "IT之家",
+          "label": "查看标识官图及车型申报",
+          "url": "https://m.ithome.com/html/1033091.htm",
+          "supports": "发布海报及启境 GX7 的车标信息",
+          "publishedOn": "2026-11-26"
+        },
+        {
+          "id": "gac-show",
+          "name": "广汽官网",
+          "url": "https://www.gacgroup.com/cn/news/detail?baseid=19203",
+          "label": "查看广汽官网原文",
+          "publishedOn": "2026-11-27",
+          "supports": "车展正式启用新标识及同期服务发布"
+        }
+      ],
+      "sections": [
+        {
+          "title": "发布图形车标，并说明设计来源",
+          "paragraphs": [
+            "启境将标识描述为一枚守护生活的盾形徽章。品牌解释，盾形外框代表守护，两侧对应广汽制造与华为智能化能力。内部相接的折线借用了握手和电路线条的视觉特征。",
+            "据发布材料，车主反馈进入了设计过程，方案经调研、筛选和投票确定。启境计划在本届广州车展面向公众集中展示这套标识。"
+          ],
+          "sources": [
+            "design"
+          ]
+        },
+        {
+          "title": "新标识如何出现在车型上",
+          "paragraphs": [
+            "在此前公开的第 414 批新产品公示中，启境 GX7 有六款申报车型，覆盖单电机纯电、双电机纯电和增程路线。申报照片可见车尾仍使用 AISTALAND 字标，选装图已出现图形车标。"
+          ],
+          "sources": [
+            "brief"
+          ]
+        },
+        {
+          "title": "车展正式启用标识，同步展示产品与服务",
+          "paragraphs": [
+            "广汽官方车展稿确认启境正式启用全新标识，并在同场呈现车型、服务体系与用户生态。标识解释可以与车辆、展台、门店等接触点一起观察，重点看它们是否在传达同一个品牌身份。"
+          ],
+          "sources": [
+            "gac-show"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/20261127-aistaland-shield.webp",
+          "width": 1268,
+          "height": 714,
+          "alt": "启境盾形品牌标识与 AISTALAND 字标",
+          "caption": "启境盾形标识发布海报",
+          "credit": "启境官方物料，IT之家刊载",
+          "url": "https://m.ithome.com/html/1033092.htm",
+          "label": "查看标识原图与设计说明"
+        }
+      ],
+      "summarySources": [
+        "gac-show"
+      ]
+    },
+    {
+      "id": "benz-cla",
+      "brand": "奔驰",
+      "category": "新车上市",
+      "title": "奔驰在广州车展上市全新智混 CLA",
+      "eventDate": "2026-11-27",
+      "facts": "奔驰在广州车展公布智混 CLA 限时专享价 19.9 万元起，发布材料同时介绍豆包 AI 和 Momenta 相关方案。",
+      "topics": [
+        "新车上市"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1033357.htm",
+          "publishedOn": "2026-11-27",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "公开价格口径",
+          "paragraphs": [
+            "19.9 万元是限时专享起价，查询具体车型和适用权益时需对照上市价目表。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-benz-cla-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/d47ec23c-c4f0-41f2-a9d1-bdad950e028b.jpg",
+          "width": 1150,
+          "height": 647,
+          "alt": "奔驰在广州车展上市全新智混 CLA",
+          "caption": "奔驰在广州车展上市全新智混 CLA",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "benz-glc",
+      "brand": "奔驰",
+      "category": "新车上市",
+      "title": "奔驰公布全新纯电 GLC 价格与动力架构",
+      "eventDate": "2026-11-27",
+      "facts": "奔驰在广州车展公布纯电 GLC SUV 限时价格区间，发布方案包括 800V 架构和 Momenta 辅助驾驶。",
+      "topics": [
+        "新车上市"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1033350.htm",
+          "publishedOn": "2026-11-27",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "公开信息覆盖哪些车型",
+          "paragraphs": [
+            "报道区分了不同价位和车型名称。媒体材料中的架构说明和实际配置仍应按各版型核对。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-benz-glc-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/3e531a19-399e-46b7-9d4f-3efeb2703693.png?x-bce-process=image/format,f_auto",
+          "width": 1150,
+          "height": 647,
+          "alt": "奔驰公布全新纯电 GLC 价格与动力架构",
+          "caption": "奔驰公布全新纯电 GLC 价格与动力架构",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "benz-vle",
+      "brand": "奔驰",
+      "category": "车型首秀",
+      "title": "奔驰安排全新纯电 MPV VLE 中国首秀",
+      "eventDate": "2026-11-27",
+      "facts": "奔驰在广州车展展示纯电 MPV VLE，公开展示 31.3 英寸 8K 屏及 22 扬声器柏林之声等座舱配置。",
+      "topics": [
+        "车型首秀"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1033360.htm",
+          "publishedOn": "2026-11-27",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "车展首秀",
+          "paragraphs": [
+            "本次公布的是车辆展示信息。中国市场订购与交付节奏仍有待品牌后续发布。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-benz-vle-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/686164ce-3e90-4e11-a4ff-9c3b39d8becb.png?x-bce-process=image/format,f_auto",
+          "width": 1150,
+          "height": 647,
+          "alt": "奔驰安排全新纯电 MPV VLE 中国首秀",
+          "caption": "奔驰安排全新纯电 MPV VLE 中国首秀",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "lafa",
+      "brand": "零跑",
+      "category": "新车上市",
+      "title": "零跑在广州车展上市改款 Lafa5",
+      "eventDate": "2026-11-27",
+      "facts": "零跑在媒体日公布改款 Lafa5 的五个版型和售价，指导价 10.58 万至 13.18 万元，限时优惠价 10.28 万元起。",
+      "topics": [
+        "新车上市"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "汽车之家",
+          "url": "https://www.autohome.com.cn/news/202611/1318659.html",
+          "publishedOn": "2026-11-27",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "同一张比价表上的两个口径",
+          "paragraphs": [
+            "查阅上市报价时，应将各版型指导价、限时权益价和适用条件同时列示。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-lafa-1.jpg",
+          "url": "http://www2.autoimg.cn/chejiahaodfs/g33/M04/63/7D/620x0_1_autohomecar__ChxpVmsI79WAcHJSAALNlwaRPVQ986.jpg",
+          "width": 1150,
+          "height": 860,
+          "alt": "零跑在广州车展上市改款 Lafa5",
+          "caption": "零跑在广州车展上市改款 Lafa5",
+          "credit": "汽车之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "n70",
+      "brand": "小米汽车",
+      "category": "技术传播与车展活动",
+      "title": "小米在广州车展披露澎程 N70 电池与保障信息",
+      "eventDate": "2026-11-27",
+      "facts": "小米汽车副总裁李肖爽在广州车展介绍澎程 N70 龙甲电池，并披露首任非营运车主的电池安全保障安排。",
+      "topics": [
+        "技术传播与车展活动"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "每日经济新闻",
+          "url": "https://finance.sina.cn/stock/jdts/2026-11-27/detail-inkaesnc3152935.d.html?wm=3049_0015",
+          "publishedOn": "2026-11-27",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "保障适用条件",
+          "paragraphs": [
+            "首任、非营运是公开说明中的约束。正式购车时，应保留官方保障条款并核对适用车型、责任范围和渠道。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-n70-0.jpg",
+          "url": "https://n.sinaimg.cn/spider20261127/355/w660h495/20261127/f6d0-34774a7b6d78b3016621784da3633f12.jpg",
+          "width": 1150,
+          "height": 862,
+          "alt": "小米在广州车展披露澎程 N70 电池与保障信息",
+          "caption": "小米在广州车展披露澎程 N70 电池与保障信息",
+          "credit": "每日经济新闻",
+          "label": "查看原始配图"
+        }
+      ]
+    }
+  ],
+  "cross": [
+    {
+      "id": "new-balance-up-there-horizon",
+      "brand": "New Balance",
+      "category": "联名合作",
+      "title": "New Balance 与 UP THERE 发售「Horizon」联名鞋",
+      "facts": "联名款 U1890「Horizon」按 UP THERE 公告在 11 月 27 日上线。品牌把广告取景和早场发售放在同一座美术馆，鞋色取自澳大利亚天空。",
+      "why": "让内容取景地承担第一次上手体验，现场参与者才有拍摄和分享的理由。汽车品牌联名首发也可以选一个能把创意故事和真实体验串起来的地点。",
+      "eventDate": "2026-11-27",
+      "topics": [
+        "联名传播",
+        "活动营销",
+        "场景零售"
+      ],
+      "sources": [
+        {
+          "id": "campaign",
+          "name": "UP THERE 官网",
+          "label": "查看联名企划及发售时区",
+          "url": "https://uptherestore.com/blogs/journal/new-balance-u1908-x-up-there",
+          "supports": "联名设计、广告取景和 27 日上线安排",
+          "publishedOn": "2026-11-17"
+        },
+        {
+          "id": "event",
+          "name": "UP THERE 官网",
+          "label": "查看美术馆早场活动",
+          "url": "https://uptherestore.com/blogs/journal/new-balance-u1890-by-up-there-launch-event",
+          "supports": "提前体验和发售安排",
+          "publishedOn": "2026-11-15"
+        },
+        {
+          "id": "coverage",
+          "name": "Hypebeast",
+          "url": "https://hypebeast.com/2026/11/up-there-new-balance-1890-horizon-u18901cy-release-info",
+          "publishedOn": "2026-11-23",
+          "label": "阅读原文",
+          "supports": "零售日期与配色主题"
+        }
+      ],
+      "sections": [
+        {
+          "title": "广告和早场活动都在同一美术馆",
+          "paragraphs": [
+            "此次联名以 2026 年推出的 New Balance U1890 为基础，使用经典灰配宽广天空取色的蓝、红两色，再用 UP THERE 的绿色点缀鞋垫、鞋带端和品牌标识。",
+            "广告在墨尔本 Heide 现代艺术博物馆的户外区域取景。UP THERE 在面向全网发售之前，也安排感兴趣的顾客到该馆参与活动并优先购买。"
+          ],
+          "sources": [
+            "campaign",
+            "event"
+          ]
+        },
+        {
+          "title": "全网发售日期与当地时间",
+          "paragraphs": [
+            "UP THERE 公布的线上开售时间是墨尔本当地 11 月 27 日上午 8 点，即北京时间 11 月 27 日 5 点。品牌同时列出了东京、巴黎、伦敦和纽约等地的当地时间，建议零售价为 280 澳元。"
+          ],
+          "sources": [
+            "campaign"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/20261127-upthere-horizon-campaign.webp",
+          "width": 960,
+          "height": 1200,
+          "alt": "UP THERE 联名企划中人物穿着 Horizon 鞋款",
+          "caption": "Horizon 联名企划视觉",
+          "credit": "UP THERE 官方图",
+          "url": "https://uptherestore.com/blogs/journal/new-balance-u1908-x-up-there",
+          "label": "查看联名企划原片与图集"
+        },
+        {
+          "image": "assets/media/20261127-upthere-horizon-invite.webp",
+          "width": 960,
+          "height": 1200,
+          "alt": "Heide 现代艺术博物馆早场活动的绿色邀请海报",
+          "caption": "在美术馆举办的早场发售邀请",
+          "credit": "UP THERE 官方图",
+          "url": "https://uptherestore.com/blogs/journal/new-balance-u1890-by-up-there-launch-event",
+          "label": "查看活动邀请"
+        }
+      ],
+      "summarySources": [
+        "coverage"
+      ]
+    },
+    {
+      "id": "popmart-skullpanda-connecting",
+      "brand": "泡泡玛特",
+      "category": "新品发布",
+      "title": "泡泡玛特 SKULLPANDA 新系列进入线下门店",
+      "facts": "SKULLPANDA「正在载入」系列在国内线上首发后的次日进入线下门店。系列用手办和挂件呈现数字身份、屏幕和虚拟连接主题。",
+      "why": "系列用共同的视觉主题连接不同价位和携带方式的周边。汽车品牌做生活方式商品时，也可以先确定一个可辨认的主题，再为店展、购车礼和日常使用设计相应形态。",
+      "eventDate": "2026-11-27",
+      "topics": [
+        "视觉识别",
+        "生活方式",
+        "零售渠道"
+      ],
+      "sources": [
+        {
+          "id": "launch",
+          "name": "泡泡玛特官方微博",
+          "label": "查看发售提醒与视频",
+          "url": "https://m.weibo.cn/2/detail/5369563665401472",
+          "supports": "品牌发售提醒与挂件系列",
+          "publishedOn": "2026-11-26"
+        },
+        {
+          "id": "domestic",
+          "name": "泡泡玛特官方微博",
+          "label": "查看国内发售安排",
+          "url": "https://m.weibo.cn/2/detail/5368808682031020",
+          "supports": "国内线上与线下日期、手办系列组成",
+          "publishedOn": "2026-11-24"
+        },
+        {
+          "id": "shop",
+          "name": "泡泡玛特美国官网",
+          "label": "查看系列官方图集",
+          "url": "https://www.popmart.com/us/products/9863/skullpanda-connecting-now-series-figures",
+          "supports": "手办产品图和系列名称"
+        }
+      ],
+      "sections": [
+        {
+          "title": "分两天在两个渠道发售",
+          "paragraphs": [
+            "品牌素材显示，国内线上安排在 11 月 26 日 22:00，线下安排在 11 月 27 日，各店开售时间按商场营业时间。官方发售提醒同时提到手办和「未知连接中」毛绒挂件。",
+            "手办系列包含十二款常规款与一款隐藏款。国内发售素材给出的单盒售价是 69 元，整盒是 828 元。"
+          ],
+          "sources": [
+            "launch",
+            "domestic"
+          ]
+        },
+        {
+          "title": "把数字生活视觉化",
+          "paragraphs": [
+            "手办以虚拟与现实交错为创意主题。官方图集用复古显示屏、像素和连线等造型表现这个主题，品牌发售提醒也采用系统通知的口吻。"
+          ],
+          "sources": [
+            "shop",
+            "launch"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/20261127-popmart-connecting-key.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": "SKULLPANDA 系列产品页的紫粉色视觉",
+          "caption": "「正在载入」系列官方产品页主图",
+          "credit": "泡泡玛特美国官网",
+          "url": "https://www.popmart.com/us/products/9863/skullpanda-connecting-now-series-figures",
+          "label": "查看系列视觉"
+        },
+        {
+          "image": "assets/media/20261127-popmart-connecting-detail.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": "SKULLPANDA 公仔与复古电脑装置",
+          "caption": "公仔与复古屏幕的造型细节",
+          "credit": "泡泡玛特美国官网",
+          "url": "https://www.popmart.com/us/products/9863/skullpanda-connecting-now-series-figures",
+          "label": "查看单品图集"
+        }
+      ],
+      "summarySources": [
+        "domestic"
+      ]
+    },
+    {
+      "id": "fold-s",
+      "brand": "华为",
+      "category": "消费电子首销",
+      "title": "华为 MateBook Fold S 开售",
+      "eventDate": "2026-11-27",
+      "facts": "华为 11 月 27 日开启 MateBook Fold S 首销，定价 14,999 元起。官方宣传聚焦轻巧随行和折叠屏形态。",
+      "topics": [
+        "消费电子首销"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1033182.htm",
+          "publishedOn": "2026-11-27",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "首销呈现",
+          "paragraphs": [
+            "面向需要便携设备的购买者，品牌通过零售与传播页集中说明折叠尺寸、重量和首销价格。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-fold-s-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/fd95222c-bdb3-4bd4-8ff9-6e15e75c40bb.jpg",
+          "width": 1150,
+          "height": 647,
+          "alt": "华为 MateBook Fold S 开售",
+          "caption": "华为 MateBook Fold S 开售",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-fold-s-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/6972c12b-5138-41e7-9278-9cecbfe5612d.jpg",
+          "width": 1150,
+          "height": 646,
+          "alt": "华为 MateBook Fold S 开售",
+          "caption": "华为 MateBook Fold S 开售",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "汽车品牌可以把技术卖点放进一个用户能复述的日常场景，并用官网与门店同一套实物演示承接。对有明确补贴条件的价格，完整写出适用门槛和成交口径。"
+    }
+  ],
+  "reading": {
+    "points": [
+      {
+        "title": "服务演示能透露技术的成熟度",
+        "text": "IRON 面对观众的迎宾与讲解任务，比舞台功能清单更容易检验。对照 VLE 在车展展示的座舱功能，品牌可为每项卖点设计一个观众能现场复述的体验。",
+        "cases": [
+          {
+            "id": "xpeng-iron-guangzhou",
+            "sources": [
+              "source"
+            ]
+          },
+          {
+            "id": "benz-vle",
+            "sources": [
+              "source"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "同一届车展包含不同购买阶段",
+        "text": "极氪 7X 已有指导价和权益价，汉兰达 9X 仍在定名和首发预告阶段。用明确的下一步把两个阶段讲清楚，有助于门店管理价格查询和预约意向。",
+        "cases": [
+          {
+            "id": "zeekr-7x-2027-launch",
+            "sources": [
+              "source"
+            ]
+          },
+          {
+            "id": "gac-toyota-first-reev-preview",
+            "sources": [
+              "launch"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "合资品牌把本地技术写进产品信息",
+        "text": "汉兰达 9X 的增程安排和奔驰智混 CLA 公布的智能化方案，都出现了面向中国市场的具体落地线索。对外说明哪些能力来自合作、在哪些车型可用，比只列伙伴名称更有帮助。",
+        "cases": [
+          {
+            "id": "gac-toyota-first-reev-preview",
+            "sources": [
+              "launch"
+            ]
+          },
+          {
+            "id": "benz-cla",
+            "sources": [
+              "source"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "updatedOn": "2026-12-02",
+  "archiveOnly": [
+    {
+      "id": "huawei-yinwang-xingchi",
+      "brand": "华为引望",
+      "category": "品牌架构调整",
+      "title": "引望发布辅助驾驶品牌「星驰」",
+      "facts": "11 月 26 日晚，引望在华为乾崑生态大会发布星驰。星驰专注辅助驾驶，乾崑智驾 ADS 今后主要面向自动驾驶。引望预计 2027 年有超过 10 款新车搭载星驰上市。",
+      "why": "同一供应商用两个品牌承接不同使用需求。车企在购车页和门店要说清哪款车搭载哪套系统、交付时能用哪些功能，以及驾驶员需要承担什么责任。",
+      "eventDate": "2026-11-26",
+      "topics": [
+        "品牌架构",
+        "技术传播",
+        "用户权益"
+      ],
+      "sources": [
+        {
+          "id": "official",
+          "name": "华为乾崑官网",
+          "label": "阅读星驰发布公告",
+          "url": "https://auto.huawei.com/cn/news/2026/2026-11-26",
+          "supports": "品牌分工、共享技术和预计量产规模",
+          "publishedOn": "2026-11-26"
+        },
+        {
+          "id": "sina",
+          "name": "新浪汽车",
+          "label": "查看首批合作品牌",
+          "url": "https://auto.sina.cn/news/2026-11-27/detail-inkaatva5926774.d.html",
+          "supports": "现场发布和首批合作伙伴",
+          "publishedOn": "2026-11-27"
+        },
+        {
+          "id": "eco",
+          "name": "华为乾崑官网",
+          "label": "阅读生态大会新闻稿",
+          "url": "https://auto.huawei.com/cn/news/2026/2026-11-26-shengtai",
+          "supports": "同期座舱与用车服务的发布",
+          "publishedOn": "2026-11-26"
+        }
+      ],
+      "sections": [
+        {
+          "title": "为辅助驾驶和自动驾驶分别设立品牌",
+          "paragraphs": [
+            "11 月 26 日，华为公司高级副总裁、引望 CEO 靳玉志在广州宣布成立星驰辅助驾驶品牌。引望将它定位于民用辅助驾驶，同时将乾崑智驾 ADS 的后续研发与品牌表达更多指向自动驾驶。",
+            "官方说明，两条线使用同源的 WEWA 架构，共享云端算力和训练数据，沿用同一研发流程和车规质量管理体系。硬件搭配和可用功能仍会按具体车型区分。"
+          ],
+          "sources": [
+            "official"
+          ]
+        },
+        {
+          "title": "首批伙伴和 2027 年车型计划",
+          "paragraphs": [
+            "发布会给出的预期是 2027 年超过 10 款量产新车搭载星驰。新浪汽车现场报道列出了深蓝、上汽通用五菱、广汽传祺、北汽极狐及东风奕派等首批伙伴。",
+            "大会同步发布了新的品牌分工与量产预期。具体车型配置、交付时可以使用的功能和开放安排，后续以各车企的车型说明为准。"
+          ],
+          "sources": [
+            "official",
+            "sina"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/20261127-xingchi-stage.webp",
+          "width": 1269,
+          "height": 800,
+          "alt": "华为乾崑生态大会现场的大屏与舞台",
+          "caption": "引望在华为乾崑生态大会介绍星驰",
+          "credit": "华为乾崑官方图",
+          "url": "https://auto.huawei.com/cn/news/2026/2026-11-26",
+          "label": "查看官方新闻稿及现场图"
+        },
+        {
+          "image": "assets/media/20261127-xingchi-huawei-ecosystem.webp",
+          "width": 1269,
+          "height": 846,
+          "alt": "华为乾崑生态大会的汽车展示区",
+          "caption": "华为乾崑生态大会展车与到场观众",
+          "credit": "华为乾崑官方图",
+          "url": "https://auto.huawei.com/cn/news/2026/2026-11-26-shengtai",
+          "label": "查看大会现场图"
+        }
+      ],
+      "keyPoints": [
+        {
+          "title": "两条品牌线",
+          "text": "星驰面向辅助驾驶，乾崑智驾 ADS 未来主要面向自动驾驶。两者共享技术底座。"
+        },
+        {
+          "title": "落地时间",
+          "text": "引望预计 2027 年有超过 10 款搭载星驰的车型上市。"
+        }
+      ],
+      "summarySources": [
+        "official",
+        "sina"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "conclusion": "几位博主把新品牌解读为不同辅助驾驶需求的分层。",
+            "entries": [
+              {
+                "author": "Ark咔嚓一下",
+                "platform": "微博",
+                "date": "2026-11-26",
+                "quote": "我感觉星驰就相当于取代现在乾崑智驾入门的位置。",
+                "url": "https://www.sina.cn/news/detail/5369588754683324.html"
+              },
+              {
+                "author": "车闻社孟笑宇",
+                "platform": "微博",
+                "date": "2026-11-26",
+                "quote": "星驰专心做辅助驾驶，盯的是 L2 这个长期存在的大盘。",
+                "url": "https://www.sina.cn/news/detail/5369603922068693.html"
+              }
+            ]
+          },
+          {
+            "conclusion": "对落地的讨论集中在购车门槛和首批实车体验。",
+            "entries": [
+              {
+                "author": "旌旗超智能",
+                "platform": "微博",
+                "date": "2026-11-26",
+                "quote": "也能够降低用户的购买门槛",
+                "url": "https://www.sina.cn/news/detail/5369591560932604.html"
+              },
+              {
+                "author": "Eva的科技生活",
+                "platform": "微博",
+                "date": "2026-11-26",
+                "quote": "等我明年试试！",
+                "url": "https://www.sina.cn/news/detail/5369593350850051.html"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hima-battery-techday",
+      "brand": "鸿蒙智行",
+      "category": "重大活动",
+      "title": "鸿蒙智行公开巨鲸电池平台的老化后安全测试",
+      "facts": "鸿蒙智行在广州举办第四次巨鲸电池平台技术日，展示先做耐久试验、再检查安全性能的测试方法。现场公布，搭载该平台的智界 RX 已通过一项覆盖电池运行周期的团体标准。",
+      "why": "电池传播从新车参数延伸到了车辆使用多年后的表现。把测试条件、样车范围和售后检测方式一并说明，能让消费者理解这项验证对自己有什么意义。",
+      "eventDate": "2026-11-26",
+      "topics": [
+        "安全传播",
+        "动力电池",
+        "用车服务"
+      ],
+      "sources": [
+        {
+          "id": "sina",
+          "name": "新浪汽车",
+          "label": "阅读技术日及测试报道",
+          "url": "https://auto.sina.cn/news/2026-11-26/detail-inkaaiex8913702.d.html",
+          "supports": "团体标准、测试方法及智界 RX 的认证",
+          "publishedOn": "2026-11-26"
+        },
+        {
+          "id": "net",
+          "name": "网通社",
+          "label": "查看活动现场简报",
+          "url": "https://auto.ifeng.com/c/8yND9pYSiNZ",
+          "supports": "第四次技术日的时间与车主现场分享",
+          "publishedOn": "2026-11-26"
+        },
+        {
+          "id": "standard",
+          "name": "中国消费品质量安全促进会",
+          "label": "阅读团体标准官方解读",
+          "url": "https://www.cpqs.org.cn/archives/3461",
+          "supports": "试验阶段、项目与适用范围",
+          "publishedOn": "2026-09-18"
+        }
+      ],
+      "sections": [
+        {
+          "title": "耐久试验之后再检查安全性能",
+          "paragraphs": [
+            "活动引用了 9 月已发布的团体标准《电动汽车用动力电池系统运行周期内安全要求及测试方法》（T/CPQS A0065—2026）。标准由中国消费品质量安全促进会与中国汽研联合牵头研制，覆盖新电池和耐久试验后电池的安全表现。",
+            "例如，机械耐久环节完成振动和冲击后，继续检测浸水、高压水冲与保护功能。智界 RX 是现场公布的通过该标准的车型。"
+          ],
+          "sources": [
+            "sina",
+            "standard"
+          ]
+        },
+        {
+          "title": "发布会上展示的验证证据",
+          "paragraphs": [
+            "现场播放了电池包的冲水和浸水测试。据报道，现场展示的浸水试验条件为两米水深、持续 200 小时。会上还介绍了电池管理系统与云端告警配合的方案。",
+            "活动开场安排了两位智界车主分享个人用车经历。参加分享的 S7 车主提到自己两年半行驶了 26 万公里，R7 车主提到自己行驶了 15.5 万公里。两人分别报告了各自的电池健康度。"
+          ],
+          "sources": [
+            "sina",
+            "net"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/20261127-hima-battery-techday.webp",
+          "width": 660,
+          "height": 371,
+          "alt": "鸿蒙智行巨鲸电池平台技术日现场",
+          "caption": "巨鲸电池平台技术日",
+          "credit": "新浪汽车现场图",
+          "url": "https://auto.sina.cn/news/2026-11-26/detail-inkaaiex8913702.d.html",
+          "label": "查看现场报道及配图"
+        }
+      ],
+      "summarySources": [
+        "sina",
+        "net"
+      ]
+    },
+    {
+      "id": "nissan-china-assembled-phv-japan",
+      "brand": "日产",
+      "category": "经营策略",
+      "title": "共同社称日产正协调将中国产插混车引入日本",
+      "facts": "日本共同社 11 月 26 日报道，日产正协调将中国合资企业生产的插混车型销往日本。报道点到 NV200 商用厢式车和 Terrano SUV，设想自 2027 财年下半年陆续导入。",
+      "why": "如果计划落地，中国合资产能将同时服务日产的日本产品线。值得跟踪的是日产会如何为当地消费者说明车型来源、质量验证和售后保障。",
+      "eventDate": "2026-11-26",
+      "topics": [
+        "全球化",
+        "中国本土化",
+        "产品矩阵"
+      ],
+      "sources": [
+        {
+          "id": "kyodo",
+          "name": "共同社",
+          "label": "阅读日文原报道",
+          "url": "https://news.livedoor.com/article/detail/32908553/",
+          "supports": "方案协调情况、涉及车型和拟导入时间",
+          "publishedOn": "2026-11-26"
+        },
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "label": "阅读中文报道",
+          "url": "https://m.ithome.com/html/1032976.htm",
+          "supports": "两款车型和日本本土产品线背景",
+          "publishedOn": "2026-11-26"
+        },
+        {
+          "id": "official",
+          "name": "日产中国官网",
+          "label": "查看 NV200 PHEV 首秀资料",
+          "url": "https://www.nissan.com.cn/all-news/all-pressrelease/6050",
+          "supports": "11 月 13 日车型公开亮相",
+          "publishedOn": "2026-11-13"
+        }
+      ],
+      "sections": [
+        {
+          "title": "两款插混车型在协调范围内",
+          "paragraphs": [
+            "共同社报道，日产正在研究从中国合资企业进口整车到日本，涉及 NV200 商用厢式车和 Terrano SUV。媒体提到的时间是 2027 财年下半年起分批导入，正式车型、销售与认证安排仍待日产公布。",
+            "报道指出，日产目前在日本市场没有插混车型在售。若导入推进，两款车分别对应商用厢式车和 SUV，也为在华产能增加一个销售去向。"
+          ],
+          "sources": [
+            "kyodo",
+            "ithome"
+          ]
+        },
+        {
+          "title": "已经公开过的中国产品",
+          "paragraphs": [
+            "日产中国已在 11 月 13 日珠海的 NISSAN DAY 展示 NV200 PHEV。品牌将它放在商用、家庭与户外场景中介绍，现场还发布了新版品牌主张并开启 NX7 预售。"
+          ],
+          "sources": [
+            "official"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/20261127-nissan-nv200-phev.webp",
+          "width": 1234,
+          "height": 823,
+          "alt": "在珠海 NISSAN DAY 展出的 NV200 PHEV",
+          "caption": "NV200 PHEV 在 11 月 13 日珠海首秀",
+          "credit": "日产中国官方图",
+          "url": "https://www.nissan.com.cn/all-news/all-pressrelease/6050",
+          "label": "查看车型首秀官方资料"
+        }
+      ],
+      "summarySources": [
+        "kyodo",
+        "ithome"
+      ]
+    },
+    {
+      "id": "onvo-l90-70000-deliveries",
+      "brand": "乐道",
+      "category": "公司经营",
+      "title": "乐道宣布 L90 累计交付达 7 万台",
+      "facts": "蔚来旗下乐道在 11 月 26 日宣布，L90 达成 7 万台交付，距离上市近 16 个月。今年 7 月底，乐道曾披露累计交付超过 6 万台。",
+      "why": "交付量为乐道家庭纯电大车的定位提供了经营数据。车主规模扩大后，换电便利性与软件更新能否跟上，是这款车持续积累口碑的下一项观察。",
+      "eventDate": "2026-11-26",
+      "topics": [
+        "公司经营",
+        "产品矩阵",
+        "补能体验"
+      ],
+      "sources": [
+        {
+          "id": "latest",
+          "name": "IT之家",
+          "label": "阅读 7 万台交付报道",
+          "url": "https://m.ithome.com/html/1033090.htm",
+          "supports": "交付节点、上市时间与现款价格",
+          "publishedOn": "2026-11-26"
+        },
+        {
+          "id": "official",
+          "name": "乐道官网",
+          "label": "查看上市一周年官方披露",
+          "url": "https://www.onvo.cn/news/20260731001",
+          "supports": "累计交付超过 6 万台与现款迭代",
+          "publishedOn": "2026-07-31"
+        }
+      ],
+      "sections": [
+        {
+          "title": "近 16 个月达到 7 万台",
+          "paragraphs": [
+            "L90 于 2025 年 7 月 31 日上市。乐道 2026 年 7 月底披露累计交付已超过 6 万台，11 月 26 日宣布累计交付达到 7 万台。",
+            "2026 款 L90 今年 4 月上市，整车起价为 26.58 万元，使用电池租用方案的车价为 17.98 万元起。现款兼容蔚来第三代和第四代换电站。"
+          ],
+          "sources": [
+            "latest",
+            "official"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/20261127-onvo-l90-delivery.webp",
+          "width": 1440,
+          "height": 1168,
+          "alt": "乐道发布 L90 七万台交付消息，配有交付现场合影",
+          "caption": "乐道 L90 七万台交付发布截图",
+          "credit": "乐道官方素材，IT之家刊载",
+          "url": "https://m.ithome.com/html/1033090.htm",
+          "label": "查看交付原报道与配图"
+        }
+      ],
+      "summarySources": [
+        "latest"
+      ]
+    },
+    {
+      "id": "bentley-torcal-lit-grille",
+      "brand": "宾利",
+      "category": "视觉焕新",
+      "title": "宾利公布首款纯电车型 Torcal 的发光格栅",
+      "facts": "宾利公布首款纯电车型 Torcal 的车头照明细节。格栅延续欧陆 T 的设计线索，加入 76 个钻石形元件。灯光开启后，格栅会形成独立的夜间识别特征。",
+      "why": "宾利把经典格栅转化为纯电车型在夜间也能被识别的设计。对豪华品牌而言，首款纯电车型可以用可辨认的旧元素帮助用户理解新的设计语言。",
+      "eventDate": "2026-11-26",
+      "topics": [
+        "视觉识别",
+        "豪华定位",
+        "品牌档案"
+      ],
+      "sources": [
+        {
+          "id": "press",
+          "name": "宾利经 EuropaWire",
+          "label": "阅读英文发布稿",
+          "url": "https://news.europawire.eu/bentley-reveals-torcal-illuminated-grille-and-advanced-lighting-signature/eu-press-release/2026/11/26/13/18/07/189731/",
+          "supports": "设计出处、照明结构及耐久测试",
+          "publishedOn": "2026-11-26"
+        },
+        {
+          "id": "cn",
+          "name": "IT之家",
+          "label": "查看设计细节及配图",
+          "url": "https://m.ithome.com/html/1033079.htm",
+          "supports": "发光格栅细节和夜景原图",
+          "publishedOn": "2026-11-26"
+        }
+      ],
+      "sections": [
+        {
+          "title": "格栅在昼夜呈现不同质感",
+          "paragraphs": [
+            "Torcal 前脸取材于宾利欧陆 T。格栅由 76 个单独装配的钻石形元件组成，周围的金属边框包含超过 26 万个激光微孔，202 颗隐藏式 LED 用于分布光线。",
+            "宾利同时介绍了克鲁开发的 Micro LED 大灯。每只大灯配有两组独立投影模块，分别承担较宽范围照明与更集中的光束。发布材料还提到格栅做过耐磨和碎石冲击测试。"
+          ],
+          "sources": [
+            "press",
+            "cn"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/20261127-bentley-torcal-lighting.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "宾利 Torcal 在夜景中点亮发光格栅",
+          "caption": "Torcal 发光格栅点亮效果",
+          "credit": "宾利发布物料，IT之家刊载",
+          "url": "https://m.ithome.com/html/1033079.htm",
+          "label": "查看夜间原图与设计细节"
+        }
+      ]
+    },
+    {
+      "id": "yijing-catl-swapping",
+      "brand": "奕境",
+      "category": "重大合作",
+      "title": "奕境与华为乾崑、宁德时代宣布共建换电体系",
+      "facts": "三方在 11 月 26 日晚的华为乾崑生态大会公布换电合作，计划让奕境车型接入。奕境同时展示了 X9 纯电版，提供另一种补能选择。",
+      "why": "发布会把超充与换电放进一套品牌计划。对用户而言，两种方案分别覆盖哪些车型、能去哪儿补能、费用和开放时间如何，才是可比较的信息。",
+      "eventDate": "2026-11-26",
+      "topics": [
+        "补能体验",
+        "重大合作",
+        "用户权益"
+      ],
+      "sources": [
+        {
+          "id": "ifanr",
+          "name": "爱范儿",
+          "label": "阅读纯电版首发及换电合作报道",
+          "url": "https://www.ifanr.com/digest/1695582",
+          "supports": "X9 纯电版首发、充电方案和三方合作",
+          "publishedOn": "2026-11-26"
+        },
+        {
+          "id": "net",
+          "name": "网通社",
+          "label": "查看换电体系现场报道",
+          "url": "https://auto.ifeng.com/c/8yNKyaBD9mu",
+          "supports": "换电车型计划及标准电池信息",
+          "publishedOn": "2026-11-26"
+        }
+      ],
+      "sections": [
+        {
+          "title": "换电合作的三方分工与进度",
+          "paragraphs": [
+            "奕境汽车、华为乾崑和宁德时代在大会公布共建智能换电体系。公开的设想是用乾崑的车位到车位能力与云端调度连接找站、进站和补能流程，换电车型计划落在奕境品牌。",
+            "宁德时代现场展示了 30 号巧克力标准电池，并介绍首发的 100 千瓦时版本。面向奕境用户的车型、城市覆盖及服务价格仍待后续公布。"
+          ],
+          "sources": [
+            "net",
+            "ifanr"
+          ]
+        },
+        {
+          "title": "同场展示 X9 纯电版",
+          "paragraphs": [
+            "新亮相的 X9 纯电版采用千伏电气平台，公布了宁德时代 102 千瓦时电池和 705 公里 CLTC 纯电续航。车企把这款车的补能方案表述为千伏超充，并预告 11 月 27 日发布上市信息。"
+          ],
+          "sources": [
+            "ifanr"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/20261127-yijing-x9-ev.webp",
+          "width": 952,
+          "height": 374,
+          "alt": "奕境 X9 纯电版的沙地场景发布图",
+          "caption": "奕境 X9 纯电版发布物料",
+          "credit": "爱范儿刊载",
+          "url": "https://www.ifanr.com/digest/1695582",
+          "label": "查看首发配图"
+        }
+      ]
+    },
+    {
+      "id": "leapmotor-d99-black-gold",
+      "brand": "零跑",
+      "category": "车展预告",
+      "title": "零跑公布 D99 黑金定制车官图",
+      "facts": "零跑发布 D99 黑金定制车图片，预告 11 月 28 日在广州车展亮相。车身以黑色为底、局部加入金色饰件，车内用了墨绿色与金边。",
+      "why": "定制车为零跑提供了展示高阶材质与配色的机会。品牌可以借车展收集意向用户的偏好，再判断哪些细节值得进入可选配置。",
+      "eventDate": "2026-11-26",
+      "topics": [
+        "视觉识别",
+        "车展传播",
+        "产品定制"
+      ],
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "label": "查看设计官图及亮相安排",
+          "url": "https://m.ithome.com/html/1033031.htm",
+          "supports": "定制外观、座舱设计及正式亮相日期",
+          "publishedOn": "2026-11-26"
+        },
+        {
+          "id": "net",
+          "name": "网通社",
+          "label": "阅读车展预告",
+          "url": "https://auto.ifeng.com/c/8yN8DFoetMU",
+          "supports": "官图发布时间和亮相日期",
+          "publishedOn": "2026-11-26"
+        }
+      ],
+      "sections": [
+        {
+          "title": "定制车在外观和座舱上的变化",
+          "paragraphs": [
+            "官图展示了封闭式定制轮毂、侧裙与尾翼。内饰以墨绿为主，搭配木纹饰板和金色饰条。第二排采用两张独立座椅，并以编织纹理和金色滚边装饰。",
+            "品牌公布了外观和座舱图片，把实车展示安排在 11 月 28 日广州车展。现阶段公开的是定制案例及其展出时间，购买或选装安排以零跑后续说明为准。"
+          ],
+          "sources": [
+            "ithome",
+            "net"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/20261127-leapmotor-d99-black-gold.webp",
+          "width": 966,
+          "height": 1080,
+          "alt": "零跑 D99 黑金定制车发布海报",
+          "caption": "零跑 D99 黑金定制车官图",
+          "credit": "零跑官方物料，IT之家刊载",
+          "url": "https://m.ithome.com/html/1033031.htm",
+          "label": "查看整车与内饰官图"
+        }
+      ]
+    },
+    {
+      "id": "arcteryx-speak-in-turns",
+      "brand": "始祖鸟",
+      "category": "重大活动",
+      "title": "始祖鸟用雪服档案和运动员影片开启雪季",
+      "facts": "始祖鸟在上海西岸漩心举办雪季活动，展出历代雪服，展示新版装备，并首映三位运动员的主题影片。活动在 11 月 25 日举行，品牌次日下午发布完整新闻稿。",
+      "why": "用历史实物证明品牌为何坚持某个设计，再用真实使用者的影片说明新品用在哪儿。汽车品牌做经典车型回归时，可以同时回答设计来历与使用价值。",
+      "eventDate": "2026-11-25",
+      "topics": [
+        "品牌档案",
+        "广告内容",
+        "场景体验"
+      ],
+      "sources": [
+        {
+          "id": "official",
+          "name": "始祖鸟经美通社",
+          "label": "阅读品牌新闻稿及现场图",
+          "url": "https://www.prnasia.com/story/558208-1.shtml",
+          "supports": "雪服档案、装备展示和运动员影片",
+          "publishedOn": "2026-11-26"
+        }
+      ],
+      "sections": [
+        {
+          "title": "从历代雪服到今天的使用场景",
+          "paragraphs": [
+            "品牌在档案区借展六件由使用者保存的历代 Sidewinder 雪服，并把 2001 年首次应用的弧形拉链当作参观线索。旧款和本季回归款在同一现场展示。",
+            "新品区按道内滑雪、登山滑雪和高山自由滑雪分区。三组装备分别回应保暖切换、攀登减重以及复杂雪况下的防护需求。"
+          ],
+          "sources": [
+            "official"
+          ]
+        },
+        {
+          "title": "影片用当事人讲专业经历",
+          "paragraphs": [
+            "首映影片以张嘉豪、周鹏和杨小华为主人公，讲述各自在身份变化中继续参与山地运动的经历。张嘉豪、杨小华还在现场与主持人水均益对谈。"
+          ],
+          "sources": [
+            "official"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/20261127-arcteryx-snow-archive.webp",
+          "width": 582,
+          "height": 600,
+          "alt": "始祖鸟展区展出的雪服与品牌档案",
+          "caption": "历代 Sidewinder 雪服档案展",
+          "credit": "始祖鸟经美通社",
+          "url": "https://www.prnasia.com/story/558208-1.shtml",
+          "label": "查看档案展官方资料"
+        },
+        {
+          "image": "assets/media/20261127-arcteryx-snow-film.webp",
+          "width": 600,
+          "height": 338,
+          "alt": "主题影片画面中的山地与雪线",
+          "caption": "雪季活动首映的运动员影片画面",
+          "credit": "始祖鸟经美通社",
+          "url": "https://mmx.prnasia.com/media/MS2043377/20261126030627EST_image_5.jpg?id=OA3101935&p=medium600",
+          "label": "查看影片主视觉"
+        }
+      ]
+    }
+  ],
+  "leadCount": 2,
+  "coverageNote": "本期收录 10 条汽车新闻及 3 个跨界案例。头条附可核验的市场反馈，用户原帖样本有限。"
+}

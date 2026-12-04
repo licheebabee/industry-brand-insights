@@ -1,0 +1,864 @@
+{
+  "date": "2026-12-01",
+  "leadCount": 2,
+  "readMinutes": 5,
+  "news": [
+    {
+      "id": "nio",
+      "brand": "蔚来",
+      "category": "月度交付与财报",
+      "title": "蔚来公布 11 月交付 34,323 辆，萤火虫单月破万",
+      "eventDate": "2026-12-01",
+      "facts": "蔚来 12 月 1 日发布 11 月交付数据。蔚来品牌 16,148 辆、乐道 7,745 辆、萤火虫 10,430 辆。前三个品牌合计 34,323 辆，1—11 月累计交付 368,870 辆。",
+      "topics": [
+        "月度交付与财报"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "蔚来官网",
+          "url": "https://www.nio.com/news/20261201001",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        },
+        {
+          "id": "filing",
+          "name": "港交所",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120100647.pdf",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "公司分品牌交付及产品进展"
+        },
+        {
+          "id": "quarter",
+          "name": "蔚来投资者关系",
+          "url": "https://ir.nio.com/news-releases/news-release-details/nio-inc-reports-unaudited-third-quarter-2026-financial-results",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "同日发布的三季度业绩"
+        }
+      ],
+      "summarySources": [
+        "filing"
+      ],
+      "sections": [
+        {
+          "title": "分品牌口径",
+          "paragraphs": [
+            "这是一份已交付车辆的统计。萤火虫是该公司三品牌中单月交付第二多的品牌，其统计仍归入蔚来公司合计。"
+          ],
+          "sources": [
+            "source"
+          ]
+        },
+        {
+          "title": "萤火虫的放量能否持续",
+          "paragraphs": [
+            "并列追踪各品牌接下来几个月的交付、限时权益与渠道扩展。单月破万可作为观察起点，后续要看销量是否稳定及车型结构如何变化。"
+          ],
+          "sources": [
+            "source",
+            "quarter"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-nio-official-0.jpg",
+          "url": "https://cdn-udp-public.eu.nio.com/www-nio/admin-file-upload/0/2026-12-01/c8b217/image001.jpg",
+          "width": 621,
+          "height": 1150,
+          "alt": "蔚来 11 月交付官方海报",
+          "caption": "蔚来 11 月交付官方海报",
+          "credit": "蔚来官网",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-nio-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/b031531d-5d95-4159-bfe3-125d927c669b.png",
+          "width": 1150,
+          "height": 547,
+          "alt": "蔚来 11 月交付公告截屏",
+          "caption": "蔚来 11 月交付公告截屏",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "detailIntro": [
+        "蔚来 12 月 1 日发布 11 月交付数据。蔚来品牌 16,148 辆、乐道 7,745 辆、萤火虫 10,430 辆。前三个品牌合计 34,323 辆，1—11 月累计交付 368,870 辆。",
+        "同日公布的三季度财报显示，公司季度营收约 339.6 亿元。日报将 11 月交付与第三季度财务数据分别列示，两个统计周期应独立阅读。"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "conclusion": "市场反馈｜分品牌构成是媒体关注重点，尤其是萤火虫交付首次过万。",
+            "focus": "媒体报道与公开评论摘要。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "date": "2026-12-01",
+                "url": "https://m.ithome.com/html/1034939.htm",
+                "text": "按蔚来、乐道和萤火虫拆分 11 月交付。"
+              },
+              {
+                "author": "车东西",
+                "platform": "36氪",
+                "date": "2026-12-01",
+                "url": "https://www.36kr.com/p/4093609789866502",
+                "text": "从新势力横向对比中指出，萤火虫是蔚来公司当月唯一环比增长的品牌。"
+              },
+              {
+                "author": "东方财富网",
+                "platform": "东方财富网",
+                "date": "2026-12-01",
+                "url": "https://finance.eastmoney.com/a/202612013944425256.html",
+                "text": "在 11 月交付对比中，同时跟踪蔚来 12 月产品更新。"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "Mina",
+                "platform": "盖世汽车",
+                "date": "2026-12-01",
+                "url": "https://auto.gasgoo.com/news/202612/1I70479723C501.shtml",
+                "text": "列出集团三品牌的交付结构，便于与累计口径对照。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "xpeng",
+      "brand": "小鹏",
+      "category": "月度交付",
+      "title": "小鹏公布 11 月交付 60,041 辆，单月首次破六万",
+      "eventDate": "2026-12-01",
+      "facts": "小鹏 12 月 1 日披露，11 月共交付 60,041 辆新车，同比增长约 63%。MONA L05 于 10 月底推出，11 月开始全国规模交付。",
+      "topics": [
+        "月度交付"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "港交所",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120100087.pdf",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        },
+        {
+          "id": "model",
+          "name": "CnEVPost",
+          "url": "https://cnevpost.com/2026/12/01/xpeng-deliveries-nov-2026/",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "MONA L05 上市及规模交付节点"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "新车型与整体口径",
+          "paragraphs": [
+            "MONA L05 的规模交付与整体交付上升出现在同一个月。公司月报披露全品牌合计，具体车型对增量的贡献应结合分车型资料核对。"
+          ],
+          "sources": [
+            "source"
+          ]
+        },
+        {
+          "title": "新品带来的量能否留在下一期",
+          "paragraphs": [
+            "追踪 MONA L05 的交付节奏、同品牌其他车型的变化以及订单到交付的等待时间。"
+          ],
+          "sources": [
+            "source",
+            "model"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-xpeng-0.jpg",
+          "url": "https://cnevpost.com/wp-content/uploads/2026/12/2026120100504179.jpg",
+          "width": 1150,
+          "height": 647,
+          "alt": "小鹏公布 11 月交付 60,041 辆，单月首次破六万",
+          "caption": "小鹏公布 11 月交付 60,041 辆，单月首次破六万",
+          "credit": "CnEVPost",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-xpeng-2.jpg",
+          "url": "https://cnevpost.com/wp-content/uploads/2026/11/2026112513172719-1200x675.jpg",
+          "width": 1150,
+          "height": 647,
+          "alt": "小鹏公布 11 月交付 60,041 辆，单月首次破六万",
+          "caption": "小鹏公布 11 月交付 60,041 辆，单月首次破六万",
+          "credit": "CnEVPost",
+          "label": "查看原始配图"
+        }
+      ],
+      "detailIntro": [
+        "小鹏 12 月 1 日披露，11 月共交付 60,041 辆新车，同比增长约 63%。MONA L05 于 10 月底推出，11 月开始全国规模交付。",
+        "公司月报的统计范围是 11 月实际交付。同期媒体指出，MONA L05 在 11 月前三周交付破万。这个节点可以和此前公布的首月目标比较。"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "conclusion": "市场反馈｜报道普遍把首次过六万与新车型交付放在一起，值得继续跟踪车型贡献。",
+            "focus": "媒体报道与公开评论摘要。",
+            "entries": [
+              {
+                "author": "Phate Zhang",
+                "platform": "CnEVPost",
+                "date": "2026-12-01",
+                "url": "https://cnevpost.com/2026/12/01/xpeng-deliveries-nov-2026/",
+                "text": "将这次纪录放在连续两个月创新高和 MONA L05 规模交付的背景下。"
+              },
+              {
+                "author": "盖世汽车",
+                "platform": "Gasgoo",
+                "date": "2026-12-01",
+                "url": "https://autonews.gasgoo.com/articles/news/xpengs-monthly-deliveries-surpass-60000-vehicles-for-the-first-time-2127585331591184385",
+                "text": "以交付首次过六万和同比增长为报道重点。"
+              },
+              {
+                "author": "车东西",
+                "platform": "36氪",
+                "date": "2026-12-01",
+                "url": "https://www.36kr.com/p/4093609789866502",
+                "text": "把小鹏与其他新势力同月公布的数据并列，便于按同一时间段比较。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "li2",
+      "brand": "理想",
+      "category": "月度交付",
+      "title": "理想公布 11 月交付 45,250 辆",
+      "eventDate": "2026-12-01",
+      "facts": "理想汽车披露 11 月交付 45,250 辆。截至 11 月 30 日，品牌累计交付 1,907,926 辆。",
+      "topics": [
+        "月度交付"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "理想汽车投资者关系",
+          "url": "https://ir.lixiang.com/static-files/beaac7ff-d779-426d-8cce-d2661117fb32",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        },
+        {
+          "id": "release",
+          "name": "理想汽车新闻稿 · GlobeNewswire",
+          "url": "https://webcenters.netscape.compuserve.com/tech/story/0022/20261201/9887410.htm",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "单月与累计交付"
+        }
+      ],
+      "summarySources": [
+        "release"
+      ],
+      "sections": [
+        {
+          "title": "交付与累计统计",
+          "paragraphs": [
+            "前者为单月交付量，后者是历史累计，口径分别标注。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-li2-1.jpg",
+          "url": "https://cjh2.autoimg.cn/chejiahaodfs/g33/M01/89/E4/autohomecar__ChxpVWsOS2yATB8OACCJYTRIlUY800.png?x_image_process=text/6LSt6L2m572R5a6Y572R/fontSize/12",
+          "width": 862,
+          "height": 1150,
+          "alt": "理想公布 11 月交付 45,250 辆",
+          "caption": "理想公布 11 月交付 45,250 辆",
+          "credit": "汽车之家车家号",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "nevo",
+      "brand": "长安启源",
+      "category": "海外车展首秀",
+      "title": "长安启源 NEVO X 在泰国车展全球首秀",
+      "eventDate": "2026-12-01",
+      "facts": "长安启源 12 月 1 日在泰国国际车展展示 NEVO X。概念车展示可折叠方向盘、无 B 柱和面向未来座舱的设计。",
+      "topics": [
+        "海外车展首秀"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1035374.htm",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "概念阶段",
+          "paragraphs": [
+            "车展先展示人机交互与空间设想。量产承诺、合规条件和计划投放的市场需等后续公开。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-nevo-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/bf52e2d8-dd9f-46fa-8f41-54ad344b595f.jpg",
+          "width": 1150,
+          "height": 647,
+          "alt": "长安启源 NEVO X 在泰国车展全球首秀",
+          "caption": "长安启源 NEVO X 在泰国车展全球首秀",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "byd",
+      "brand": "比亚迪",
+      "category": "产销快报",
+      "title": "比亚迪公布单月新能源车销量逾 50 万辆",
+      "eventDate": "2026-12-01",
+      "facts": "比亚迪公布 11 月新能源车销量 500,170 辆。品牌海报另披露海外乘用车及皮卡销量超过 17 万辆。",
+      "topics": [
+        "产销快报"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1035308.htm",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "品牌与海外口径",
+          "paragraphs": [
+            "王朝与海洋合计 427,512 辆，方程豹 50,258 辆，腾势 15,044 辆，仰望 273 辆。集团总量与海外乘用车和皮卡分别披露。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-byd-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/de81c533-e126-4481-ab20-8c074871a19a.png?x-bce-process=image/format,f_auto",
+          "width": 527,
+          "height": 1150,
+          "alt": "比亚迪公布单月新能源车销量逾 50 万辆",
+          "caption": "比亚迪公布单月新能源车销量逾 50 万辆",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "geely",
+      "brand": "吉利汽车",
+      "category": "产销快报",
+      "title": "吉利公布 11 月销量 312,237 辆",
+      "eventDate": "2026-12-01",
+      "facts": "吉利 12 月 1 日公布集团 11 月总销量 312,237 辆，同比增长约 1%，纯电车型增长 54%，出口增长 155%。",
+      "topics": [
+        "产销快报"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1035094.htm",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "区分三个指标",
+          "paragraphs": [
+            "集团总量、纯电细分和出口增速反映三个不同口径。横向对比需对照其他企业是否披露销量或交付。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-geely-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/28415d91-dd95-49ff-9aec-e6ebd4a5db2f.png",
+          "width": 1137,
+          "height": 1150,
+          "alt": "吉利公布 11 月销量 312,237 辆",
+          "caption": "吉利公布 11 月销量 312,237 辆",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "xpeng-legal",
+      "brand": "小鹏",
+      "category": "品牌声誉",
+      "title": "小鹏法务部通报部分自媒体账号被平台禁言",
+      "eventDate": "2026-12-01",
+      "facts": "小鹏集团法务部 12 月 1 日发文称，部分账号已被平台予以禁言，并就相关内容提出其主张。",
+      "topics": [
+        "品牌声誉"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1035082.htm",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "公开通报的边界",
+          "paragraphs": [
+            "本条记录公司声明和通报的处置状态。公司对相关内容的定性属于其陈述。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-xpeng-legal-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/13b67574-7ea7-4422-b7f5-a5d8e4565d38.png",
+          "width": 1150,
+          "height": 1032,
+          "alt": "小鹏法务部通报部分自媒体账号被平台禁言",
+          "caption": "小鹏法务部通报部分自媒体账号被平台禁言",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "nissan-pickup",
+      "brand": "郑州日产",
+      "category": "新车预售",
+      "title": "郑州日产锋坦 Frontier Pro PHEV 开启预售",
+      "eventDate": "2026-12-01",
+      "facts": "2027 款郑州日产锋坦 Frontier Pro PHEV 开启预售，价格 21.49 万元起，发布材料列出 2.0T 插混系统和 L2 辅助驾驶。",
+      "topics": [
+        "新车预售"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1035202.htm",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "预售与购买阶段",
+          "paragraphs": [
+            "已公开的是预售价格及配置线索。正式上市、交付和不同版型分配仍可继续核对。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-nissan-pickup-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/00b06b9f-f34a-4580-89cb-9f0cb8e2323d.jpg",
+          "width": 1150,
+          "height": 766,
+          "alt": "郑州日产锋坦 Frontier Pro PHEV 开启预售",
+          "caption": "郑州日产锋坦 Frontier Pro PHEV 开启预售",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "avatr",
+      "brand": "阿维塔",
+      "category": "月度交付",
+      "title": "阿维塔公布 11 月交付 7,137 辆",
+      "eventDate": "2026-12-01",
+      "facts": "阿维塔披露 11 月全系交付 7,137 辆，同时公布 07L Max 纯电版大定突破 10,000 辆。",
+      "topics": [
+        "月度交付"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1035304.htm",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "订单与交付分别披露",
+          "paragraphs": [
+            "大定记录该版型订单节点，月交付对应全系车辆，两项数据可分别追踪。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-avatr-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/88488bec-3da8-4613-8908-8acbb6cebff2.png?x-bce-process=image/format,f_auto",
+          "width": 647,
+          "height": 1150,
+          "alt": "阿维塔公布 11 月交付 7,137 辆",
+          "caption": "阿维塔公布 11 月交付 7,137 辆",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "subaru",
+      "brand": "斯巴鲁",
+      "category": "新车上市",
+      "title": "2027 款斯巴鲁森林人公布上市价格",
+      "eventDate": "2026-12-01",
+      "facts": "2027 款斯巴鲁 FORESTER 森林人公布国内上市价格，起价 24.98 万元。",
+      "topics": [
+        "新车上市"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1035176.htm",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "购置信息",
+          "paragraphs": [
+            "正式比较不同版型时，可同时核对价目表、配置和交付条件。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-subaru-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2025/7/3d0f9730-f80b-4c74-bdf7-95e2ae35ad85.png",
+          "width": 1150,
+          "height": 409,
+          "alt": "2027 款斯巴鲁森林人公布上市价格",
+          "caption": "2027 款斯巴鲁森林人公布上市价格",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    }
+  ],
+  "cross": [
+    {
+      "id": "ace",
+      "brand": "影石 Insta360",
+      "category": "创作硬件发布",
+      "title": "影石发布运动相机 Ace Pro 3，以场景套餐覆盖多个群体",
+      "eventDate": "2026-12-01",
+      "facts": "影石晚间发布 Ace Pro 3。标准套装 3298 元，另有骑行、街拍、创作者、冬季运动等套装。新品支持自动对焦，可更换徕卡镜头。",
+      "topics": [
+        "创作硬件发布"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1035310.htm",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "零售呈现",
+          "paragraphs": [
+            "官方商城及电商渠道开售，套装用真实用途命名，帮助购买者先按拍摄任务选型。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-ace-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/99ec1cda-8174-400f-8625-072d196d0a2e.jpg",
+          "width": 1150,
+          "height": 647,
+          "alt": "影石发布运动相机 Ace Pro 3，以场景套餐覆盖多个群体",
+          "caption": "影石发布运动相机 Ace Pro 3，以场景套餐覆盖多个群体",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-ace-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/80b9dbc5-5c80-4fb6-8999-c5af35e2af9f.jpg",
+          "width": 1150,
+          "height": 602,
+          "alt": "影石发布运动相机 Ace Pro 3，以场景套餐覆盖多个群体",
+          "caption": "影石发布运动相机 Ace Pro 3，以场景套餐覆盖多个群体",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "车型选装可以按通勤、露营或自驾呈现一组实际能用上的功能，给基础款与套餐分别列价。在试驾和官网商品页同步演示，追踪各套餐选择率和退改原因。"
+    },
+    {
+      "id": "ikea",
+      "brand": "宜家",
+      "category": "家居与消费电子",
+      "title": "宜家在海外推出 Kulturell 蓝牙音箱",
+      "eventDate": "2026-12-01",
+      "facts": "宜家在海外推出 Kulturell 蓝牙音箱，公开售价 79.99 美元。拱形外形让音箱可以作为家居陈设出现在生活场景中。",
+      "topics": [
+        "家居与消费电子"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1035240.htm",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "渠道与产品呈现",
+          "paragraphs": [
+            "消息指向海外市场。地区供应与售价需按当地销售页核对。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-ikea-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/7d1017b2-7c65-444e-b306-03bddb3faaaf.jpg",
+          "width": 1150,
+          "height": 766,
+          "alt": "宜家在海外推出 Kulturell 蓝牙音箱",
+          "caption": "宜家在海外推出 Kulturell 蓝牙音箱",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-ikea-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/7bf3e109-065c-4974-a6f5-a1d91645038a.jpg",
+          "width": 1150,
+          "height": 766,
+          "alt": "宜家在海外推出 Kulturell 蓝牙音箱",
+          "caption": "宜家在海外推出 Kulturell 蓝牙音箱",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "车载音响可以从器件介绍转向真实乘坐画面。用同一视觉语言连接座舱、门店演示和品牌内容，再用公开试听预约或用户复述判断记忆点能否留下。"
+    },
+    {
+      "id": "flowopen",
+      "brand": "联想来酷",
+      "category": "消费电子上市",
+      "title": "联想来酷推出 FlowOpen 挂耳式耳机",
+      "eventDate": "2026-12-01",
+      "facts": "联想来酷推出 599 元的 FlowOpen 挂耳式耳机，传播列出 QQ 音乐臻品音质认证及 40 小时续航口径。",
+      "topics": [
+        "消费电子上市"
+      ],
+      "sources": [
+        {
+          "id": "source",
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1035172.htm",
+          "publishedOn": "2026-12-01",
+          "label": "阅读原文",
+          "supports": "发布内容与时间"
+        }
+      ],
+      "summarySources": [
+        "source"
+      ],
+      "sections": [
+        {
+          "title": "消费品牌如何引用认证",
+          "paragraphs": [
+            "认证可降低理解成本，但续航仍需按产品使用条件阅读，实际记录可用于后续核对。"
+          ],
+          "sources": [
+            "source"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-recap-flowopen-0.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/75f31ba6-6014-4e8d-b3ed-0172cda1b690.png",
+          "width": 749,
+          "height": 1150,
+          "alt": "联想来酷推出 FlowOpen 挂耳式耳机",
+          "caption": "联想来酷推出 FlowOpen 挂耳式耳机",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-recap-flowopen-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/3c0b346f-7374-4796-88f2-85b261082744.png",
+          "width": 990,
+          "height": 1150,
+          "alt": "联想来酷推出 FlowOpen 挂耳式耳机",
+          "caption": "联想来酷推出 FlowOpen 挂耳式耳机",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "汽车音响和座舱可将合作认证配上用户能复现的试听流程。在展台注明座位、曲目和设置，把合作方的品牌识别转化成明确的体验。"
+    }
+  ],
+  "reading": {
+    "points": [
+      {
+        "title": "月报开始承担品牌矩阵解释工作",
+        "text": "蔚来同时公布三品牌交付，比亚迪把集团总量与子品牌分项并列。品牌周报应固定保留各自统计口径，并说明哪些变化来自车型、渠道或市场构成。",
+        "cases": [
+          {
+            "id": "nio",
+            "sources": [
+              "source"
+            ]
+          },
+          {
+            "id": "byd",
+            "sources": [
+              "source"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "订单、交付和使用是三个可跟踪的阶段",
+        "text": "阿维塔同日报出大定与全系实际交付，小鹏公布公司交付纪录。对外汇报应在数字旁写明动作和范围，避免用户把订单增长直接理解为提车加速。",
+        "cases": [
+          {
+            "id": "avatr",
+            "sources": [
+              "source"
+            ]
+          },
+          {
+            "id": "xpeng",
+            "sources": [
+              "source"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "场景命名能把技术带入具体购买决策",
+        "text": "影石把设备按骑行、街拍等任务配成套装，锋坦把预售和插混使用场景关联起来。汽车营销可以先解释典型任务，再展示对应配置怎么在实际场景里使用。",
+        "cases": [
+          {
+            "id": "ace",
+            "sources": [
+              "source"
+            ]
+          },
+          {
+            "id": "nissan-pickup",
+            "sources": [
+              "source"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "updatedOn": "2026-12-02",
+  "coverageNote": "本期收录 10 条汽车新闻及 3 个跨界案例。两条头条均附媒体反馈，消息窗口内可核对的用户原帖较少。"
+}
