@@ -16,6 +16,9 @@ const shortDate = (date) => date.slice(5).replace("-", ".");
 const time = (date, display = date) => `<time datetime="${escape(date)}">${escape(display)}</time>`;
 const issueUrl = (date) => "?date=" + encodeURIComponent(date);
 const caseUrl = (date, id) => issueUrl(date) + "&case=" + encodeURIComponent(id);
+const caseAnchor = (id) => "story-" + id;
+const caseFragment = (id) => "#" + encodeURIComponent(caseAnchor(id));
+const casePositionKey = (date, id) => "case-scroll:" + date + ":" + id;
 
 async function loadJson(path) {
   const response = await fetch(path);
@@ -161,7 +164,7 @@ function sectionHeading(title, id, right = "") {
 function newsStory(item, date, lead) {
   const href = caseUrl(date, item.id);
   const photos = mediaGallery(item.media, lead);
-  return `<article class="news-story${lead ? " lead" : ""}${photos ? "" : " without-media"}">
+  return `<article id="${escape(caseAnchor(item.id))}" data-case-id="${escape(item.id)}" class="news-story${lead ? " lead" : ""}${photos ? "" : " without-media"}">
     <div class="story-copy">
       ${eyebrow(item, lead)}
       <h3 class="headline"><a href="${href}">${escape(item.title)}</a></h3>
@@ -209,7 +212,7 @@ function feedback(item, headingTag, detail = false) {
 
 function crossStory(item, date) {
   const photos = mediaGallery(item.media);
-  return `<article class="cross-story${photos ? "" : " without-media"}">
+  return `<article id="${escape(caseAnchor(item.id))}" data-case-id="${escape(item.id)}" class="cross-story${photos ? "" : " without-media"}">
     <div class="cross-copy">
       ${eyebrow(item)}
       <h3 class="headline"><a href="${caseUrl(date, item.id)}">${escape(item.title)}</a></h3>
@@ -298,8 +301,7 @@ function caseDetail(issue, item) {
   document.title = item.title + "｜" + siteTitle;
   return `<nav class="breadcrumbs" aria-label="当前位置">
     <a href="./">日报首页</a><span aria-hidden="true">/</span>
-    <a href="${issueUrl(issue.date)}">${shortDate(publicationDate(issue.date))} 日报</a><span aria-hidden="true">/</span>
-    <span>案例详情</span>
+    <span aria-current="page">案例详情</span>
   </nav>
   <article>
     <header class="page-head case-head">
@@ -326,7 +328,7 @@ function caseDetail(issue, item) {
           </section>
         </div>`}
     <div class="article-bottom case-return">
-      <a class="cta" href="${issueUrl(issue.date)}">返回 ${shortDate(publicationDate(issue.date))} 日报</a>
+      <a class="cta" href="${issueUrl(issue.date)}${caseFragment(item.id)}">返回 ${shortDate(publicationDate(issue.date))} 日报</a>
       <a class="text-link" href="?view=archive">历史案例库</a>
     </div>
   </article>`;
@@ -444,6 +446,41 @@ function bindIssuePicker() {
   });
 }
 
+function bindCaseReturn(issue) {
+  main.addEventListener("click", (event) => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest("a");
+    const card = link?.closest("[data-case-id]");
+    const id = card?.dataset.caseId;
+    if (!id || link.getAttribute("href") !== caseUrl(issue.date, id)) return;
+    try {
+      sessionStorage.setItem(casePositionKey(issue.date, id), String(card.getBoundingClientRect().top));
+    } catch {
+      // Visitors with browser storage disabled can still return to the story anchor.
+    }
+  });
+
+  const item = issueCases(issue).find(({ id }) => caseFragment(id) === location.hash);
+  if (!item) return;
+  const card = document.getElementById(caseAnchor(item.id));
+  if (!card) return;
+
+  let position = null;
+  try {
+    const key = casePositionKey(issue.date, item.id);
+    position = sessionStorage.getItem(key);
+    sessionStorage.removeItem(key);
+  } catch {
+    // Use the anchor when a saved position cannot be read.
+  }
+
+  if (position !== null && Number.isFinite(Number(position))) {
+    window.scrollBy(0, card.getBoundingClientRect().top - Number(position));
+  } else {
+    card.scrollIntoView({ block: "start" });
+  }
+}
+
 function bindMedia(scope = main) {
   for (const img of scope.querySelectorAll(".media img")) {
     function showSourceOnly() {
@@ -493,6 +530,7 @@ async function render() {
         bindIssuePicker();
       }
       bindMedia();
+      if (!caseId) bindCaseReturn(issue);
     }
   } catch (error) {
     console.error(error);
