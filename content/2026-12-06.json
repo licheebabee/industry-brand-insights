@@ -1,0 +1,390 @@
+{
+  "date": "2026-12-06",
+  "updatedOn": "2026-12-07",
+  "readMinutes": 4,
+  "coverageNote": "本期为短报，收录 2 条汽车新闻（含 2 条头条）、2 条跨界观察。反馈按核验实数显示。部分案例仅有一张能确认归属的原始配图。",
+  "leadCount": 2,
+  "news": [
+    {
+      "id": "geely-xingyuel-d6",
+      "brand": "吉利汽车",
+      "category": "产品上市",
+      "title": "吉利中国星星越 L PLUS 上市，五款车型先享价 14.77 万元起",
+      "eventDate": "2026-12-06",
+      "facts": "12 月 6 日，吉利星越 L PLUS 上市。五款车型指导价为 15.77 万至 19.97 万元，限时先享价为 14.77 万至 18.97 万元。",
+      "topics": [
+        "产品上市"
+      ],
+      "sources": [
+        {
+          "id": "original",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/762.htm",
+          "publishedOn": "2026-12-06",
+          "label": "阅读原文",
+          "supports": "公开动作、适用范围与物料"
+        },
+        {
+          "id": "pre",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/034/194.htm",
+          "publishedOn": "2026-11-29",
+          "label": "阅读原文",
+          "supports": "定档及此前预售价格"
+        }
+      ],
+      "summarySources": [
+        "original",
+        "pre"
+      ],
+      "detailIntro": [
+        "12 月 6 日，吉利星越 L PLUS 上市。五款车型指导价为 15.77 万至 19.97 万元，限时先享价为 14.77 万至 18.97 万元。",
+        "11 月 12 日开启预售，11 月 29 日公布上市日。正式上市限时价较预售先享区间两端各低 1 万元。"
+      ],
+      "sections": [
+        {
+          "title": "已公布的内容与适用条件",
+          "paragraphs": [
+            "中国星中大型 SUV 采用 i-HEV 智擎混动。上市报道披露 Flyme Auto 2、双腔空气悬架及后轮转向等配置，具体版本以最终配置表为准。限时先享价含 1 万元旗舰先享金。"
+          ],
+          "sources": [
+            "original",
+            "pre"
+          ]
+        },
+        {
+          "title": "进一步观察",
+          "paragraphs": [
+            "把正式配置表与预售表对比，记录各版型的辅助驾驶和底盘配置差异，再核对门店报价中先享金是否有时间或订单条件。"
+          ],
+          "sources": [
+            "original",
+            "pre"
+          ]
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "中国市场星越 L PLUS 及预售讨论｜媒体报道角度",
+            "conclusion": "报道分列五版限时价与座舱、混动信息。报道将正式指导价和限时先享价并列。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/037/762.htm",
+                "date": "2026-12-06",
+                "scope": "中国市场星越 L PLUS",
+                "text": "报道分列五版限时价与座舱、混动信息"
+              },
+              {
+                "author": "太平洋汽车",
+                "platform": "中讯社",
+                "url": "https://cnsonews.com.cn/auto-news/20261206/5c2ef4a132f7a95ec2febeb9bb20877c.html",
+                "date": "2026-12-06",
+                "scope": "中国市场星越 L PLUS",
+                "text": "报道将正式指导价和限时先享价并列"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "核对媒体原文、品牌及合作方公告。同源转载和合作主体稿件未计入独立媒体。"
+          },
+          {
+            "kind": "users",
+            "focus": "中国市场星越 L PLUS 及预售讨论｜用户公开讨论",
+            "conclusion": "截至本期覆盖日结束，可逐项核验的独立原文样本为零。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "核对汽车之家论坛、IT之家原文评论入口及公开社媒索引。无法同时确认作者、日期、适用范围和原帖的留言未计入。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/dec-weekend-geely-xingyuel-d6-1.png",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/edd2232a-f6ab-44bb-98f3-2aeabc430db4.png",
+          "width": 668,
+          "height": 395,
+          "alt": "吉利中国星星越 L PLUS 上市，五款车型先享价 14.77 万元起",
+          "caption": "吉利中国星星越 L PLUS 上市，五款车型先享价 14.77 万元起 · 发布资料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-weekend-geely-xingyuel-d6-2.png",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/bcadbb5b-9158-49bc-8d67-ade1206be887.png",
+          "width": 675,
+          "height": 2471,
+          "alt": "吉利中国星星越 L PLUS 上市，五款车型先享价 14.77 万元起",
+          "caption": "吉利中国星星越 L PLUS 上市，五款车型先享价 14.77 万元起 · 发布资料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "xpeng-robotaxi-d6",
+      "brand": "小鹏汽车",
+      "category": "出行服务",
+      "title": "小鹏披露悠游 Robotaxi 将于 12 月面向社会开放运营",
+      "eventDate": "2026-12-05",
+      "facts": "12 月 6 日公开报道披露，小鹏 12 月 5 日在广州司庆活动中宣布，悠游 Robotaxi 将于本月对公众开放运营。",
+      "topics": [
+        "出行服务"
+      ],
+      "sources": [
+        {
+          "id": "original",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/713.htm",
+          "publishedOn": "2026-12-06",
+          "label": "阅读原文",
+          "supports": "公开动作、适用范围与物料"
+        }
+      ],
+      "summarySources": [
+        "original"
+      ],
+      "detailIntro": [
+        "12 月 6 日公开报道披露，小鹏 12 月 5 日在广州司庆活动中宣布，悠游 Robotaxi 将于本月对公众开放运营。",
+        "小鹏已获广州智能网联汽车示范运营资格。活动公开了面向社会的运营窗口，报道发布与活动日期分别记录。"
+      ],
+      "sections": [
+        {
+          "title": "已公布的内容与适用条件",
+          "paragraphs": [
+            "截至本期，主驾无人载客仍处于测试阶段。小鹏计划于年底在部分区域开启主驾无人示范运营，首开时段和可乘路线需查运营公告。"
+          ],
+          "sources": [
+            "original"
+          ]
+        },
+        {
+          "title": "进一步观察",
+          "paragraphs": [
+            "追踪运营上线公告、乘客端预约及安全员安排。分开记录可预约、主驾有安全员和主驾无安全员三类服务的实际覆盖。"
+          ],
+          "sources": [
+            "original"
+          ]
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "广州悠游 Robotaxi 示范运营｜媒体报道角度",
+            "conclusion": "IT之家梳理社会开放计划与主驾无人示范安排。驱动中国从示范运营资质及悠游品牌命名切入。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/037/713.htm",
+                "date": "2026-12-06",
+                "scope": "广州悠游 Robotaxi 示范运营",
+                "text": "报道把社会开放计划和主驾无人示范安排分别列出"
+              },
+              {
+                "author": "驱动中国",
+                "platform": "驱动中国",
+                "date": "2026-12-06",
+                "scope": "广州悠游 Robotaxi 示范运营",
+                "text": "报道从示范运营资质与悠游品牌命名切入，区分现有测试与本月开放计划。",
+                "url": "https://www.qudong.com/article/531432.html"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "核对媒体原文、品牌及合作方公告。同源转载和合作主体稿件未计入独立媒体。"
+          },
+          {
+            "kind": "users",
+            "focus": "广州悠游 Robotaxi 示范运营｜用户公开讨论",
+            "conclusion": "截至本期覆盖日结束，可逐项核验的独立原文样本为零。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "核对汽车之家论坛、IT之家原文评论入口及公开社媒索引。无法同时确认作者、日期、适用范围和原帖的留言未计入。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/dec-weekend-xpeng-robotaxi-d6-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/10/3ef17252-f69d-4894-aa00-c68f5e671cec.jpg",
+          "width": 1440,
+          "height": 1919,
+          "alt": "小鹏披露悠游 Robotaxi 将于 12 月面向社会开放运营",
+          "caption": "小鹏披露悠游 Robotaxi 将于 12 月面向社会开放运营 · 发布资料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    }
+  ],
+  "cross": [
+    {
+      "id": "pico-space-d6",
+      "brand": "PICO",
+      "category": "首销与预售",
+      "title": "PICO Space Pro 首销后恢复按零售价预售",
+      "eventDate": "2026-12-06",
+      "facts": "12 月 6 日，PICO 表示零点开售的 1000 台全平台限量首销配额线上已售罄。当天 11 时起，按零售价 15999 元和 17499 元开放两个容量版本预售。",
+      "topics": [
+        "首销与预售"
+      ],
+      "sources": [
+        {
+          "id": "original",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/611.htm",
+          "publishedOn": "2026-12-06",
+          "label": "阅读原文",
+          "supports": "公开动作、适用范围与物料"
+        }
+      ],
+      "summarySources": [
+        "original"
+      ],
+      "detailIntro": [
+        "12 月 6 日，PICO 表示零点开售的 1000 台全平台限量首销配额线上已售罄。当天 11 时起，按零售价 15999 元和 17499 元开放两个容量版本预售。",
+        "从 12 月 2 日发布到 12 月 6 日首销，品牌分阶段建立限量和常规价格预期。"
+      ],
+      "sections": [
+        {
+          "title": "已公布的内容与适用条件",
+          "paragraphs": [
+            "售罄为品牌公布的线上首销口径。常规预售价格按容量区分。"
+          ],
+          "sources": [
+            "original"
+          ]
+        },
+        {
+          "title": "进一步观察",
+          "paragraphs": [
+            "对照下一批发货时间和预售承诺，观察首销读数是否能转化为持续交付。"
+          ],
+          "sources": [
+            "original"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-weekend-pico-space-d6-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/3e3a8f52-c9bb-464e-af4b-ab0f300137c6.jpg",
+          "width": 1440,
+          "height": 1920,
+          "alt": "PICO Space Pro 首销后恢复按零售价预售",
+          "caption": "PICO Space Pro 首销后恢复按零售价预售 · 发布资料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-weekend-pico-space-d6-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/3add5fce-725b-4806-b645-7b9186990d01.jpg",
+          "width": 1440,
+          "height": 1920,
+          "alt": "PICO Space Pro 首销后恢复按零售价预售",
+          "caption": "PICO Space Pro 首销后恢复按零售价预售 · 发布资料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "汽车品牌发布限量车型时，可以在同一销售页写明首批数量、之后的价格和交付批次。首批战报同时注明统计渠道和范围，避免与累计订单混用。"
+    },
+    {
+      "id": "lecoo-launch-d6",
+      "brand": "来酷科技",
+      "category": "品牌升级预告",
+      "title": "来酷科技将品牌升级与 AIoT 新品发布定档 12 月 8 日",
+      "eventDate": "2026-12-06",
+      "facts": "12 月 6 日，来酷科技公布将于 12 月 8 日举办品牌升级暨 AIoT 新品发布会，预告同时覆盖品牌和产品。",
+      "topics": [
+        "品牌升级预告"
+      ],
+      "sources": [
+        {
+          "id": "original",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/751.htm",
+          "publishedOn": "2026-12-06",
+          "label": "阅读原文",
+          "supports": "公开动作、适用范围与物料"
+        }
+      ],
+      "summarySources": [
+        "original"
+      ],
+      "detailIntro": [
+        "12 月 6 日，来酷科技公布将于 12 月 8 日举办品牌升级暨 AIoT 新品发布会，预告同时覆盖品牌和产品。",
+        "来酷已有面向大众的 Lecoo 及面向年轻玩家的 BELLATOR，两者需由后续发布说明更新后的分工。"
+      ],
+      "sections": [
+        {
+          "title": "已公布的内容与适用条件",
+          "paragraphs": [
+            "本期确认活动定档，品牌架构及新品以发布会公布为准。"
+          ],
+          "sources": [
+            "original"
+          ]
+        },
+        {
+          "title": "进一步观察",
+          "paragraphs": [
+            "查看会后新物料如何区分产品线和使用人群。"
+          ],
+          "sources": [
+            "original"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-weekend-lecoo-launch-d6-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/86a4bb17-1350-4c76-81a9-f84bef4b3056.jpg",
+          "width": 1080,
+          "height": 1920,
+          "alt": "来酷科技将品牌升级与 AIoT 新品发布定档 12 月 8 日",
+          "caption": "来酷科技将品牌升级与 AIoT 新品发布定档 12 月 8 日 · 发布资料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-weekend-lecoo-launch-d6-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/f44431b5-772f-43bc-9820-242fee45fad1.jpg",
+          "width": 1080,
+          "height": 1920,
+          "alt": "来酷科技将品牌升级与 AIoT 新品发布定档 12 月 8 日",
+          "caption": "来酷科技将品牌升级与 AIoT 新品发布定档 12 月 8 日 · 发布资料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "汽车品牌做渠道或系列更新时，可以在预告里区分品牌变化与产品变化，并准备面向存量客户的问答，让读者知道名称变化会影响哪些具体服务。"
+    }
+  ],
+  "reading": {
+    "points": [
+      {
+        "title": "新车型和新服务都需要清楚的用户入口",
+        "text": "星越 L PLUS 的可买版本与价格已经明确，小鹏悠游披露了面向社会的开放计划。上新页面可以把选配、预约与当前能体验的范围逐项标示。",
+        "cases": [
+          {
+            "id": "geely-xingyuel-d6",
+            "sources": [
+              "original"
+            ]
+          },
+          {
+            "id": "xpeng-robotaxi-d6",
+            "sources": [
+              "original"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-05",
+  "updatedOn": "2026-12-07",
+  "readMinutes": 4,
+  "coverageNote": "本期为短报，收录 3 条汽车新闻（含 2 条头条）、1 条跨界观察。反馈按核验实数显示。部分案例仅有一张能确认归属的原始配图。",
+  "leadCount": 2,
+  "news": [
+    {
+      "id": "xiaomi-color-d5",
+      "brand": "小米汽车",
+      "category": "交付与颜色运营",
+      "title": "小米 YU7 靛石绿开启首批交付，公布 12 月限时免费选装",
+      "eventDate": "2026-12-05",
+      "facts": "12 月 5 日，小米汽车副总裁李肖爽发布首批小米 YU7 靛石绿的交付现场图片。该颜色在 12 月限时免费选装。",
+      "topics": [
+        "交付与颜色运营"
+      ],
+      "sources": [
+        {
+          "id": "original",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/550.htm",
+          "publishedOn": "2026-12-05",
+          "label": "阅读原文",
+          "supports": "公开动作、适用范围与物料"
+        }
+      ],
+      "summarySources": [
+        "original"
+      ],
+      "detailIntro": [
+        "12 月 5 日，小米汽车副总裁李肖爽发布首批小米 YU7 靛石绿的交付现场图片。该颜色在 12 月限时免费选装。",
+        "公开物料从色卡展示推进到现场交付，实际车漆在自然光下的呈现成为可以核验的新信息。"
+      ],
+      "sections": [
+        {
+          "title": "已公布的内容与适用条件",
+          "paragraphs": [
+            "针对 YU7 靛石绿车漆。交付图片对应首批，具体可选车型及订单适用规则以选配系统为准。"
+          ],
+          "sources": [
+            "original"
+          ]
+        },
+        {
+          "title": "进一步观察",
+          "paragraphs": [
+            "把选配页优惠规则和 12 月交付帖比对，记录锁单日期、改配后交付日期及常态选装价格。"
+          ],
+          "sources": [
+            "original"
+          ]
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "中国市场 YU7 靛石绿｜媒体报道角度",
+            "conclusion": "报道把现场图与 12 月免费选装并列，交代实际交付和购买入口。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/037/550.htm",
+                "date": "2026-12-05",
+                "scope": "中国市场 YU7 靛石绿",
+                "text": "报道把现场图与 12 月免费选装并列，交代实际交付和购买入口"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "核对媒体原文、品牌及合作方公告。同源转载和合作主体稿件未计入独立媒体。"
+          },
+          {
+            "kind": "users",
+            "focus": "中国市场 YU7 靛石绿｜用户公开讨论",
+            "conclusion": "截至本期覆盖日结束，可逐项核验的独立原文样本为零。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "核对汽车之家论坛、IT之家原文评论入口及公开社媒索引。无法同时确认作者、日期、适用范围和原帖的留言未计入。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/dec-weekend-xiaomi-color-d5-1.png",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/89bb7d7d-52de-4cf9-8904-010c884a91de.png",
+          "width": 638,
+          "height": 1166,
+          "alt": "小米 YU7 靛石绿开启首批交付，公布 12 月限时免费选装",
+          "caption": "小米 YU7 靛石绿开启首批交付，公布 12 月限时免费选装 · 发布资料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-weekend-xiaomi-color-d5-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/609bb644-f217-4ee8-90cc-b536b559166b.jpg",
+          "width": 1440,
+          "height": 810,
+          "alt": "小米 YU7 靛石绿开启首批交付，公布 12 月限时免费选装",
+          "caption": "小米 YU7 靛石绿开启首批交付，公布 12 月限时免费选装 · 发布资料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "aion-test-d5",
+      "brand": "广汽埃安",
+      "category": "辅助驾驶传播",
+      "title": "广汽埃安回应同路线辅助驾驶测评邀约，称将提供测试车辆",
+      "eventDate": "2026-12-05",
+      "facts": "12 月 5 日，广汽集团昊铂埃安 BU 副总裁杨龙公开回应测评邀约，表示将提供车辆，接受汽车博主提出的复杂路线比对。",
+      "topics": [
+        "辅助驾驶传播"
+      ],
+      "sources": [
+        {
+          "id": "original",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/547.htm",
+          "publishedOn": "2026-12-05",
+          "label": "阅读原文",
+          "supports": "公开动作、适用范围与物料"
+        }
+      ],
+      "summarySources": [
+        "original"
+      ],
+      "detailIntro": [
+        "12 月 5 日，广汽集团昊铂埃安 BU 副总裁杨龙公开回应测评邀约，表示将提供车辆，接受汽车博主提出的复杂路线比对。",
+        "邀约此前源自博主发布的特斯拉 Model 3 国行辅助驾驶夜间实测；埃安方面提到旗下 N60 在较早版本线路上的表现。"
+      ],
+      "sections": [
+        {
+          "title": "已公布的内容与适用条件",
+          "paragraphs": [
+            "本次公布的是回应与供车意向。既往试跑和新一轮测试的路线、车型及软件未形成可直接比较的结果。"
+          ],
+          "sources": [
+            "original"
+          ]
+        },
+        {
+          "title": "进一步观察",
+          "paragraphs": [
+            "等测评原片及测试日志，记录路线版本、测试时段、接管定义和车型软件版本，再比较同一条件下的完整表现。"
+          ],
+          "sources": [
+            "original"
+          ]
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "中国市场辅助驾驶测评邀约｜媒体报道角度",
+            "conclusion": "报道追溯博主邀约和埃安回应，并注明 N60 先前采用较早路线。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/037/547.htm",
+                "date": "2026-12-05",
+                "scope": "中国市场辅助驾驶测评邀约",
+                "text": "报道追溯博主邀约和埃安回应，并注明 N60 先前采用较早路线"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "核对媒体原文、品牌及合作方公告。同源转载和合作主体稿件未计入独立媒体。"
+          },
+          {
+            "kind": "users",
+            "focus": "中国市场辅助驾驶测评邀约｜用户公开讨论",
+            "conclusion": "截至本期覆盖日结束，可逐项核验的独立原文样本为零。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "核对汽车之家论坛、IT之家原文评论入口及公开社媒索引。无法同时确认作者、日期、适用范围和原帖的留言未计入。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/dec-weekend-aion-test-d5-1.png",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/29dc079e-fccd-4099-890c-c8649c5a1d92.png",
+          "width": 1054,
+          "height": 1140,
+          "alt": "广汽埃安回应同路线辅助驾驶测评邀约，称将提供测试车辆",
+          "caption": "广汽埃安回应同路线辅助驾驶测评邀约，称将提供测试车辆 · 发布资料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-track-d5",
+      "brand": "小米汽车",
+      "category": "车主活动",
+      "title": "小米汽车 App 上线圈速排行榜",
+      "eventDate": "2026-12-05",
+      "facts": "小米汽车 12 月 5 日宣布圈速排行榜上线，汇总 SU7 Ultra 与 YU7 GT 车主成绩，并列出赛道、圈速及气温等信息。",
+      "topics": [
+        "车主活动"
+      ],
+      "sources": [
+        {
+          "id": "original",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/453.htm",
+          "publishedOn": "2026-12-05",
+          "label": "阅读原文",
+          "supports": "公开动作、适用范围与物料"
+        }
+      ],
+      "summarySources": [
+        "original"
+      ],
+      "detailIntro": [
+        "小米汽车 12 月 5 日宣布圈速排行榜上线，汇总 SU7 Ultra 与 YU7 GT 车主成绩，并列出赛道、圈速及气温等信息。",
+        "榜单设在汽车运动入口，使用前需更新 App。"
+      ],
+      "sections": [
+        {
+          "title": "已公布的内容与适用条件",
+          "paragraphs": [
+            "目前报道所列适用车型为 SU7 Ultra 与 YU7 GT。"
+          ],
+          "sources": [
+            "original"
+          ]
+        },
+        {
+          "title": "进一步观察",
+          "paragraphs": [
+            "跟踪成绩提交、核验及跨车型分组是否有统一规则。"
+          ],
+          "sources": [
+            "original"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-weekend-xiaomi-track-d5-1.png",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/5583dee2-8723-48e3-9fba-bcfe0fb2531d.png",
+          "width": 1440,
+          "height": 1920,
+          "alt": "小米汽车 App 上线圈速排行榜",
+          "caption": "小米汽车 App 上线圈速排行榜 · 发布资料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    }
+  ],
+  "cross": [
+    {
+      "id": "xiaomi-wuhan-d5",
+      "brand": "小米之家",
+      "category": "零售联动",
+      "title": "小米公布武汉城市旗舰店试营业及试驾联动活动",
+      "eventDate": "2026-12-05",
+      "facts": "12 月 5 日，小米之家披露武汉光谷万象天地城市旗舰店将于次日试营业。12 月 9 日至 17 日到店扫码预约试驾可领取指定限定周边，公告另有咖啡券兑换及部分商品镌刻。",
+      "topics": [
+        "零售联动"
+      ],
+      "sources": [
+        {
+          "id": "original",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/395.htm",
+          "publishedOn": "2026-12-05",
+          "label": "阅读原文",
+          "supports": "公开动作、适用范围与物料"
+        }
+      ],
+      "summarySources": [
+        "original"
+      ],
+      "detailIntro": [
+        "12 月 5 日，小米之家披露武汉光谷万象天地城市旗舰店将于次日试营业。12 月 9 日至 17 日到店扫码预约试驾可领取指定限定周边，公告另有咖啡券兑换及部分商品镌刻。",
+        "以到店零售、汽车体验和咖啡联名连接不同的消费场景。"
+      ],
+      "sections": [
+        {
+          "title": "已公布的内容与适用条件",
+          "paragraphs": [
+            "周边限量 300 份，咖啡券需要达到指定条件。"
+          ],
+          "sources": [
+            "original"
+          ]
+        },
+        {
+          "title": "进一步观察",
+          "paragraphs": [
+            "跟踪消费者通过不同入口发起试驾与完成试驾的比例。"
+          ],
+          "sources": [
+            "original"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-weekend-xiaomi-wuhan-d5-1.png",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/4e668d9a-48ba-4134-90f8-425906fbbea5.png",
+          "width": 810,
+          "height": 1056,
+          "alt": "小米公布武汉城市旗舰店试营业及试驾联动活动",
+          "caption": "小米公布武汉城市旗舰店试营业及试驾联动活动 · 发布资料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-weekend-xiaomi-wuhan-d5-2.png",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/5f79ecf5-f4db-4448-9805-3b9f8fbae49c.png",
+          "width": 826,
+          "height": 1218,
+          "alt": "小米公布武汉城市旗舰店试营业及试驾联动活动",
+          "caption": "小米公布武汉城市旗舰店试营业及试驾联动活动 · 发布资料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "汽车品牌做商场快闪时，可以为轻量互动与正式试驾各设一个入口。用联名物料引导到店，用预约核销判断活动是否带来有效试驾。"
+    }
+  ],
+  "reading": {
+    "points": [
+      {
+        "title": "交付和测评把传播推进到可观察的环节",
+        "text": "同日两条头条分别给到首批交付物料和将参与测试的意向。车企可在交付图旁写明订单适用条件，在测评预告旁标出路线、车型和软件版本，待实测再汇总结果。",
+        "cases": [
+          {
+            "id": "xiaomi-color-d5",
+            "sources": [
+              "original"
+            ]
+          },
+          {
+            "id": "aion-test-d5",
+            "sources": [
+              "original"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "date": "2026-12-04",
+  "updatedOn": "2026-12-07",
+  "readMinutes": 4,
+  "coverageNote": "本期为短报，收录 3 条汽车新闻（含 2 条头条）、1 条跨界观察。反馈按核验实数显示。部分案例仅有一张能确认归属的原始配图。",
+  "leadCount": 2,
+  "news": [
+    {
+      "id": "buick-encasa-d4",
+      "brand": "别克",
+      "category": "产品上市",
+      "title": "别克更新至境世家，三款车型指导价 36.99 万元起",
+      "eventDate": "2026-12-04",
+      "facts": "12 月 4 日，别克全新至境世家在上海上市。悦世版、领世版和 2.0T 金标盛世版指导价分别为 36.99 万元、40.99 万元和 46.99 万元。",
+      "topics": [
+        "产品上市"
+      ],
+      "sources": [
+        {
+          "id": "original",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/082.htm",
+          "publishedOn": "2026-12-04",
+          "label": "阅读原文",
+          "supports": "公开动作、适用范围与物料"
+        },
+        {
+          "id": "prices",
+          "name": "太平洋汽车（中讯社转载）",
+          "url": "https://www.cnsonews.com.cn/auto-news/20261204/965e1c5bb5f5cc72cd99501def07e818.html",
+          "publishedOn": "2026-12-04",
+          "label": "阅读原文",
+          "supports": "三个版本的定价及权益"
+        }
+      ],
+      "summarySources": [
+        "original",
+        "prices"
+      ],
+      "detailIntro": [
+        "12 月 4 日，别克全新至境世家在上海上市。悦世版、领世版和 2.0T 金标盛世版指导价分别为 36.99 万元、40.99 万元和 46.99 万元。",
+        "新车在广州车展开启预售，定位于别克至境高端新能源品牌的旗舰 MPV。上市同时披露不同版本与权益条件。"
+      ],
+      "sections": [
+        {
+          "title": "已公布的内容与适用条件",
+          "paragraphs": [
+            "全系配 67kWh 电池。2.0T 动力属于金标盛世版。媒体所载置换权益存在车型、车主身份等限制，门店适用条件以官方购车规则为准。"
+          ],
+          "sources": [
+            "original",
+            "prices"
+          ]
+        },
+        {
+          "title": "进一步观察",
+          "paragraphs": [
+            "查看三版型官方配置表及置换细则，核对不同用户能否在报价单上看到同一车型、同一权益条件和总价。"
+          ],
+          "sources": [
+            "original",
+            "prices"
+          ]
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "中国市场全新至境世家｜媒体报道角度",
+            "conclusion": "IT之家着重报道辅助驾驶方案和充电规格。太平洋汽车按三个版本列出指导价，并梳理多档置换条件。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/037/082.htm",
+                "date": "2026-12-04",
+                "scope": "中国市场全新至境世家",
+                "text": "IT之家着重报道辅助驾驶方案和充电规格"
+              },
+              {
+                "author": "太平洋汽车",
+                "platform": "中讯社",
+                "url": "https://www.cnsonews.com.cn/auto-news/20261204/965e1c5bb5f5cc72cd99501def07e818.html",
+                "date": "2026-12-04",
+                "scope": "中国市场全新至境世家",
+                "text": "太平洋汽车按三个版本列出指导价，并梳理多档置换条件"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "核对媒体原文、品牌及合作方公告。同源转载和合作主体稿件未计入独立媒体。"
+          },
+          {
+            "kind": "users",
+            "focus": "中国市场全新至境世家｜用户公开讨论",
+            "conclusion": "截至本期覆盖日结束，可逐项核验的独立原文样本为零。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "核对汽车之家论坛、IT之家原文评论入口及公开社媒索引。无法同时确认作者、日期、适用范围和原帖的留言未计入。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/dec-weekend-buick-encasa-d4-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/fbebaab7-3975-487c-964e-f8e4707f44d0.jpg",
+          "width": 1080,
+          "height": 2102,
+          "alt": "别克更新至境世家，三款车型指导价 36.99 万元起",
+          "caption": "别克更新至境世家，三款车型指导价 36.99 万元起 · 发布资料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-weekend-buick-encasa-d4-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/170eb1c9-2b0f-4d38-85fb-76ca2722088c.jpg",
+          "width": 1080,
+          "height": 2015,
+          "alt": "别克更新至境世家，三款车型指导价 36.99 万元起",
+          "caption": "别克更新至境世家，三款车型指导价 36.99 万元起 · 发布资料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "byd-fia-d4",
+      "brand": "比亚迪",
+      "category": "体育合作",
+      "title": "比亚迪成为国际汽联 2026 年上海年会及颁奖礼车辆和交通伙伴",
+      "eventDate": "2026-12-04",
+      "facts": "国际汽联于 12 月 4 日宣布，比亚迪将为 2026 年国际汽联年会和年度颁奖礼提供官方车辆与交通支持。年会从 12 月 8 日开始。",
+      "topics": [
+        "体育合作"
+      ],
+      "sources": [
+        {
+          "id": "fia",
+          "name": "国际汽联",
+          "url": "https://www.fia.com/news/fia-welcomes-byd-official-partner",
+          "publishedOn": "2026-12-04",
+          "label": "阅读原文",
+          "supports": "合作身份和年会日程"
+        },
+        {
+          "id": "byd",
+          "name": "比亚迪",
+          "url": "https://media.byd.com/byd-et-la-fia-sassocient-autour-dune-vision-commune-de-la-mobilite-durable/?lang=fra",
+          "publishedOn": "2026-12-04",
+          "label": "阅读原文",
+          "supports": "车队品牌和接送范围"
+        }
+      ],
+      "summarySources": [
+        "fia",
+        "byd"
+      ],
+      "detailIntro": [
+        "国际汽联于 12 月 4 日宣布，比亚迪将为 2026 年国际汽联年会和年度颁奖礼提供官方车辆与交通支持。年会从 12 月 8 日开始。",
+        "这一合作提供赛事组织场景下的用车服务。比亚迪披露，活动车队来自比亚迪、腾势、方程豹和仰望四个品牌。"
+      ],
+      "sections": [
+        {
+          "title": "已公布的内容与适用条件",
+          "paragraphs": [
+            "服务范围是上海年会和颁奖活动，接送对象包括参会代表、工作人员、嘉宾及获奖车手。合作披露未涉及四个品牌参加某个比赛项目。"
+          ],
+          "sources": [
+            "fia",
+            "byd"
+          ]
+        },
+        {
+          "title": "进一步观察",
+          "paragraphs": [
+            "追踪会后车队及官方活动影像，核对四个品牌各自承担的车辆任务，以及主办方是否标注具体品牌或车型。"
+          ],
+          "sources": [
+            "fia",
+            "byd"
+          ]
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "上海国际汽联年会及颁奖礼｜媒体报道角度",
+            "conclusion": "报道从参会嘉宾和年度冠军的交通安排切入。报道明确合作服务于年会和颁奖典礼。",
+            "entries": [
+              {
+                "author": "Neural Drive",
+                "platform": "Neural Drive",
+                "url": "https://neuraldrive.co.uk/news/byd-fia-official-vehicle-partner-shanghai",
+                "date": "2026-12-04",
+                "scope": "上海国际汽联年会及颁奖礼",
+                "text": "报道从参会嘉宾和年度冠军的交通安排切入"
+              },
+              {
+                "author": "Motorsport.com",
+                "platform": "Motorsport.com 巴西版",
+                "url": "https://br-uol-proxy.motorsport.com/general/news/fia-anuncia-byd-como-parceira-oficial-de-transporte-da-premiacao-de-2026-em-xangai/10880514/",
+                "date": "2026-12-04",
+                "scope": "上海国际汽联年会及颁奖礼",
+                "text": "报道明确合作服务于年会和颁奖典礼"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "核对媒体原文、品牌及合作方公告。同源转载和合作主体稿件未计入独立媒体。"
+          },
+          {
+            "kind": "users",
+            "focus": "上海国际汽联年会及颁奖礼｜用户公开讨论",
+            "conclusion": "截至本期覆盖日结束，可逐项核验的独立原文样本为零。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "核对汽车之家论坛、IT之家原文评论入口及公开社媒索引。无法同时确认作者、日期、适用范围和原帖的留言未计入。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/dec-weekend-byd-fia-d4-1.png",
+          "url": "https://www.fia.com/sites/default/files/news/main_image/byd_16x9_v2.png",
+          "width": 1920,
+          "height": 1080,
+          "alt": "比亚迪成为国际汽联 2026 年上海年会及颁奖礼车辆和交通伙伴",
+          "caption": "比亚迪成为国际汽联 2026 年上海年会及颁奖礼车辆和交通伙伴 · 发布资料",
+          "credit": "国际汽联",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-weekend-byd-fia-d4-2.png",
+          "url": "https://media.byd.com/wp-content/uploads/2026/12/34cdc1e9a2012634f69246d4aa585fcd.png",
+          "width": 2809,
+          "height": 1824,
+          "alt": "比亚迪成为国际汽联 2026 年上海年会及颁奖礼车辆和交通伙伴",
+          "caption": "比亚迪成为国际汽联 2026 年上海年会及颁奖礼车辆和交通伙伴 · 发布资料",
+          "credit": "比亚迪",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "tesla-hw3-d4",
+      "brand": "特斯拉",
+      "category": "用户权益",
+      "title": "特斯拉在股东大会提出 HW3 用户转移 FSD 的安排",
+      "eventDate": "2026-12-04",
+      "facts": "北京时间 12 月 4 日，马斯克在年度股东大会表示，已购买 FSD 的 HW3 车主可望在换购新车时转移该功能，并可能获得购车折扣。",
+      "topics": [
+        "用户权益"
+      ],
+      "sources": [
+        {
+          "id": "original",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/036/684.htm",
+          "publishedOn": "2026-12-04",
+          "label": "阅读原文",
+          "supports": "公开动作、适用范围与物料"
+        }
+      ],
+      "summarySources": [
+        "original"
+      ],
+      "detailIntro": [
+        "北京时间 12 月 4 日，马斯克在年度股东大会表示，已购买 FSD 的 HW3 车主可望在换购新车时转移该功能，并可能获得购车折扣。",
+        "当日信息来自股东大会问答。"
+      ],
+      "sections": [
+        {
+          "title": "已公布的内容与适用条件",
+          "paragraphs": [
+            "适用地域、门店处理方式和折扣金额仍待公布。"
+          ],
+          "sources": [
+            "original"
+          ]
+        },
+        {
+          "title": "进一步观察",
+          "paragraphs": [
+            "对照后续支持页面及购车协议，核对地区、原车所有权及新车交付时间的限制。"
+          ],
+          "sources": [
+            "original"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-weekend-tesla-hw3-d4-1.png",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/51d9f790-594d-4b9e-99b1-8d4f303e01e9.png",
+          "width": 1440,
+          "height": 690,
+          "alt": "特斯拉在股东大会提出 HW3 用户转移 FSD 的安排",
+          "caption": "特斯拉在股东大会提出 HW3 用户转移 FSD 的安排 · 发布资料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    }
+  ],
+  "cross": [
+    {
+      "id": "google-ai-d4",
+      "brand": "谷歌",
+      "category": "搜索服务",
+      "title": "谷歌搜索 AI Mode 新增 Gemini 4 Neon 切换入口",
+      "eventDate": "2026-12-04",
+      "facts": "谷歌在 12 月 4 日公布，符合条件的 AI Pro 和 Ultra 订阅用户可在搜索 AI Mode 手动选择 Gemini 4 Neon，处理多步骤查询。",
+      "topics": [
+        "搜索服务"
+      ],
+      "sources": [
+        {
+          "id": "original",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/259.htm",
+          "publishedOn": "2026-12-04",
+          "label": "阅读原文",
+          "supports": "公开动作、适用范围与物料"
+        }
+      ],
+      "summarySources": [
+        "original"
+      ],
+      "detailIntro": [
+        "谷歌在 12 月 4 日公布，符合条件的 AI Pro 和 Ultra 订阅用户可在搜索 AI Mode 手动选择 Gemini 4 Neon，处理多步骤查询。",
+        "模型从独立应用延伸到用户已有的搜索入口。"
+      ],
+      "sections": [
+        {
+          "title": "已公布的内容与适用条件",
+          "paragraphs": [
+            "上线说明把订阅资格、模型入口与使用任务放在同一页面。"
+          ],
+          "sources": [
+            "original"
+          ]
+        },
+        {
+          "title": "进一步观察",
+          "paragraphs": [
+            "核对适用国家地区与不同订阅层级的实际显示。"
+          ],
+          "sources": [
+            "original"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-weekend-google-ai-d4-1.png",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/dd107c15-a19a-496c-ae00-bc3b4ed57e46.png",
+          "width": 898,
+          "height": 1390,
+          "alt": "谷歌搜索 AI Mode 新增 Gemini 4 Neon 切换入口",
+          "caption": "谷歌搜索 AI Mode 新增 Gemini 4 Neon 切换入口 · 发布资料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "车企上线进阶软件时，可以用车机里的功能入口承接发布传播，同时在 App 列明适用硬件和订阅资格。评价推广效果时分别观察入口点击和功能首次成功使用。"
+    }
+  ],
+  "reading": {
+    "points": [
+      {
+        "title": "高端品牌在产品和活动场景里兑现各自承诺",
+        "text": "别克的购买理由落在版本和置换条件，国际汽联合作的价值取决于比亚迪各品牌的实际服务。判断传播效果时，可分别看门店能否复述可比报价、活动实际派出了哪些车辆。",
+        "cases": [
+          {
+            "id": "buick-encasa-d4",
+            "sources": [
+              "original"
+            ]
+          },
+          {
+            "id": "byd-fia-d4",
+            "sources": [
+              "fia"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
