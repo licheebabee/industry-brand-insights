@@ -1,8 +1,8 @@
 {
   "date": "2026-12-04",
   "updatedOn": "2026-12-07",
-  "readMinutes": 4,
-  "coverageNote": "本期为短报，收录 3 条汽车新闻（含 2 条头条）、1 条跨界观察。反馈按核验实数显示。部分案例仅有一张能确认归属的原始配图。",
+  "readMinutes": 7,
+  "coverageNote": "",
   "leadCount": 2,
   "news": [
     {
@@ -68,7 +68,7 @@
           {
             "kind": "market",
             "focus": "中国市场全新至境世家｜媒体报道角度",
-            "conclusion": "IT之家着重报道辅助驾驶方案和充电规格。太平洋汽车按三个版本列出指导价，并梳理多档置换条件。",
+            "conclusion": "IT之家侧重辅助驾驶与充电规格，太平洋汽车整理版本和置换条件。",
             "entries": [
               {
                 "author": "IT之家",
@@ -87,8 +87,18 @@
                 "text": "太平洋汽车按三个版本列出指导价，并梳理多档置换条件"
               }
             ],
-            "detailEntries": [],
-            "shortfall": "核对媒体原文、品牌及合作方公告。同源转载和合作主体稿件未计入独立媒体。"
+            "detailEntries": [
+              {
+                "author": "新浪汽车",
+                "platform": "新浪汽车",
+                "date": "2026-12-04",
+                "url": "https://auto.sina.com.cn/newcar/2026-12-04/detail-inkayqiq8667708.shtml",
+                "scope": "中国市场全新至境世家",
+                "text": "独立刊出上海上市消息与三个档位定价"
+              }
+            ],
+            "shortfall": "详情已核验 3 家独立媒体，距目标缺 1 家。同源转载未重复计算。",
+            "detailConclusion": "IT之家侧重辅助驾驶与充电规格，太平洋汽车整理版本和置换条件。新浪汽车补充上海发布现场。"
           },
           {
             "kind": "users",
@@ -300,6 +310,335 @@
           "label": "查看原始配图"
         }
       ]
+    },
+    {
+      "id": "galaxy-m8-date-d4",
+      "brand": "吉利银河",
+      "category": "上市定档",
+      "title": "吉利银河 M8 定档 12 月 9 日上市",
+      "eventDate": "2026-12-04",
+      "facts": "12 月 4 日，银河 M8 上市日期公开。此前 11 月 24 日已开启预售，共三款，预售指导价为 19.98 万、20.98 万和 23.58 万元。",
+      "topics": [
+        "上市定档"
+      ],
+      "sources": [
+        {
+          "id": "auto04-0",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/117.htm",
+          "publishedOn": "2026-12-04",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "auto04-0"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "中国市场银河 M8 的正式指导价和提车条件，以 12 月 9 日上市为后续核验节点。"
+          ],
+          "sources": [
+            "auto04-0"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-galaxy-m8-date-d4-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/fcdb97f6-b57e-4faa-a832-68c8a5980df0.jpg",
+          "width": 1400,
+          "height": 1050,
+          "alt": "吉利银河 M8 定档 12 月 9 日上市｜原文配图",
+          "caption": "吉利银河 M8 定档 12 月 9 日上市｜原文配图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "lynk-900l-date-d4",
+      "brand": "领克",
+      "category": "上市定档",
+      "title": "领克 900L 定档 12 月 12 日上市",
+      "eventDate": "2026-12-04",
+      "facts": "12 月 4 日公布上市日。广州车展已开启四款车型预售，预售价 32.98 万至 38.98 万元，先享提车价 30.98 万至 36.98 万元。",
+      "topics": [
+        "上市定档"
+      ],
+      "sources": [
+        {
+          "id": "auto04-6",
+          "name": "汽车之家",
+          "url": "https://www.autohome.com.cn/news/202612/1318860.html",
+          "publishedOn": "2026-12-04",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "auto04-6"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "中国市场长轴版比领克 900 车身长 40 毫米、轴距长 10 毫米。可在上市配置表核对不同座位版本和价格。"
+          ],
+          "sources": [
+            "auto04-6"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-lynk-900l-date-d4-1.jpg",
+          "url": "https://car3.autoimg.cn/cardfs/product/g34/M02/03/FE/620x0_1_autohomecar__ChtpWGrvt2KAJCeJAEKXQTVSXco905.jpg",
+          "width": 1400,
+          "height": 1050,
+          "alt": "领克 900L 定档 12 月 12 日上市｜原文配图",
+          "caption": "领克 900L 定档 12 月 12 日上市｜原文配图",
+          "credit": "汽车之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "baic-stelato-g9-10k-d4",
+      "brand": "享界",
+      "category": "生产与交付",
+      "title": "北汽与华为合作车型享界 G9 第 1 万辆下线",
+      "eventDate": "2026-12-04",
+      "facts": "华为智选车享界系列产品总监彭磊于 12 月 4 日披露，享界 G9 第 1 万辆下线，并给出 Ultra 和 Ultra+ 订单约占九成的口径。",
+      "topics": [
+        "生产与交付"
+      ],
+      "sources": [
+        {
+          "id": "auto04-7",
+          "name": "网通社",
+          "url": "https://auto.news18a.com/news/storys_321152.html",
+          "publishedOn": "2026-12-04",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "auto04-7"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "下线是生产节点。成交均价和配置结构来自管理人员披露，后续可对照实际上险和交付。"
+          ],
+          "sources": [
+            "auto04-7"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-baic-stelato-g9-10k-d4-1.jpg",
+          "url": "https://img2.wtsimg.com/bseries/6a7e739cea37f7397_8.png",
+          "width": 1400,
+          "height": 933,
+          "alt": "享界 G9 车型资料图",
+          "caption": "享界 G9 车型资料图",
+          "credit": "网通社",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "momenta-changsha-d4",
+      "brand": "Momenta",
+      "category": "道路测试",
+      "title": "Momenta 披露获颁长沙自动驾驶道路测试号牌",
+      "eventDate": "2026-11-30",
+      "facts": "Momenta 在 12 月 4 日披露已于 11 月 30 日获颁长沙自动驾驶汽车测试号牌，将开展 Robotaxi 实车测试。",
+      "topics": [
+        "道路测试"
+      ],
+      "sources": [
+        {
+          "id": "auto04-10",
+          "name": "网通社",
+          "url": "https://www.news18a.com/news/storys_321160.html",
+          "publishedOn": "2026-12-04",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "auto04-10"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "长沙适用范围为当地道路测试。关注试车区域、阶段以及是否随后获得面向公众的示范运营资格。"
+          ],
+          "sources": [
+            "auto04-10"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-momenta-changsha-d4-1.jpg",
+          "url": "https://img.wtsimg.com/site/other/202612/ina_17963693821109099552.png!720",
+          "width": 1400,
+          "height": 929,
+          "alt": "长沙道路测试号牌报道所附图片",
+          "caption": "长沙道路测试号牌报道所附图片",
+          "credit": "网通社",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "vw-cc-d4",
+      "brand": "一汽-大众",
+      "category": "产品策略",
+      "title": "一汽-大众确认 CC 停产",
+      "eventDate": "2026-12-04",
+      "facts": "《每日经济新闻》12 月 4 日报道一汽-大众确认 CC 停产，现场走访同时观察到部分经销商宝来展位改为陈列速腾 S。",
+      "topics": [
+        "产品策略"
+      ],
+      "sources": [
+        {
+          "id": "auto04-15",
+          "name": "每日经济新闻",
+          "url": "https://www.nbd.com.cn/articles/2026-12-04/4668195.html",
+          "publishedOn": "2026-12-04",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "auto04-15"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "中国市场 CC 停产与终端宝来库存变动属于两项进展，不能用单家展厅判断全国库存。"
+          ],
+          "sources": [
+            "auto04-15"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-vw-cc-d4-1.jpg",
+          "url": "https://smcos.cdmgiml.com/tx/test/others/200/img-1796366222769_transcode.jpg",
+          "width": 1400,
+          "height": 787,
+          "alt": "一汽-大众经销商走访照片",
+          "caption": "一汽-大众经销商走访照片",
+          "credit": "每日经济新闻",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "uk-bev-nov-d4",
+      "brand": "英国乘用车市场",
+      "category": "海外市场",
+      "title": "英国 11 月纯电新车注册占比升至 34.3%",
+      "eventDate": "2026-12-04",
+      "facts": "12 月 4 日公开的英国市场数据显示，11 月纯电车注册占比为 34.3%，年内累计占比为 27.2%。",
+      "topics": [
+        "海外市场"
+      ],
+      "sources": [
+        {
+          "id": "world05-1",
+          "name": "Automotive World",
+          "url": "https://www.automotiveworld.com/intelligence/uk-ev-share-hits-record-34-3-as-year-end-push-intensifies/",
+          "publishedOn": "2026-12-04",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "world05-1"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "月度注册与全年累计分别解读，可对照车型集中交付、促销和年度零排放汽车政策目标。"
+          ],
+          "sources": [
+            "world05-1"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-uk-bev-nov-d4-1.jpg",
+          "url": "https://media.automotiveworld.com/app/uploads/2025/10/30103029/ev-charging-uk-scaled.jpg",
+          "width": 1400,
+          "height": 810,
+          "alt": "英国 11 月纯电新车注册占比升至 34.3%｜原文配图",
+          "caption": "英国 11 月纯电新车注册占比升至 34.3%｜原文配图",
+          "credit": "Automotive World",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "toyota-powertrain-d4",
+      "brand": "丰田",
+      "category": "海外供应链",
+      "title": "丰田提出对外销售新一代发动机与混动系统",
+      "eventDate": "2026-12-04",
+      "facts": "12 月 4 日，Automotive World 报道丰田拟对外供应发动机和混动系统，目标 2027 年起交付，至 2032 年年收入约 15 亿欧元。",
+      "topics": [
+        "海外供应链"
+      ],
+      "sources": [
+        {
+          "id": "world05-3",
+          "name": "Automotive World",
+          "url": "https://www.automotiveworld.com/news/toyota-targets-e1-5bn-a-year-from-selling-new-ice/",
+          "publishedOn": "2026-12-04",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "world05-3"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "这是供应业务目标。可对照首个客户公告、供货产品和市场范围。"
+          ],
+          "sources": [
+            "world05-3"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-toyota-powertrain-d4-1.jpg",
+          "url": "https://media.automotiveworld.com/app/uploads/2026/12/04102536/toyota-logo-on-an-enmgine-under-hood-generic-scaled-e1796379973433.jpeg",
+          "width": 1400,
+          "height": 751,
+          "alt": "丰田动力系统资料图",
+          "caption": "丰田动力系统资料图",
+          "credit": "Automotive World",
+          "label": "查看原始配图"
+        }
+      ]
     }
   ],
   "cross": [
@@ -360,16 +699,142 @@
           "caption": "谷歌搜索 AI Mode 新增 Gemini 4 Neon 切换入口 · 发布资料",
           "credit": "IT之家",
           "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-full-google-ai-d4-2.jpg",
+          "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-1300.png",
+          "width": 1400,
+          "height": 780,
+          "alt": "Gemini 4 Neon 模型官方发布视觉，11 月 18 日",
+          "caption": "Gemini 4 Neon 模型官方发布视觉，11 月 18 日",
+          "credit": "Google",
+          "label": "查看原始配图"
         }
       ],
       "why": "车企上线进阶软件时，可以用车机里的功能入口承接发布传播，同时在 App 列明适用硬件和订阅资格。评价推广效果时分别观察入口点击和功能首次成功使用。"
+    },
+    {
+      "id": "vivo-s70-d4",
+      "brand": "vivo",
+      "category": "代言与预热",
+      "title": "vivo 宣布 S70 定档 12 月 14 日，由田曦薇担任美学大使",
+      "eventDate": "2026-12-04",
+      "facts": "12 月 4 日，vivo 发布 S70 系列定档信息。手机主打人像拍摄，并提供单独购买的人像闪光配件。",
+      "topics": [
+        "代言与预热"
+      ],
+      "sources": [
+        {
+          "id": "037071",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/071.htm",
+          "publishedOn": "2026-12-04",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "037071"
+      ],
+      "sections": [
+        {
+          "title": "营销启发",
+          "paragraphs": [
+            "汽车团队可先用代言人拍出一组可复现的真实场景，再在体验页清楚区分标配、选装及门店体验。"
+          ],
+          "sources": [
+            "037071"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-vivo-s70-d4-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/edcb6576-e0a6-4650-b6cd-cdccff793a12.png",
+          "width": 1400,
+          "height": 1136,
+          "alt": "vivo 宣布 S70 定档 12 月 14 日，由田曦薇担任美学大使｜原文配图",
+          "caption": "vivo 宣布 S70 定档 12 月 14 日，由田曦薇担任美学大使｜原文配图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-full-vivo-s70-d4-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/d85bdf46-dae1-4368-9c5a-22e7560964d8.png",
+          "width": 1049,
+          "height": 1400,
+          "alt": "vivo 宣布 S70 定档 12 月 14 日，由田曦薇担任美学大使｜原文配图",
+          "caption": "vivo 宣布 S70 定档 12 月 14 日，由田曦薇担任美学大使｜原文配图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "汽车团队可先用代言人拍出一组可复现的真实场景，再在体验页清楚区分标配、选装及门店体验。"
+    },
+    {
+      "id": "thinkbook-launch-d4",
+      "brand": "联想",
+      "category": "产品分层",
+      "title": "联想 ThinkBook 14 和 16 AI 办公本开售",
+      "eventDate": "2026-12-04",
+      "facts": "12 月 4 日，两种尺寸的 ThinkBook 办公本开售，起价 5,899 元。物料同时呈现机身尺度、接口和办公使用信息。",
+      "topics": [
+        "产品分层"
+      ],
+      "sources": [
+        {
+          "id": "037037",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/037.htm",
+          "publishedOn": "2026-12-04",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "037037"
+      ],
+      "sections": [
+        {
+          "title": "营销启发",
+          "paragraphs": [
+            "同系列汽车的长轴与标准版也可按常用空间、停车和装载任务对照，给门店一张能直接解释差异的物料。"
+          ],
+          "sources": [
+            "037037"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-thinkbook-launch-d4-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/168d2e10-da17-4e78-a921-b12a75d60c70.png",
+          "width": 1066,
+          "height": 1400,
+          "alt": "联想 ThinkBook 14 和 16 AI 办公本开售｜原文配图",
+          "caption": "联想 ThinkBook 14 和 16 AI 办公本开售｜原文配图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-full-thinkbook-launch-d4-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/a37025be-c2ca-44b2-b77d-05a37cca506e.png",
+          "width": 1028,
+          "height": 1400,
+          "alt": "联想 ThinkBook 14 和 16 AI 办公本开售｜原文配图",
+          "caption": "联想 ThinkBook 14 和 16 AI 办公本开售｜原文配图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "同系列汽车的长轴与标准版也可按常用空间、停车和装载任务对照，给门店一张能直接解释差异的物料。"
     }
   ],
   "reading": {
     "points": [
       {
-        "title": "高端品牌在产品和活动场景里兑现各自承诺",
-        "text": "别克的购买理由落在版本和置换条件，国际汽联合作的价值取决于比亚迪各品牌的实际服务。判断传播效果时，可分别看门店能否复述可比报价、活动实际派出了哪些车辆。",
+        "title": "高端新能源的产品承诺要在售前和活动现场兑现",
+        "text": "别克用旗舰 MPV 的三个价格和置换条件向消费者解释产品差异，比亚迪用四品牌车队参与国际汽联活动。门店可记录消费者能否区分报价和附加条件，活动团队则可按不同品牌参与的实际接送任务复盘。",
         "cases": [
           {
             "id": "buick-encasa-d4",
@@ -381,6 +846,42 @@
             "id": "byd-fia-d4",
             "sources": [
               "fia"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "预售期应单独管理首发权益和正式价格",
+        "text": "银河 M8 与领克 900L 同日更新了上市日，两个项目都需要把已有的预售报价和待发布指导价分开。发布团队可在跨渠道素材写同一时间表，并记录从预售、锁单到交车的实际转化。",
+        "cases": [
+          {
+            "id": "galaxy-m8-date-d4",
+            "sources": [
+              "auto04-0"
+            ]
+          },
+          {
+            "id": "lynk-900l-date-d4",
+            "sources": [
+              "auto04-6"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "海外电动化的商机因市场而异",
+        "text": "英国纯电注册体现市场需求结构，丰田对外供应动力系统属于产业合作。品牌出海评估可以分别看当地动力类型的实际注册、合作方和产品上市信号。",
+        "cases": [
+          {
+            "id": "uk-bev-nov-d4",
+            "sources": [
+              "world05-1"
+            ]
+          },
+          {
+            "id": "toyota-powertrain-d4",
+            "sources": [
+              "world05-3"
             ]
           }
         ]

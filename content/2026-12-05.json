@@ -1,8 +1,8 @@
 {
   "date": "2026-12-05",
   "updatedOn": "2026-12-07",
-  "readMinutes": 4,
-  "coverageNote": "本期为短报，收录 3 条汽车新闻（含 2 条头条）、1 条跨界观察。反馈按核验实数显示。部分案例仅有一张能确认归属的原始配图。",
+  "readMinutes": 7,
+  "coverageNote": "",
   "leadCount": 2,
   "news": [
     {
@@ -56,7 +56,7 @@
         "groups": [
           {
             "kind": "market",
-            "focus": "中国市场 YU7 靛石绿｜媒体报道角度",
+            "focus": "中国市场 YU7 靛石绿｜首批交付与选装",
             "conclusion": "报道把现场图与 12 月免费选装并列，交代实际交付和购买入口。",
             "entries": [
               {
@@ -69,7 +69,7 @@
               }
             ],
             "detailEntries": [],
-            "shortfall": "核对媒体原文、品牌及合作方公告。同源转载和合作主体稿件未计入独立媒体。"
+            "shortfall": "首页缺 1 家，详情缺 3 家。筛查 IT之家、快科技、什么值得买和新浪汽车，排除 12 月 6 日才公开的报道及对同一官方帖的转述。"
           },
           {
             "kind": "users",
@@ -168,7 +168,7 @@
               }
             ],
             "detailEntries": [],
-            "shortfall": "核对媒体原文、品牌及合作方公告。同源转载和合作主体稿件未计入独立媒体。"
+            "shortfall": "首页缺 1 家，详情缺 3 家。同日能获取完整原文的独立报道仅 IT之家，未把品牌回应或转载另计。"
           },
           {
             "kind": "users",
@@ -188,6 +188,16 @@
           "height": 1140,
           "alt": "广汽埃安回应同路线辅助驾驶测评邀约，称将提供测试车辆",
           "caption": "广汽埃安回应同路线辅助驾驶测评邀约，称将提供测试车辆 · 发布资料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-full-aion-test-d5-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/4/77320e16-d710-4ab2-a770-75ebde69d571.jpg",
+          "width": 329,
+          "height": 1400,
+          "alt": "埃安 N60 上市资料图，较早路线曾使用该车型",
+          "caption": "埃安 N60 上市资料图，较早路线曾使用该车型",
           "credit": "IT之家",
           "label": "查看原始配图"
         }
@@ -249,6 +259,335 @@
           "alt": "小米汽车 App 上线圈速排行榜",
           "caption": "小米汽车 App 上线圈速排行榜 · 发布资料",
           "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "ferrari-499p2-d5",
+      "brand": "法拉利",
+      "category": "海外赛事",
+      "title": "法拉利新一代耐力赛车定名 499 P2，计划 2027 年 2 月揭幕",
+      "eventDate": "2026-12-04",
+      "facts": "12 月 5 日的公开报道披露法拉利新车定名 499 P2，计划次年 2 月 8–9 日亮相并参加 2027 年世界耐力锦标赛最高组别。",
+      "topics": [
+        "海外赛事"
+      ],
+      "sources": [
+        {
+          "id": "auto05-0",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/542.htm",
+          "publishedOn": "2026-12-05",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "auto05-0"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "499 P2 接替 499P，沿用法拉利 P 系列原型赛车的命名。车身细节与比赛阵容待品牌揭幕。"
+          ],
+          "sources": [
+            "auto05-0"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-ferrari-499p2-d5-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/33c813f4-a025-480f-a593-756d9fbe21ac.jpg",
+          "width": 1400,
+          "height": 786,
+          "alt": "法拉利新一代耐力赛车定名 499 P2，计划 2027 年 2 月揭幕｜原文配图",
+          "caption": "法拉利新一代耐力赛车定名 499 P2，计划 2027 年 2 月揭幕｜原文配图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "dodge-nascar-d5",
+      "brand": "道奇",
+      "category": "海外赛事",
+      "title": "道奇发布 Charger SRT 杯赛赛车官图，计划重返纳斯卡",
+      "eventDate": "2026-12-05",
+      "facts": "汽车之家 12 月 5 日刊出道奇 2027 款 Charger SRT 杯赛赛车官图，宣布按计划重返纳斯卡最高级别赛事。",
+      "topics": [
+        "海外赛事"
+      ],
+      "sources": [
+        {
+          "id": "auto05-1",
+          "name": "汽车之家",
+          "url": "https://www.autohome.com.cn/news/202612/1318883.html",
+          "publishedOn": "2026-12-05",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "auto05-1"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "这次发布是北美赛事用车官图，计划 2027 年 2 月 13 日完成赛道首秀。关注车队与赛事传播安排。"
+          ],
+          "sources": [
+            "auto05-1"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-dodge-nascar-d5-1.jpg",
+          "url": "https://www2.autoimg.cn/chejiahaodfs/g33/M05/AF/C4/620x0_1_autohomecar__ChxpVmsTsxiAM6UeAADXl9iA7MQ420.jpg",
+          "width": 1400,
+          "height": 786,
+          "alt": "道奇发布 Charger SRT 杯赛赛车官图，计划重返纳斯卡｜原文配图",
+          "caption": "道奇发布 Charger SRT 杯赛赛车官图，计划重返纳斯卡｜原文配图",
+          "credit": "汽车之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "toyota-rav4-d5",
+      "brand": "一汽丰田",
+      "category": "产品上市",
+      "title": "一汽丰田发布 2027 款 RAV4 荣放，指导价 16.98 万元起",
+      "eventDate": "2026-12-05",
+      "facts": "12 月 5 日，一汽丰田宣布新款荣放上市，官方指导价为 16.98 万至 22.88 万元。",
+      "topics": [
+        "产品上市"
+      ],
+      "sources": [
+        {
+          "id": "037404",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/404.htm",
+          "publishedOn": "2026-12-05",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "037404"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "本次为一汽丰田中国市场 2027 款，与海外同名车型分别核对配置。"
+          ],
+          "sources": [
+            "037404"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-toyota-rav4-d5-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/b8edbb15-0f8e-4438-96c7-088dcbbc10a7.jpg",
+          "width": 1400,
+          "height": 787,
+          "alt": "一汽丰田发布 2027 款 RAV4 荣放，指导价 16.98 万元起｜原文配图",
+          "caption": "一汽丰田发布 2027 款 RAV4 荣放，指导价 16.98 万元起｜原文配图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "honda-accord-us-d5",
+      "brand": "本田",
+      "category": "美国市场上新",
+      "title": "本田为美国 Accord 增加 LX Hybrid 入门混动版",
+      "eventDate": "2026-12-05",
+      "facts": "Carscoops 在北京时间 12 月 5 日报道，2027 款美规 Accord 新增 LX Hybrid，含目的地运费起价 32,290 美元。",
+      "topics": [
+        "美国市场上新"
+      ],
+      "sources": [
+        {
+          "id": "world05-0",
+          "name": "Carscoops",
+          "url": "https://www.carscoops.com/2336471/honda-accord-value-lx-hybrid/",
+          "publishedOn": "2026-12-05",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "world05-0"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "价格是美国市场含目的地运费口径。国内雅阁或东风本田英仕派的车型和权益需另核。"
+          ],
+          "sources": [
+            "world05-0"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-honda-accord-us-d5-1.jpg",
+          "url": "https://www.carscoops.com/img/gallery/honda-accord-gains-value-minded-lx-hybrid-trim-starting-under-32300/l-intro-1796410924.jpg",
+          "width": 1400,
+          "height": 786,
+          "alt": "本田为美国 Accord 增加 LX Hybrid 入门混动版｜原文配图",
+          "caption": "本田为美国 Accord 增加 LX Hybrid 入门混动版｜原文配图",
+          "credit": "Carscoops",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "zf-heat-belt-d5",
+      "brand": "采埃孚 LIFETEC",
+      "category": "供应链量产",
+      "title": "采埃孚加热安全带 Heat Belt 开始供应欧洲车企",
+      "eventDate": "2026-12-05",
+      "facts": "12 月 5 日公开的报道显示，采埃孚 LIFETEC 加热安全带进入量产，已向一家未具名的欧洲车企供货，可在挂挡后自动加热。",
+      "topics": [
+        "供应链量产"
+      ],
+      "sources": [
+        {
+          "id": "037353",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/353.htm",
+          "publishedOn": "2026-12-05",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "037353"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "首个量产应用品牌尚未披露。后续可查看量产车配置表及加热触发、温度和使用场景。"
+          ],
+          "sources": [
+            "037353"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-zf-heat-belt-d5-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/b0a9b963-b213-4c02-a3b7-c73b9ea7592f.png",
+          "width": 1400,
+          "height": 787,
+          "alt": "采埃孚加热安全带 Heat Belt 开始供应欧洲车企｜原文配图",
+          "caption": "采埃孚加热安全带 Heat Belt 开始供应欧洲车企｜原文配图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "chery-germany-d5",
+      "brand": "奇瑞",
+      "category": "德国市场策略",
+      "title": "奇瑞 Omoda 与 Jaecoo 调整德国市场动力产品组合",
+      "eventDate": "2026-12-05",
+      "facts": "12 月 5 日，CarNewsChina 报道两品牌规划在德国增加汽油 SUV 与纯电车型，计划中的纯电 Omoda 4 指向 2027 年春季。",
+      "topics": [
+        "德国市场策略"
+      ],
+      "sources": [
+        {
+          "id": "world06-1",
+          "name": "CarNewsChina",
+          "url": "https://carnewschina.com/2026/12/05/chery-shifts-omoda-and-jaecoo-toward-petrol-suvs-in-germany-after-eu-hybrid-cap/",
+          "publishedOn": "2026-12-05",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "world06-1"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "这是德国市场产品计划。后续对照当地官网实际开售车型、能源类型和供货时间。"
+          ],
+          "sources": [
+            "world06-1"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-chery-germany-d5-1.jpg",
+          "url": "https://carnewschina.com/wp-content/uploads/2026/12/gf9_1683-1024x683-large-1500x876.jpg",
+          "width": 1400,
+          "height": 817,
+          "alt": "奇瑞 Omoda 与 Jaecoo 调整德国市场动力产品组合｜原文配图",
+          "caption": "奇瑞 Omoda 与 Jaecoo 调整德国市场动力产品组合｜原文配图",
+          "credit": "CarNewsChina",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "geely-e2-spain-d5",
+      "brand": "吉利",
+      "category": "海外产品体验",
+      "title": "西班牙 Autofácil 发布吉利 E2 当地试驾",
+      "eventDate": "2026-12-05",
+      "facts": "12 月 5 日，Autofácil 发布吉利 E2 西班牙市场试驾，文章将其作为入门城市纯电车型，介绍当地定价和实际用车表现。",
+      "topics": [
+        "海外产品体验"
+      ],
+      "sources": [
+        {
+          "id": "world06-5",
+          "name": "Autofácil",
+          "url": "https://www.autofacil.es/la-opinion-de-alvaro-sauras-el-geely-e2-llega-por-fin-a-europa/",
+          "publishedOn": "2026-12-05",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "world06-5"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "试驾是西班牙当地媒体的体验样本。发布时保留测试版本、市场及测试条件，避免直接与其他续航口径混用。"
+          ],
+          "sources": [
+            "world06-5"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-geely-e2-spain-d5-1.jpg",
+          "url": "https://www.autofacil.es/wp-content/uploads/2026/12/Miniatura-GEELY-E2-1.jpg",
+          "width": 1400,
+          "height": 787,
+          "alt": "西班牙 Autofácil 发布吉利 E2 当地试驾｜原文配图",
+          "caption": "西班牙 Autofácil 发布吉利 E2 当地试驾｜原文配图",
+          "credit": "Autofácil",
           "label": "查看原始配图"
         }
       ]
@@ -325,24 +664,182 @@
         }
       ],
       "why": "汽车品牌做商场快闪时，可以为轻量互动与正式试驾各设一个入口。用联名物料引导到店，用预约核销判断活动是否带来有效试驾。"
+    },
+    {
+      "id": "skylrk-audio-d5",
+      "brand": "Skylrk",
+      "category": "品牌延伸",
+      "title": "Skylrk 推出有线耳机与首批音频产品",
+      "eventDate": "2026-12-05",
+      "facts": "12 月 5 日的报道披露，贾斯汀·比伯推出 Skylrk 音频产品线，包括 25 美元的 USB-C 有线耳机及不同价位的蓝牙音箱。",
+      "topics": [
+        "品牌延伸"
+      ],
+      "sources": [
+        {
+          "id": "037525",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/525.htm",
+          "publishedOn": "2026-12-05",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "037525"
+      ],
+      "sections": [
+        {
+          "title": "营销启发",
+          "paragraphs": [
+            "车企推出生活方式周边时，可用可负担的入门单品测试复购与传播，再用特色高价产品承接品牌辨识度。"
+          ],
+          "sources": [
+            "037525"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-skylrk-audio-d5-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/0b7ed347-19d4-4999-99c7-5785c4b54d80.jpg",
+          "width": 1400,
+          "height": 787,
+          "alt": "Skylrk 推出有线耳机与首批音频产品｜原文配图",
+          "caption": "Skylrk 推出有线耳机与首批音频产品｜原文配图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-full-skylrk-audio-d5-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/ba2aca75-1c48-44fc-81d6-1cea499b6269.jpg",
+          "width": 1400,
+          "height": 787,
+          "alt": "Skylrk 推出有线耳机与首批音频产品｜原文配图",
+          "caption": "Skylrk 推出有线耳机与首批音频产品｜原文配图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "车企推出生活方式周边时，可用可负担的入门单品测试复购与传播，再用特色高价产品承接品牌辨识度。"
+    },
+    {
+      "id": "iqoo-design-d5",
+      "brand": "iQOO",
+      "category": "设计语言预热",
+      "title": "iQOO 16s 矢量设计图公开，主打钛金属质感",
+      "facts": "12 月 5 日，IT之家刊出 iQOO 16s 的矢量设计图，展示流光背板及钛金属质感。图片来自此前科技媒体 Smartprix 披露的物料。",
+      "topics": [
+        "设计语言预热"
+      ],
+      "sources": [
+        {
+          "id": "037332",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/332.htm",
+          "publishedOn": "2026-12-05",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "037332"
+      ],
+      "sections": [
+        {
+          "title": "营销启发",
+          "paragraphs": [
+            "汽车设计预热可按一个主题拆成材料实拍、光照变化和设计师解读三种物料，让受众看到同一细节在不同条件下的表现。"
+          ],
+          "sources": [
+            "037332"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-iqoo-design-d5-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/95098b55-9492-4ff0-b080-b543ce9518f2.png",
+          "width": 1400,
+          "height": 630,
+          "alt": "iQOO 16s 矢量设计图公开，主打钛金属质感｜原文配图",
+          "caption": "iQOO 16s 矢量设计图公开，主打钛金属质感｜原文配图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-full-iqoo-design-d5-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/848a478c-bef9-4b03-bd8a-9e0e513e1270.png",
+          "width": 1400,
+          "height": 1400,
+          "alt": "iQOO 16s 矢量设计图公开，主打钛金属质感｜原文配图",
+          "caption": "iQOO 16s 矢量设计图公开，主打钛金属质感｜原文配图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "汽车设计预热可按一个主题拆成材料实拍、光照变化和设计师解读三种物料，让受众看到同一细节在不同条件下的表现。",
+      "eventDate": "2026-12-05"
     }
   ],
   "reading": {
     "points": [
       {
-        "title": "交付和测评把传播推进到可观察的环节",
-        "text": "同日两条头条分别给到首批交付物料和将参与测试的意向。车企可在交付图旁写明订单适用条件，在测评预告旁标出路线、车型和软件版本，待实测再汇总结果。",
+        "title": "性能内容与体验承诺可以分段发布",
+        "text": "埃安先确认愿意接受同路线测评，小米把车主在指定赛道的实绩变成 App 内容。需要统一测试路况、车型版本和记录口径，才能把一次话题变成可重复的技术表达。",
         "cases": [
           {
-            "id": "xiaomi-color-d5",
+            "id": "aion-test-d5",
             "sources": [
               "original"
             ]
           },
           {
-            "id": "aion-test-d5",
+            "id": "xiaomi-track-d5",
             "sources": [
               "original"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "产品本地化需要写清具体市场",
+        "text": "美规 Accord 增加混动入门版，一汽丰田更新国内荣放，奇瑞两品牌调整德国市场的动力组合。地区渠道应按实际销售版本做车型对照，避免不同市场同名车型的配置被合并解读。",
+        "cases": [
+          {
+            "id": "honda-accord-us-d5",
+            "sources": [
+              "world05-0"
+            ]
+          },
+          {
+            "id": "toyota-rav4-d5",
+            "sources": [
+              "037404"
+            ]
+          },
+          {
+            "id": "chery-germany-d5",
+            "sources": [
+              "world06-1"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "跨界零售联动需要能核销的下一步",
+        "text": "小米把武汉零售开业和试驾预约相连，Skylrk 用具有入门价格的耳机承接音频首发。品牌可分别跟踪到店、完成预约或实际购买，辨别受众对什么内容采取了行动。",
+        "cases": [
+          {
+            "id": "xiaomi-wuhan-d5",
+            "sources": [
+              "original"
+            ]
+          },
+          {
+            "id": "skylrk-audio-d5",
+            "sources": [
+              "037525"
             ]
           }
         ]

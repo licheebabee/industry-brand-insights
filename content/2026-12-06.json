@@ -1,8 +1,8 @@
 {
   "date": "2026-12-06",
   "updatedOn": "2026-12-07",
-  "readMinutes": 4,
-  "coverageNote": "本期为短报，收录 2 条汽车新闻（含 2 条头条）、2 条跨界观察。反馈按核验实数显示。部分案例仅有一张能确认归属的原始配图。",
+  "readMinutes": 7,
+  "coverageNote": "",
   "leadCount": 2,
   "news": [
     {
@@ -92,11 +92,60 @@
           },
           {
             "kind": "users",
-            "focus": "中国市场星越 L PLUS 及预售讨论｜用户公开讨论",
-            "conclusion": "截至本期覆盖日结束，可逐项核验的独立原文样本为零。",
-            "entries": [],
-            "detailEntries": [],
-            "shortfall": "核对汽车之家论坛、IT之家原文评论入口及公开社媒索引。无法同时确认作者、日期、适用范围和原帖的留言未计入。"
+            "focus": "中国市场星越 L PLUS｜上市前购车讨论",
+            "conclusion": "购车讨论围绕正式价相对预售会降多少、权益是否能兑现，以及高阶底盘配置的试驾验证展开。这些是上市前的买家观点。",
+            "entries": [
+              {
+                "author": "大鱼侃车",
+                "platform": "汽车之家论坛",
+                "date": "2026-12-04",
+                "url": "https://club.autohome.com.cn/bbs/thread/52abb14e9ecbf2ca/116914865-1.html",
+                "scope": "星越 L PLUS 中国预售，购车讨论",
+                "text": "建议已下订者同时核对先享金抵扣及预售赠送权益"
+              },
+              {
+                "author": "成都车友3889052",
+                "platform": "汽车之家论坛",
+                "date": "2026-12-04",
+                "url": "https://club.autohome.com.cn/bbs/thread/52abb14e9ecbf2ca/116914865-1.html#1",
+                "scope": "星越 L PLUS 中国预售，购车讨论",
+                "text": "担心预售权益能否按原规则兑现"
+              },
+              {
+                "author": "雨后阳光880315",
+                "platform": "汽车之家论坛",
+                "date": "2026-11-16",
+                "url": "https://club.autohome.com.cn/bbs/thread/453d56a5a3b59570/116727078-1.html#2",
+                "scope": "星越 L PLUS 中国预售，购车讨论",
+                "text": "对空悬、后轮转向和油耗感兴趣，希望通过实车试驾验证"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "ahs95dpz6",
+                "platform": "汽车之家论坛",
+                "date": "2026-12-04",
+                "url": "https://club.autohome.com.cn/bbs/thread/52abb14e9ecbf2ca/116914865-1.html#2",
+                "scope": "星越 L PLUS 中国预售，购车讨论",
+                "text": "判断正式价格可能与预售接近"
+              },
+              {
+                "author": "南通车友1913644",
+                "platform": "汽车之家论坛",
+                "date": "2026-12-05",
+                "url": "https://club.autohome.com.cn/bbs/thread/52abb14e9ecbf2ca/116914865-1.html#4",
+                "scope": "星越 L PLUS 中国预售，购车讨论",
+                "text": "预估正式价较预售下降约 7000 元"
+              },
+              {
+                "author": "朔州车友5035843",
+                "platform": "汽车之家论坛",
+                "date": "2026-11-16",
+                "url": "https://club.autohome.com.cn/bbs/thread/453d56a5a3b59570/116727078-1.html",
+                "scope": "星越 L PLUS 中国预售，购车讨论",
+                "text": "关注空气悬架和后轮转向，询问是否已有车友试驾"
+              }
+            ]
           }
         ]
       },
@@ -216,6 +265,392 @@
           "alt": "小鹏披露悠游 Robotaxi 将于 12 月面向社会开放运营",
           "caption": "小鹏披露悠游 Robotaxi 将于 12 月面向社会开放运营 · 发布资料",
           "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-full-xpeng-robotaxi-d6-2.jpg",
+          "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-10-09/cab1d1e9af9c451b879eae67f89259b0.jpg?name=NEWS261009",
+          "width": 1400,
+          "height": 787,
+          "alt": "小鹏悠游官方品牌图，10 月命名发布资料",
+          "caption": "小鹏悠游官方品牌图，10 月命名发布资料",
+          "credit": "小鹏汽车",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "honda-inspire-d6",
+      "brand": "东风本田",
+      "category": "产品上市",
+      "title": "东风本田发布 2027 款英仕派，权益价 12.98 万元起",
+      "eventDate": "2026-12-06",
+      "facts": "12 月 6 日，2027 款英仕派推出 Plus、Pro、Max 三个配置，现时权益价 12.98 万元起，动力沿用 1.5T 与 CVT。",
+      "topics": [
+        "产品上市"
+      ],
+      "sources": [
+        {
+          "id": "037756",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/756.htm",
+          "publishedOn": "2026-12-06",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "037756"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "中国市场 Pro 可选装智享包。后续看门店对权益价、选装价和适用期限的展示。"
+          ],
+          "sources": [
+            "037756"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-honda-inspire-d6-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/c431e975-8448-44e1-a725-4ec806a99b19.png",
+          "width": 906,
+          "height": 1400,
+          "alt": "东风本田发布 2027 款英仕派，权益价 12.98 万元起｜原文配图",
+          "caption": "东风本田发布 2027 款英仕派，权益价 12.98 万元起｜原文配图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "benz-gle-delivery-d6",
+      "brand": "梅赛德斯-奔驰",
+      "category": "中国本土化",
+      "title": "奔驰长轴距 GLE 在北京顺义工厂交付用户",
+      "facts": "12 月 6 日刊出的现场报道披露，12 月初奔驰在顺义工厂交付国产长轴距 GLE，车型由此前进口产品线扩展到在华本地生产版本。",
+      "topics": [
+        "中国本土化"
+      ],
+      "sources": [
+        {
+          "id": "auto06-1",
+          "name": "智驾网",
+          "url": "https://www.autor.com.cn/index/newcar/xc_zuixin/22798.html",
+          "publishedOn": "2026-12-06",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "auto06-1"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "该消息涉及中国市场长轴距版本。后续对照版本配置、适用首批交付城市及进一步交付量。"
+          ],
+          "sources": [
+            "auto06-1"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-benz-gle-delivery-d6-1.jpg",
+          "url": "https://www.autor.com.cn/uploads/1/image/public/202612/20261206194952_6uid59xpao.jpg",
+          "width": 1400,
+          "height": 758,
+          "alt": "奔驰长轴距 GLE 在北京顺义工厂交付用户｜原文配图",
+          "caption": "奔驰长轴距 GLE 在北京顺义工厂交付用户｜原文配图",
+          "credit": "智驾网",
+          "label": "查看原始配图"
+        }
+      ],
+      "eventDate": "2026-12-06"
+    },
+    {
+      "id": "byd-mohe-d6",
+      "brand": "比亚迪",
+      "category": "补能服务",
+      "title": "比亚迪在漠河启用闪充站，公布低温充电测试",
+      "eventDate": "2026-12-06",
+      "facts": "12 月 6 日，CnEVPost 报道比亚迪在黑龙江漠河启用闪充站，并披露搭载第二代刀片电池车型在低温下的充电测试。",
+      "topics": [
+        "补能服务"
+      ],
+      "sources": [
+        {
+          "id": "auto06-4",
+          "name": "CnEVPost",
+          "url": "https://cnevpost.com/2026/12/06/byd-opens-china-northernmost-flash-charging-station-mohe/",
+          "publishedOn": "2026-12-06",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "auto06-4"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "相关结果对应指定车型、电池及试验环境。可对照码表和后续冬季用户实测，核查实际可用站点和功率。"
+          ],
+          "sources": [
+            "auto06-4"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-byd-mohe-d6-1.jpg",
+          "url": "https://cnevpost.com/wp-content/uploads/2026/12/2026120613425630.jpg",
+          "width": 1400,
+          "height": 787,
+          "alt": "比亚迪在漠河启用闪充站，公布低温充电测试｜原文配图",
+          "caption": "比亚迪在漠河启用闪充站，公布低温充电测试｜原文配图",
+          "credit": "CnEVPost",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "tesla-us-prices-d6",
+      "brand": "特斯拉",
+      "category": "美国市场定价",
+      "title": "特斯拉上调美规 Model Y L 售价与 Cybertruck 下单费",
+      "eventDate": "2026-12-06",
+      "facts": "12 月 6 日公开的美国市场报价更新显示，Model Y L 首发版调至 63,990 美元，Cybertruck 不可退还下单费从 250 美元上调至 1,000 美元。",
+      "topics": [
+        "美国市场定价"
+      ],
+      "sources": [
+        {
+          "id": "auto06-6",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/574.htm",
+          "publishedOn": "2026-12-06",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "auto06-6"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "两项价格分别针对不同美规车型，一个是车价、一个是不可退还下单费。交付预计窗口以美国下单页面为准。"
+          ],
+          "sources": [
+            "auto06-6"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-tesla-us-prices-d6-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/230e9e98-853a-4b2f-a087-617ca3a25e5f.jpg",
+          "width": 1400,
+          "height": 690,
+          "alt": "特斯拉上调美规 Model Y L 售价与 Cybertruck 下单费｜原文配图",
+          "caption": "特斯拉上调美规 Model Y L 售价与 Cybertruck 下单费｜原文配图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "tesla-nhtsa-petition-d6",
+      "brand": "特斯拉",
+      "category": "美国监管",
+      "title": "NHTSA 驳回一项针对特斯拉突然加速的召回请愿",
+      "facts": "北京时间 12 月 6 日公开的 Teslarati 报道称，NHTSA 于美国当地时间 12 月 4 日驳回涉及约 220 万辆特斯拉的突然加速召回请愿，范围涉及 2013–2023 年生产的 Model S、3、X 和 Y。",
+      "topics": [
+        "美国监管"
+      ],
+      "sources": [
+        {
+          "id": "world06-4",
+          "name": "Teslarati",
+          "url": "https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/",
+          "publishedOn": "2026-12-06",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "world06-4"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "该决定针对这一份请愿及其证据范围。后续以监管案卷和品牌服务公告核查其他单独召回。"
+          ],
+          "sources": [
+            "world06-4"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-tesla-nhtsa-petition-d6-1.jpg",
+          "url": "https://www.teslarati.com/wp-content/uploads/2022/04/tesla-sales-6-1000x600.jpg",
+          "width": 1400,
+          "height": 840,
+          "alt": "报道所用特斯拉资料图",
+          "caption": "报道所用特斯拉资料图",
+          "credit": "Teslarati",
+          "label": "查看原始配图"
+        }
+      ],
+      "eventDate": "2026-12-04"
+    },
+    {
+      "id": "cpca-new-models-d6",
+      "brand": "乘联分会",
+      "category": "市场与产品",
+      "title": "崔东树公布前 11 月新车统计，144 款占上市车型约三成",
+      "facts": "12 月 6 日，乘联分会秘书长崔东树发布分析。2026 年 1–11 月，各类上市车型共 448 款，其中按其口径归为新车的为 144 款，占 32%。",
+      "topics": [
+        "市场与产品"
+      ],
+      "sources": [
+        {
+          "id": "cpca",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/702.htm",
+          "publishedOn": "2026-12-06",
+          "label": "阅读原文",
+          "supports": "新车数量、上市车型总数和统计口径"
+        }
+      ],
+      "summarySources": [
+        "cpca"
+      ],
+      "sections": [
+        {
+          "title": "统计范围",
+          "paragraphs": [
+            "144 款和 448 款口径不同，不能把所有配置更新或年型升级视作新一代产品。横向比较时，应沿用同一统计分类。"
+          ],
+          "sources": [
+            "cpca"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-cpca-new-models-d6-1.svg",
+          "url": "https://www.ithome.com/1/037/702.htm",
+          "width": 1120,
+          "height": 520,
+          "caption": "各类上市车型与新车数量｜据公开数据制图",
+          "alt": "448 款上市车型中，144 款按该口径归为新车",
+          "label": "查看数据出处",
+          "credit": "数据来源：崔东树公开分析，经 IT之家报道"
+        }
+      ],
+      "eventDate": "2026-12-03"
+    },
+    {
+      "id": "cadillac-recall-fraud-d6",
+      "brand": "凯迪拉克",
+      "category": "车主沟通",
+      "title": "凯迪拉克就冒用召回名义发送短信发布声明",
+      "eventDate": "2026-12-06",
+      "facts": "12 月 6 日，凯迪拉克声明有不法分子向车主发送冒用凯迪拉克及上汽通用名义的召回短信，并表示已取证。",
+      "topics": [
+        "车主沟通"
+      ],
+      "sources": [
+        {
+          "id": "auto06-11",
+          "name": "每日经济新闻",
+          "url": "https://www.nbd.com.cn/articles/2026-12-06/4671044.html",
+          "publishedOn": "2026-12-06",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "auto06-11"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "本次声明针对虚假短信。消费者可将短信内容与品牌官方服务渠道和监管部门召回公告交叉核对。"
+          ],
+          "sources": [
+            "auto06-11"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-cadillac-recall-fraud-d6-1.jpg",
+          "url": "https://img-luyan.nbd.com.cn/kx-HKTXoCzmFB3xBBbQDTkvS.png?nbddata-height=1173&nbddata-width=877&type=png",
+          "width": 1046,
+          "height": 1400,
+          "alt": "凯迪拉克就冒用召回名义发送短信发布声明｜原文配图",
+          "caption": "凯迪拉克就冒用召回名义发送短信发布声明｜原文配图",
+          "credit": "每日经济新闻",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "benz-germany-factories-d6",
+      "brand": "梅赛德斯-奔驰",
+      "category": "德国制造",
+      "title": "奔驰与员工代表就保留德国工厂及工时安排达成协议",
+      "eventDate": "2026-12-06",
+      "facts": "12 月 6 日媒体报道，奔驰与员工代表达成德国工厂安排协议，拟保留当地工厂，员工方同意延长工时。",
+      "topics": [
+        "德国制造"
+      ],
+      "sources": [
+        {
+          "id": "benzde",
+          "name": "新浪财经",
+          "url": "https://finance.sina.com.cn/wm/2026-12-06/doc-inkcefit4129576.shtml",
+          "publishedOn": "2026-12-06",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "benzde"
+      ],
+      "sections": [
+        {
+          "title": "范围与后续观察",
+          "paragraphs": [
+            "这项安排涉及德国制造基地。后续以当地工厂、岗位签约与新班次实施情况为准。"
+          ],
+          "sources": [
+            "benzde"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-benz-germany-factories-d6-1.jpg",
+          "url": "https://n.sinaimg.cn/sinakd20261206s/707/w754h753/20261206/9fca-43b74e226a2c6f542d5476c5dca39e0c.jpg",
+          "width": 1400,
+          "height": 1398,
+          "alt": "奔驰德国工厂协议｜报道配图",
+          "caption": "奔驰德国工厂协议｜报道配图",
+          "credit": "新浪财经",
           "label": "查看原始配图"
         }
       ]
@@ -363,13 +798,71 @@
         }
       ],
       "why": "汽车品牌做渠道或系列更新时，可以在预告里区分品牌变化与产品变化，并准备面向存量客户的问答，让读者知道名称变化会影响哪些具体服务。"
+    },
+    {
+      "id": "ugreen-dual-mouse-d6",
+      "brand": "绿联",
+      "category": "渠道上新",
+      "title": "绿联推出 Type-C 接收器及蓝牙双模鼠标",
+      "eventDate": "2026-12-06",
+      "facts": "12 月 6 日，绿联双模鼠标在京东开售，到手价 99 元。发布物料用 USB-C 直连、三设备切换以及 75 克重量解释具体使用场景。",
+      "topics": [
+        "渠道上新"
+      ],
+      "sources": [
+        {
+          "id": "037708",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/708.htm",
+          "publishedOn": "2026-12-06",
+          "label": "阅读原文",
+          "supports": "报道时间、公开动作与适用范围"
+        }
+      ],
+      "summarySources": [
+        "037708"
+      ],
+      "sections": [
+        {
+          "title": "营销启发",
+          "paragraphs": [
+            "车载附件上新可用兼容车型、连接步骤和可复现的操作短片承接零售页，减少用户仅凭参数猜测是否适合自己的车辆。"
+          ],
+          "sources": [
+            "037708"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "image": "assets/media/dec-full-ugreen-dual-mouse-d6-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/c2011d56-9e3c-415e-ae50-2fadf8d8900f.jpg",
+          "width": 906,
+          "height": 1400,
+          "alt": "绿联推出 Type-C 接收器及蓝牙双模鼠标｜原文配图",
+          "caption": "绿联推出 Type-C 接收器及蓝牙双模鼠标｜原文配图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/dec-full-ugreen-dual-mouse-d6-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/2c7cb6f8-8d65-47a1-b7ce-361e41d565dc.jpg",
+          "width": 512,
+          "height": 1400,
+          "alt": "绿联推出 Type-C 接收器及蓝牙双模鼠标｜原文配图",
+          "caption": "绿联推出 Type-C 接收器及蓝牙双模鼠标｜原文配图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ],
+      "why": "车载附件上新可用兼容车型、连接步骤和可复现的操作短片承接零售页，减少用户仅凭参数猜测是否适合自己的车辆。"
     }
   ],
   "reading": {
     "points": [
       {
-        "title": "新车型和新服务都需要清楚的用户入口",
-        "text": "星越 L PLUS 的可买版本与价格已经明确，小鹏悠游披露了面向社会的开放计划。上新页面可以把选配、预约与当前能体验的范围逐项标示。",
+        "title": "新车型和新服务需要不同的用户入口",
+        "text": "星越 L PLUS 已公布可买版本和价格，小鹏悠游披露面向社会的开放计划。上新页面可为配置、预约和可体验范围使用独立入口，并同步更新范围与日期。",
         "cases": [
           {
             "id": "geely-xingyuel-d6",
@@ -381,6 +874,42 @@
             "id": "xpeng-robotaxi-d6",
             "sources": [
               "original"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "跨市场的服务承诺应跟着具体条件走",
+        "text": "漠河闪充案例给出极寒试验口径，凯迪拉克公开了虚假召回短信辨别信息。品牌服务页可以把地区条件、阶段和验证渠道直接放在承诺旁，减少车主对测试结果或通知来源的误读。",
+        "cases": [
+          {
+            "id": "byd-mohe-d6",
+            "sources": [
+              "auto06-4"
+            ]
+          },
+          {
+            "id": "cadillac-recall-fraud-d6",
+            "sources": [
+              "auto06-11"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "同一天的价格动作也要区分起价、条件与订金",
+        "text": "英仕派报道的重点是中国上市权益价，特斯拉美国调整涉及车价及另一款车的不可退费用。门店和海外网站可明确标注价格类型、适用版本、有效期，以及下单或退订要承担的金额。",
+        "cases": [
+          {
+            "id": "honda-inspire-d6",
+            "sources": [
+              "037756"
+            ]
+          },
+          {
+            "id": "tesla-us-prices-d6",
+            "sources": [
+              "auto06-6"
             ]
           }
         ]
