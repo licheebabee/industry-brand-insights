@@ -324,6 +324,7 @@ button, summary, select { cursor: pointer; }
 .sources > div { display: flex; flex-wrap: wrap; gap: .2rem .65rem; }
 .article-bottom { margin-top: 24px; }
 .article-bottom .feedback { margin-block: 0 1.75rem; }
+.case-summary .read-copy { margin-top: .75rem; }
 .case-return { display: flex; flex-wrap: wrap; gap: .65rem 1.1rem; align-items: center; margin-top: 1.4rem; }
 
 @media (max-width: 1000px) {
@@ -379,7 +380,7 @@ button, summary, select { cursor: pointer; }
   .wordmark-rule { width: 9px; }
 }
 
-.feedback h3, .feedback h4, #case-sections { color: var(--green); }
+.feedback h2, .feedback h3, .feedback h4, #case-sections, #case-summary { color: var(--green); }
 .feedback-post { position: relative; padding-inline-start: 1rem; }
 .feedback-post::before { content: ""; position: absolute; inset-inline-start: 0; top: .65em; width: .36rem; height: .36rem; background: var(--green); border-radius: 50%; }
 .article-summary .read-copy + .read-copy { margin-top: 1em; }

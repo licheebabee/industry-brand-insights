@@ -22,7 +22,7 @@
           "url": "https://www.ithome.com/1/037/762.htm",
           "publishedOn": "2026-12-06",
           "label": "阅读原文",
-          "supports": "公开动作、适用范围与物料"
+          "supports": "五档限时价格与上市配置"
         },
         {
           "id": "pre",
@@ -31,6 +31,14 @@
           "publishedOn": "2026-11-29",
           "label": "阅读原文",
           "supports": "定档及此前预售价格"
+        },
+        {
+          "id": "sina",
+          "name": "新浪汽车",
+          "url": "https://auto.sina.com.cn/newcar/2026-12-06/detail-inkcemru7367796.shtml",
+          "publishedOn": "2026-12-06",
+          "label": "阅读下定期限及先享金条件",
+          "supports": "下定期限及先享金条件"
         }
       ],
       "summarySources": [
@@ -43,19 +51,21 @@
       ],
       "sections": [
         {
-          "title": "已公布的内容与适用条件",
+          "title": "从预售到正式上市，价格变了多少",
           "paragraphs": [
-            "中国星中大型 SUV 采用 i-HEV 智擎混动。上市报道披露 Flyme Auto 2、双腔空气悬架及后轮转向等配置，具体版本以最终配置表为准。限时先享价含 1 万元旗舰先享金。"
+            "11 月 12 日启动预售，11 月 29 日定档，12 月 6 日在西安上市。上市指导价为 15.77 万至 19.97 万元，五档限时先享价依次为 14.77 万、15.77 万、16.77 万、17.97 万和 18.97 万元。",
+            "新浪汽车披露，12 月 31 日前正式下定可享 1 万元购车先享金。这里列的是中国市场上市权益。此前预售先享区间为 15.77 万至 19.97 万元，正式先享区间两端各低 1 万元。"
           ],
           "sources": [
             "original",
-            "pre"
+            "pre",
+            "sina"
           ]
         },
         {
-          "title": "进一步观察",
+          "title": "座舱、混动与版本差异",
           "paragraphs": [
-            "把正式配置表与预售表对比，记录各版型的辅助驾驶和底盘配置差异，再核对门店报价中先享金是否有时间或订单条件。"
+            "上市材料列出 i-HEV 智擎混动、Flyme Auto 2，以及双腔空气悬架和后轮转向等配置。此前定档稿明确指出激光雷达和千里浩瀚 H5 存在版型差异，列在次顶配及顶配。购买时应将正式随车配置与所选版型逐项核对。"
           ],
           "sources": [
             "original",
@@ -68,7 +78,7 @@
           {
             "kind": "market",
             "focus": "中国市场星越 L PLUS 及预售讨论｜媒体报道角度",
-            "conclusion": "报道分列五版限时价与座舱、混动信息。报道将正式指导价和限时先享价并列。",
+            "conclusion": "两家媒体对限时价格区间的报道一致。IT之家列出五档价格与配置；太平洋汽车把指导价和限时价并列。",
             "entries": [
               {
                 "author": "IT之家",
@@ -87,8 +97,18 @@
                 "text": "报道将正式指导价和限时先享价并列"
               }
             ],
-            "detailEntries": [],
-            "shortfall": "核对媒体原文、品牌及合作方公告。同源转载和合作主体稿件未计入独立媒体。"
+            "detailEntries": [
+              {
+                "author": "新浪汽车",
+                "platform": "新浪汽车",
+                "date": "2026-12-06",
+                "url": "https://auto.sina.com.cn/newcar/2026-12-06/detail-inkcemru7367796.shtml",
+                "text": "补充 12 月 31 日前正式下定可享 1 万元先享金。",
+                "scope": "中国市场上市期下定"
+              }
+            ],
+            "shortfall": "详情核验 3 家独立媒体，距目标缺 1 家。",
+            "detailConclusion": "两家媒体对限时价格区间的报道一致。IT之家列出五档价格与配置；太平洋汽车把指导价和限时价并列。 新浪汽车进一步写明先享金与下定截止日。"
           },
           {
             "kind": "users",
@@ -189,7 +209,7 @@
           "url": "https://www.ithome.com/1/037/713.htm",
           "publishedOn": "2026-12-06",
           "label": "阅读原文",
-          "supports": "公开动作、适用范围与物料"
+          "supports": "司庆接送及公众开放时间"
         }
       ],
       "summarySources": [
@@ -201,18 +221,18 @@
       ],
       "sections": [
         {
-          "title": "已公布的内容与适用条件",
+          "title": "命名、资质与广州司庆试乘",
           "paragraphs": [
-            "截至本期，主驾无人载客仍处于测试阶段。小鹏计划于年底在部分区域开启主驾无人示范运营，首开时段和可乘路线需查运营公告。"
+            "10 月 8 日，小鹏公布悠游品牌，随后披露获广州市智能网联汽车应用示范运营资格。12 月 5 日，广州司庆活动安排 Robotaxi 接送员工及家属，并宣布 12 月面向社会开放。12 月 6 日报道公开了这一安排。"
           ],
           "sources": [
             "original"
           ]
         },
         {
-          "title": "进一步观察",
+          "title": "向公众开放与主驾无人的时间点",
           "paragraphs": [
-            "追踪运营上线公告、乘客端预约及安全员安排。分开记录可预约、主驾有安全员和主驾无安全员三类服务的实际覆盖。"
+            "截至 12 月 6 日，主驾无人载客处于测试阶段。公司计划于年底在部分区域开展主驾无人示范运营。首开区域、公众预约方式与车内安全安排仍需等待运营公告。"
           ],
           "sources": [
             "original"
@@ -324,7 +344,8 @@
           "credit": "IT之家",
           "label": "查看原始配图"
         }
-      ]
+      ],
+      "caseSummary": "这次更新覆盖中国市场三款英仕派。12.98 万元是当期权益起价，智享包属于 Pro 的付费选装。传播时把权益起价和选装费用并列，能让消费者清楚比较到手配置。"
     },
     {
       "id": "benz-gle-delivery-d6",
@@ -390,7 +411,15 @@
           "url": "https://cnevpost.com/2026/12/06/byd-opens-china-northernmost-flash-charging-station-mohe/",
           "publishedOn": "2026-12-06",
           "label": "阅读原文",
-          "supports": "报道时间、公开动作与适用范围"
+          "supports": "在漠河测试的车型、环境与电量区间"
+        },
+        {
+          "id": "mydrivers",
+          "name": "快科技",
+          "url": "https://news.mydrivers.com/1/1171/1171261.htm",
+          "publishedOn": "2026-12-06",
+          "label": "阅读分车型测试记录",
+          "supports": "四款车型用时和站点对外服务口径"
         }
       ],
       "summarySources": [
@@ -418,7 +447,41 @@
           "credit": "CnEVPost",
           "label": "查看原始配图"
         }
-      ]
+      ],
+      "caseFeedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "媒体报道角度",
+            "conclusion": "CnEVPost 用约 12 分钟概括四款测试车从 20% 充到 97% 的表现；快科技公布各车型用时，并说明充电站支持符合国标的电动车。站点的兼容范围与测试成绩的车型范围不同。",
+            "entries": [
+              {
+                "author": "雷康",
+                "platform": "CnEVPost",
+                "url": "https://cnevpost.com/2026/12/06/byd-opens-china-northernmost-flash-charging-station-mohe/",
+                "date": "2026-12-06",
+                "text": "交代接近 −30℃、20% 至 97% 和约 12 分钟三个测试条件。",
+                "scope": "漠河指定闪充车型试验"
+              },
+              {
+                "author": "知敏",
+                "platform": "快科技",
+                "url": "https://news.mydrivers.com/1/1171/1171261.htm",
+                "date": "2026-12-06",
+                "text": "列举四款测试车各自用时，并说明其他符合国标的电动车也可使用该站。",
+                "scope": "同一轮测试及漠河站点服务"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "用户公开反馈",
+            "conclusion": "快科技提到现场车主感受。可访问的报道未给出作者身份与原帖，因此未将其另算为用户反馈。",
+            "entries": []
+          }
+        ]
+      },
+      "caseSummary": "这次披露表明漠河站已投运，并在接近 −30℃ 的条件下测试了四款指定车型。约 12 分钟对应电量 20% 至 97%，使用同一站点的其他车型还需按自己的电池和补能条件理解。"
     },
     {
       "id": "tesla-us-prices-d6",
@@ -674,15 +737,30 @@
           "url": "https://www.ithome.com/1/037/611.htm",
           "publishedOn": "2026-12-06",
           "label": "阅读原文",
-          "supports": "公开动作、适用范围与物料"
+          "supports": "12 月 6 日首销战报、预售价格和到货预期"
+        },
+        {
+          "id": "paper",
+          "name": "澎湃号·媒体",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34639382",
+          "publishedOn": "2026-12-06",
+          "label": "阅读各线上渠道售罄速度",
+          "supports": "各线上渠道售罄速度"
+        },
+        {
+          "id": "cwx",
+          "name": "中文科技资讯",
+          "url": "https://www.cwx.com.cn/digital/202612/124599.html",
+          "publishedOn": "2026-12-06",
+          "label": "阅读两个容量版本的预售价",
+          "supports": "两个容量版本的预售价"
         }
       ],
       "summarySources": [
         "original"
       ],
       "detailIntro": [
-        "12 月 6 日，PICO 表示零点开售的 1000 台全平台限量首销配额线上已售罄。当天 11 时起，按零售价 15999 元和 17499 元开放两个容量版本预售。",
-        "从 12 月 2 日发布到 12 月 6 日首销，品牌分阶段建立限量和常规价格预期。"
+        "12 月 6 日零点开售的是 PICO 当天投放的 1,000 台限量首销货，品牌称其线上渠道已售罄。当天 11 点开启的是下一批预售，256GB 版 15,999 元、512GB 版 17,499 元，官方预计 12 月 20 日左右到货。"
       ],
       "sections": [
         {
@@ -726,7 +804,49 @@
           "label": "查看原始配图"
         }
       ],
-      "why": "汽车品牌发布限量车型时，可以在同一销售页写明首批数量、之后的价格和交付批次。首批战报同时注明统计渠道和范围，避免与累计订单混用。"
+      "why": "汽车品牌发布限量车型时，可以在同一销售页写明首批数量、之后的价格和交付批次。首批战报同时注明统计渠道和范围，避免与累计订单混用。",
+      "caseSummary": "「售罄」只说明 PICO 公布的当天零点线上首销配额已卖完。11 点起仍可按官方零售价预订下一批，预计到货日是 12 月 20 日左右。车企限量首发也可以把首批数量、后续价格和交付批次在同一页面讲清。",
+      "caseFeedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "媒体报道角度",
+            "conclusion": "三家媒体的价格、开售时间和配额一致，售罄数字均来自品牌公布的同一份首销战报。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "date": "2026-12-06",
+                "url": "https://www.ithome.com/1/037/611.htm",
+                "text": "交代限量首销、预售和预计到货时间。",
+                "scope": "PICO Space Pro 中国线上首销与常规预售"
+              },
+              {
+                "author": "澎湃号·媒体",
+                "platform": "澎湃号·媒体",
+                "date": "2026-12-06",
+                "url": "https://www.thepaper.cn/newsDetail_forward_34639382",
+                "text": "列出抖音、京东、天猫及 PICO 官方商城的售罄用时。",
+                "scope": "PICO Space Pro 中国线上首销与常规预售"
+              },
+              {
+                "author": "中文科技资讯",
+                "platform": "中文科技资讯",
+                "date": "2026-12-06",
+                "url": "https://www.cwx.com.cn/digital/202612/124599.html",
+                "text": "补充两个容量版本的价格，并说明现货供应尚未恢复。",
+                "scope": "PICO Space Pro 中国线上首销与常规预售"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "用户公开反馈",
+            "conclusion": "截至覆盖日，未收录能核验作者、时间和原帖的购买或使用反馈。",
+            "entries": []
+          }
+        ]
+      }
     },
     {
       "id": "lecoo-launch-d6",

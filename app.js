@@ -42,7 +42,7 @@ function sourceNotes(sources) {
   return `<div class="sources">${sources.map((source) => {
     const meta = [
       source.publishedOn && "发布 " + time(source.publishedOn, fullDate(source.publishedOn)),
-      source.supports && escape(source.supports),
+      source.supports && !/^(公开动作、适用范围与物料|报道时间、公开动作与适用范围|发布内容与时间)$/.test(source.supports) && escape(source.supports),
     ].filter(Boolean).join(" · ");
     return `<div>
       ${external(source.url, source.name + " · " + source.label)}
@@ -266,10 +266,11 @@ function daily(issue, dates, edition) {
 }
 
 function caseSections(item) {
-  if (!item.sections?.length) return "";
+  const sections = (item.sections ?? []).filter(({ title }) => !/^进一步观察(?:$|[｜：:])/u.test(title));
+  if (!sections.length) return "";
   return `<section class="case-sections" aria-labelledby="case-sections">
-    ${sectionHeading("进一步观察", "case-sections")}
-    ${item.sections.map((section) => `<div class="case-section">
+    ${sectionHeading("详细内容", "case-sections")}
+    ${sections.map((section) => `<div class="case-section">
       <h3>${escape(section.title)}</h3>
       <div class="read-copy">
         ${(section.paragraphs ?? (section.fact ? [section.fact] : [])).map((paragraph) => `<p>${escape(paragraph)}</p>`).join("")}
@@ -279,7 +280,20 @@ function caseSections(item) {
   </section>`;
 }
 
+function smallCaseFeedback(item) {
+  return feedback({ ...item, feedback: item.caseFeedback ?? item.feedback }, "h2", true) || `<aside class="feedback" aria-label="用户与市场反馈">
+    <h2>用户与市场反馈</h2>
+    <p class="feedback-note">本案例暂无可对照的独立媒体报道或已核验的用户原帖。</p>
+  </aside>`;
+}
+
 function caseDetail(issue, item) {
+  const lead = issue.news.slice(0, issue.leadCount ?? 1).some((story) => story.id === item.id);
+  const conclusion = item.caseSummary ?? item.why ?? (item.sections ?? [])
+    .find(({ title }) => /^(已公布|范围与后续观察|品牌与零售沟通)/u.test(title));
+  const closing = typeof conclusion === "string"
+    ? [conclusion]
+    : conclusion?.paragraphs ?? (conclusion?.fact ? [conclusion.fact] : [item.facts]);
   const illustration = mediaGallery(item.detailMedia || item.media, true);
   document.title = item.title + "｜" + siteTitle;
   return `<nav class="breadcrumbs" aria-label="当前位置">
@@ -289,7 +303,7 @@ function caseDetail(issue, item) {
   </nav>
   <article>
     <header class="page-head case-head">
-      ${eyebrow(item, issue.news.slice(0, issue.leadCount ?? 1).some(story => story.id === item.id))}
+      ${eyebrow(item, lead)}
       <h1 class="page-title">${escape(item.title)}</h1>
       <p class="item-meta"><span>事件 ${time(item.eventDate, fullDate(item.eventDate))}</span><span>所属刊期 ${time(publicationDate(issue.date), fullDate(publicationDate(issue.date)))}</span></p>
       <ul class="topic-list" aria-label="传播议题">${item.topics.map((topic) => `<li>${escape(topic)}</li>`).join("")}</ul>
@@ -301,8 +315,16 @@ function caseDetail(issue, item) {
       </div>
       ${illustration}
     </div>
-    ${caseSections(item)}
-    ${item.feedback ? `<div class="article-bottom">${feedback(item, "h3", true)}</div>` : ""}
+    ${lead ? caseSections(item) : ""}
+    ${lead
+      ? (item.feedback ? `<div class="article-bottom">${feedback(item, "h2", true)}</div>` : "")
+      : `<div class="article-bottom">
+          ${smallCaseFeedback(item)}
+          <section class="case-summary" aria-labelledby="case-summary">
+            ${sectionHeading("总结", "case-summary")}
+            ${closing.map((paragraph) => `<p class="read-copy">${escape(paragraph)}</p>`).join("")}
+          </section>
+        </div>`}
     <div class="article-bottom case-return">
       <a class="cta" href="${issueUrl(issue.date)}">返回 ${shortDate(publicationDate(issue.date))} 日报</a>
       <a class="text-link" href="?view=archive">历史案例库</a>
