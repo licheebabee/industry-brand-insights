@@ -388,3 +388,9 @@ button, summary, select { cursor: pointer; }
 .issue-coverage { margin: 0 0 1rem; }
 
 .feedback .feedback-counts { margin-bottom: .55rem; color: var(--muted); font-weight: 400; }
+
+.media-group.is-paired.is-stacked { grid-template-columns: minmax(0, 1fr); }
+.media-group.is-stacked > .media { width: 100%; }
+.media-frame.is-long-thumbnail { aspect-ratio: 2 / 3; align-items: stretch; }
+.is-long-thumbnail > .media-preview { overflow: hidden; }
+.media .media-frame.is-long-thumbnail img { object-fit: cover; object-position: center top; }

@@ -65,10 +65,11 @@ function mediaAssets(assets) {
 function media(asset, eager = false) {
   if (!asset) return "";
   const { image, width, height, alt, caption, credit, url, label, openFullImage } = asset;
+  const longImage = Boolean(image && url && height >= width * 2.4);
   const thumbnail = image ? `<img src="${escape(image)}" width="${Number(width)}" height="${Number(height)}" alt="${escape(alt)}"
     loading="${eager ? "eager" : "lazy"}"${eager ? ' fetchpriority="high"' : ""}>` : "";
-  const photo = image ? `<div class="media-frame" style="--media-ratio: ${Number(width)} / ${Number(height)}">
-    ${openFullImage ? `<a class="media-preview" href="${escape(url)}" target="_blank" rel="noopener noreferrer"
+  const photo = image ? `<div class="media-frame${longImage ? " is-long-thumbnail" : ""}" style="--media-ratio: ${Number(width)} / ${Number(height)}">
+    ${(openFullImage || longImage) ? `<a class="media-preview" href="${escape(url)}" target="_blank" rel="noopener noreferrer"
       aria-label="${escape(alt)}，查看完整长图（新标签页）">${thumbnail}</a>` : thumbnail}
   </div>` : "";
   const shape = image && height > width ? " is-portrait" : "";
@@ -76,15 +77,15 @@ function media(asset, eager = false) {
     ${photo}
     <figcaption class="media-credit">
       ${photo ? `<span>${escape(caption + " · " + credit)}</span>` : ""}
-      ${external(url, label)}
+      ${external(url, longImage ? "查看完整长图" : label)}
     </figcaption>
   </figure>`;
 }
 
-function mediaGallery(assets, eager = false) {
+function mediaGallery(assets, eager = false, layout) {
   const photos = mediaAssets(assets);
   if (!photos.length) return "";
-  return `<div class="media-group${photos.length > 1 ? " is-paired" : ""}">
+  return `<div class="media-group${photos.length > 1 ? " is-paired" : ""}${layout === "stacked" ? " is-stacked" : ""}">
     ${photos.map((asset, index) => media(asset, eager && index === 0)).join("")}
   </div>`;
 }
@@ -176,7 +177,7 @@ function newsStory(item, date, lead) {
       ${lead ? `<a href="${href}" class="cta lead-action">查看完整案例</a>` : ""}
     </div>
     ${photos}
-    ${feedback(item, "h4")}
+    ${lead ? feedback(item, "h4") : ""}
   </article>`;
 }
 
@@ -212,14 +213,13 @@ function feedback(item, headingTag, detail = false) {
 }
 
 function crossStory(item, date) {
-  const photos = mediaGallery(item.media);
+  const photos = mediaGallery(item.media, false, item.mediaLayout);
   return `<article id="${escape(caseAnchor(item.id))}" data-case-id="${escape(item.id)}" class="cross-story${photos ? "" : " without-media"}">
     <div class="cross-copy">
       ${eyebrow(item)}
       <h3 class="headline"><a href="${caseUrl(date, item.id)}">${escape(item.title)}</a></h3>
       ${summary(item, true)}
       ${storyMeta(item)}
-      ${feedback(item, "h4")}
     </div>
     ${photos}
   </article>`;
@@ -298,7 +298,7 @@ function caseDetail(issue, item) {
   const closing = typeof conclusion === "string"
     ? [conclusion]
     : conclusion?.paragraphs ?? (conclusion?.fact ? [conclusion.fact] : [item.facts]);
-  const illustration = mediaGallery(item.detailMedia || item.media, true);
+  const illustration = mediaGallery(item.detailMedia || item.media, true, item.mediaLayout);
   document.title = item.title + "｜" + siteTitle;
   return `<nav class="breadcrumbs" aria-label="当前位置">
     <a href="./">日报首页</a><span aria-hidden="true">/</span>

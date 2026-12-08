@@ -76,7 +76,7 @@
                 "url": "https://www.ithome.com/1/038/194.htm",
                 "date": "2026-12-07",
                 "scope": "上海 E7X 路测",
-                "text": "补充广州车展期间披露的申请进度，以及 5 月上市的现售车型背景。"
+                "text": "IT之家把此次获批与广州车展的申请进度接起来。谢施奇当时说 E7X 已申请 L3 路测。此次拿到的是测试牌照，文中提到的 26.98 万元起是 5 月上市的现售 E7X。"
               },
               {
                 "author": "快科技",
@@ -84,7 +84,7 @@
                 "url": "https://finance.sina.cn/stock/jdts/2026-12-07/detail-inkcifpf7044894.d.html?vt=4",
                 "date": "2026-12-07",
                 "scope": "E7X 现售车软件计划与路测",
-                "text": "回顾面向已交付 E7X 的 R7 世界模型分批 OTA 计划，便于把软件升级安排与 L3 路测区分。"
+                "text": "快科技回顾了 R7 世界模型面向已交付 E7X 的 12 月分批 OTA 计划，点出窄路、闸机和泊车等本地场景。这个升级计划与本次上海 L3 路测牌照对应不同事项。"
               }
             ],
             "detailEntries": [
@@ -94,7 +94,7 @@
                 "url": "https://www.auto-cn.com/views-15496",
                 "date": "2026-12-07",
                 "scope": "上海 E7X 路测与未来准入",
-                "text": "汇总专家评审经过，明确未来 L3 版本仍以取得准入为前提。"
+                "text": "汽车中国梳理上海专家评审和 R7 世界模型的来源，并明确未来 E7X L3 版本要等法规允许及准入，现售车型仍使用 L2 方案。"
               },
               {
                 "author": "太平洋汽车",
@@ -102,7 +102,7 @@
                 "url": "https://cnsonews.com.cn/auto-news/20261207/20e8943a6d47ca61501330c22c069738.html",
                 "date": "2026-12-07",
                 "scope": "中国 E7X 现售版型",
-                "text": "原报道由太平洋汽车提供，中讯社转载，着重给出现售区间、后驱和四驱选项。"
+                "text": "太平洋汽车经中讯社发布的报道以在售版本做对照。现售 E7X 为 26.98 万至 35.98 万元，包含单电机后驱和双电机四驱。这个价格范围对应现售车型。"
               }
             ]
           },
@@ -117,7 +117,7 @@
                 "url": "https://club.m.autohome.com.cn/bbs/thread-c-8449-115740508-1.html?type=None",
                 "date": "2026-07-31",
                 "scope": "中国现售 E7X｜车主与购车讨论，路测牌照公布前｜300 kW 后驱",
-                "text": "称高速和城区 NOA 的跟车、避让等体验总体顺畅，并描述手动干预结束后辅助恢复的体验。"
+                "text": "300 kW 后驱版车主称，跟车、避让和过环岛整体顺畅。手动加速时系统仍帮他保持车道，松开后恢复 NOA。"
               },
               {
                 "author": "熊哆哆5255",
@@ -125,7 +125,7 @@
                 "url": "https://club.autohome.com.cn/bbs/threadowner/bf30dfd1d01b6aed/115443731-1.html",
                 "date": "2026-06-23",
                 "scope": "中国现售 E7X｜车主与购车讨论，路测牌照公布前",
-                "text": "满意高速辅助驾驶，遇到城区连续路口频繁变道时选择自己介入。"
+                "text": "车主满意高速辅助，但在一段连续信号灯路段，系统过灯后切入左侧，到下一个路口前又要切回中间。他会手动保持在中间车道。"
               },
               {
                 "author": "微光31",
@@ -133,7 +133,8 @@
                 "url": "https://club.autohome.com.cn/bbs/thread/451afef25d0261d4/116710907-1.html#20",
                 "date": "2026-12-06",
                 "scope": "中国现售 E7X｜车主与购车讨论，路测牌照公布前",
-                "text": "称自己更喜欢小鹏的辅助驾驶体验，未说明具体软件版本。"
+                "text": "把 E7X 与小鹏的辅助驾驶体验作比较。",
+                "quote": "实际智驾比小鹏的体验感还是差很多"
               }
             ],
             "detailEntries": [
@@ -143,7 +144,8 @@
                 "url": "https://club.autohome.com.cn/bbs/thread/451afef25d0261d4/116710907-1.html#6",
                 "date": "2026-11-22",
                 "scope": "中国现售 E7X｜车主与购车讨论，路测牌照公布前",
-                "text": "询问哪个版本适合购买，以及实际成交价。"
+                "text": "问版本选择和实际成交价。",
+                "quote": "入手哪个版本合适？ 多少入手的？"
               },
               {
                 "author": "南京万事嘉",
@@ -151,7 +153,8 @@
                 "url": "https://club.autohome.com.cn/bbs/thread/451afef25d0261d4/116710907-1.html#3",
                 "date": "2026-11-15",
                 "scope": "中国现售 E7X｜车主与购车讨论，路测牌照公布前",
-                "text": "准备走乡间不平道路，询问底盘升高幅度和通过能力。"
+                "text": "想下乡走机耕路，问底盘可抬高多少、能否通过坑洼。",
+                "quote": "底盘能不能升高、能升到多高？下乡跑农村机耕路，坑坑洼洼的路，能不能跑？"
               },
               {
                 "author": "Kennedd",
@@ -159,7 +162,8 @@
                 "url": "https://club.autohome.com.cn/bbs/thread/451afef25d0261d4/116710907-1.html#7",
                 "date": "2026-11-22",
                 "scope": "中国现售 E7X｜车主与购车讨论，路测牌照公布前",
-                "text": "询问北京当季的真实续航。"
+                "text": "问北京入冬后的续航。",
+                "quote": "这季节北京这续航多少"
               }
             ]
           }
@@ -262,7 +266,7 @@
                 "url": "https://finance.eastmoney.com/a/202612073949005380.html",
                 "date": "2026-12-07",
                 "scope": "上海工厂及中国供应链",
-                "text": "确认下线车型，补充建厂时间、出口分布及中国供应商进入全球体系的情况。"
+                "text": "上海证券报以星光金 Model Y L 驶下产线为开头，交代工厂 2019 年 1 月动工、同年 12 月首批交付。报道援引特斯拉称，上海造车辆已出口至约 50 个市场，400 余家中国一级供应商中有 60 余家进入特斯拉全球供应链。"
               },
               {
                 "author": "中新社",
@@ -270,7 +274,7 @@
                 "url": "https://www.chinanews.com/cj/2026/12-07/10744291.shtml",
                 "date": "2026-12-07",
                 "scope": "上海工厂里程碑与特斯拉中国批发",
-                "text": "逐年列出百万辆节点，并把前 11 个月约 89.66 万辆标作批发销量初步数据。"
+                "text": "中新社梳理产线节奏：2022 年 8 月达到 100 万辆，随后在 2023 年 9 月、2024 年 10 月、2025 年 12 月分别跨过 200 万、300 万和 400 万辆。该稿另列乘联会初步统计：2026 年前 11 个月特斯拉中国批发约 89.66 万辆，同比增长 18.83%。"
               }
             ],
             "detailEntries": [
@@ -280,7 +284,7 @@
                 "url": "https://www3.xinhuanet.com/politics/20261207/6f4e9b32d12c467288e7b569057c801b/c.html",
                 "date": "2026-12-07",
                 "scope": "上海工厂与供应链",
-                "text": "补充当期产线供应的海外地区、本土化率和供应商数量。"
+                "text": "新华社从制造协同切入，列出上海工厂供应亚洲、欧洲和大洋洲，截至 11 月零部件本土化率达 98%。这些数字用于说明其出口与供应链角色。"
               },
               {
                 "author": "汽车之家",
@@ -288,14 +292,14 @@
                 "url": "https://www.autohome.com.cn/news/202612/1318909.html?from=m&platform-key=pc",
                 "date": "2026-12-07",
                 "scope": "中国市场不同车型的购车安排",
-                "text": "回顾此前 Model 3、Model Y 和 Model Y L 各自年末权益与金融安排。"
+                "text": "汽车之家把下线里程碑与在售政策放在一起：指定 Model 3 版本尾款减 1 万元，指定 Model Y 版本减 4,000 元，Model Y L 单独列出首付 5.99 万元起的金融方案。"
               }
             ]
           },
           {
             "kind": "users",
             "focus": "中国市场 Model Y L｜下线纪念日前的用车与购车讨论",
-            "conclusion": "公开车主帖主要讨论三排空间、按驾驶条件变化的续航和辅助驾驶。它们反映纪念车型所在车系的使用关注点，样本早于第 500 万辆下线。",
+            "conclusion": "有车主把六座车的第三排常年放倒当四座用，也有早批 2027 款车主记录了线上选号、缴税受阻的经过。续航讨论集中在表显 553 公里、标称 700 多公里与车主实际电耗分别代表什么。样本早于第 500 万辆下线。",
             "entries": [
               {
                 "author": "贝壳0083",
@@ -303,7 +307,7 @@
                 "url": "https://club.autohome.com.cn/bbs/thread/7f0d7d8ef2598aba/116364803-1.html",
                 "date": "2026-10-08",
                 "scope": "中国市场 Model Y L｜下线纪念日前的用车与购车讨论",
-                "text": "日常把第三排放倒当四座车使用，记录了城市与高速电耗的差别。"
+                "text": "车主平时把第三排放倒当四座使用，靠第二排独立座椅接送客户。他称市区电耗约 13–14、高速 120 定速约 15–16，满电跑五百多公里便需补电。"
               },
               {
                 "author": "小凡仔8733",
@@ -311,7 +315,7 @@
                 "url": "https://club.autohome.com.cn/bbs/threadowner/3be75b6d89b06c19/115925689-1.html",
                 "date": "2026-08-23",
                 "scope": "中国市场 Model Y L｜下线纪念日前的用车与购车讨论｜长续航全轮驱动版",
-                "text": "评价免费版 AP 在高架和高速够用，也提出雨刮和车窗联动体验问题。"
+                "text": "车主认为免费 AP 在高架和高速省事。他发现下雨时车窗不会自动关闭，开车过程中雨刮偶尔误刮。"
               },
               {
                 "author": "秦皇岛车友4104155",
@@ -319,7 +323,7 @@
                 "url": "https://club.autohome.com.cn/bbs/thread/bc6cffc10e1dcd38/116425031-1.html",
                 "date": "2026-10-15",
                 "scope": "中国市场 Model Y L｜下线纪念日前的用车与购车讨论",
-                "text": "分享自己的提车经历及表显续航，引发留言讨论驾驶条件和电耗。"
+                "text": "这名车主 10 月 14 日提到 11 日生产的 2027 款 Model Y L。因新车型无法在线选号、缴税，他到税务大厅办理，再到车管所等发票资料上传，最终上牌。提车时电量 98%，表显 553 公里，留言追问为何与 700 多公里的标称值有差别。"
               }
             ],
             "detailEntries": [
@@ -329,7 +333,8 @@
                 "url": "https://club.autohome.com.cn/bbs/thread/bc6cffc10e1dcd38/116425031-1.html#3",
                 "date": "2026-10-24",
                 "scope": "中国市场 Model Y L｜下线纪念日前的用车与购车讨论",
-                "text": "认为在自己的驾驶速度条件下续航够用。"
+                "text": "在提车帖下说车速适中时续航够用。",
+                "quote": "好好开！只要速度不高！续航绝对够"
               },
               {
                 "author": "京QRL412",
@@ -337,7 +342,8 @@
                 "url": "https://club.autohome.com.cn/bbs/thread/bc6cffc10e1dcd38/116425031-1.html#4",
                 "date": "2026-10-27",
                 "scope": "中国市场 Model Y L｜下线纪念日前的用车与购车讨论",
-                "text": "追问帖中提到的省电幅度能否用具体电量说明。"
+                "text": "追问帖主说的省电能省多少度。",
+                "quote": "巨省电是能省几度电"
               },
               {
                 "author": "ag5rzw9f6",
@@ -345,7 +351,8 @@
                 "url": "https://club.autohome.com.cn/bbs/thread/bc6cffc10e1dcd38/116425031-1.html#5",
                 "date": "2026-10-28",
                 "scope": "中国市场 Model Y L｜下线纪念日前的用车与购车讨论",
-                "text": "追问标称续航与帖子里提到的约 550 公里有何区别。"
+                "text": "追问为什么标称 700 多公里，帖子里却显示约 550 公里。",
+                "quote": "不是700多续航吗？怎么才550"
               }
             ]
           }
@@ -407,7 +414,7 @@
           {
             "kind": "market",
             "focus": "梅赛德斯-奔驰｜报道关注点",
-            "conclusion": "报道按首批适用车型列出驾驶辅助和座舱两类更新。",
+            "conclusion": "四家报道均明确首推纯电 GLC、纯电 CLA。观点网强调奔驰与 Momenta 的合作进展，DoNews 说明跨楼层和找替代车位的具体条件，IT之家和网通社展示泊车与道路领航之间如何衔接。",
             "entries": [
               {
                 "author": "IT之家",
@@ -415,16 +422,74 @@
                 "url": "https://www.ithome.com/1/038/011.htm",
                 "date": "2026-12-07",
                 "scope": "梅赛德斯-奔驰｜软件与交付",
-                "text": "推送车型与功能清单"
+                "text": "IT之家列出首批纯电 GLC、纯电 CLA，并说明前后两个记忆泊车路段如何与城市、高速领航辅助衔接。座舱更新新增数字钥匙分享和离线发送导航目的地。"
+              },
+              {
+                "author": "观点网",
+                "url": "https://www.guandian.hk/article/20261207/10091332.html",
+                "date": "2026-12-07",
+                "scope": "梅赛德斯-奔驰｜本次报道",
+                "text": "按合作关系解读奔驰的更新：这是 Momenta 合作的豪华品牌中首个量产交付车位到车位辅助驾驶的项目。",
+                "platform": "观点网"
+              },
+              {
+                "author": "DoNews",
+                "url": "https://www.donews.com/news/detail/8/6792757.html",
+                "date": "2026-12-07",
+                "scope": "梅赛德斯-奔驰｜本次报道",
+                "text": "着重泊车边界：单个车位最长记忆 3 公里、可跨楼层，目标车位被占可搜索临近车位。数字钥匙支持 iPhone 和 Apple Watch。",
+                "platform": "DoNews"
+              },
+              {
+                "author": "网通社",
+                "url": "https://ev.news18a.com/news/storys_322113.html",
+                "date": "2026-12-08",
+                "scope": "梅赛德斯-奔驰｜本次报道",
+                "text": "将功能按泊出、沿记忆路线驶离、按导航行驶和泊入四步展开，说明这一轮将原本分开的领航辅助和记忆泊车串在一起。",
+                "platform": "满电",
+                "timing": "补刊补录"
               }
             ],
             "detailEntries": []
           },
           {
             "kind": "users",
-            "focus": "梅赛德斯-奔驰｜公开用户原帖",
-            "conclusion": "截至 12 月 7 日，本条收录范围内无可同时核实作者、原帖和日期的用户样本。",
-            "entries": [],
+            "focus": "中国纯电 CLA｜12 月 OTA 前",
+            "conclusion": "试驾者关注城区和高速领航的接管要求，车主在意语音识别、屏幕实用性和冬季补能。这些是更新前的使用体验。",
+            "entries": [
+              {
+                "author": "上海车友8495817",
+                "url": "https://club.autohome.com.cn/bbs/thread/43c8da5c815076e4/115224962-1.html",
+                "date": "2026-05-27",
+                "scope": "中国纯电 CLA｜12 月 OTA 前",
+                "text": "原本比较 Model 3 和小鹏 P7+，到店试坐 CLA 300 L 领智版后，家人喜欢副驾娱乐屏。他也认为溜背造型压缩了后排空间。",
+                "platform": "汽车之家论坛"
+              },
+              {
+                "author": "和益轩5598",
+                "url": "https://club.autohome.com.cn/bbs/thread/22529a3707ba24f1/116538760-1.html",
+                "date": "2026-10-27",
+                "scope": "中国纯电 CLA｜12 月 OTA 前｜300 L",
+                "text": "提车两个月，记录市区通勤百公里 11–13 度电，并认为车机语音能流畅完成导航、调空调和播放音乐。",
+                "platform": "汽车之家论坛"
+              },
+              {
+                "author": "赖丽",
+                "url": "https://club.autohome.com.cn/bbs/thread/c0717fe1f0d53f52/115901622-1.html",
+                "date": "2026-08-20",
+                "scope": "中国纯电 CLA｜12 月 OTA 前｜领智版试驾",
+                "text": "试驾领智版，重点体验城区和高速领航，并明确驾驶员仍需随时接管。",
+                "platform": "汽车之家论坛"
+              },
+              {
+                "author": "北京车友xobdpk",
+                "url": "https://club.autohome.com.cn/bbs/thread/5ae4a195bcddc11d/114038460-1.html",
+                "date": "2026-01-02",
+                "scope": "中国纯电 CLA｜12 月 OTA 前｜首批领智版",
+                "text": "在北京低温下，用 1000 V 超充桩从 20% 充到 80% 用时约 20 分钟，7 kW 慢充也能在电量超过 60% 后继续充电。",
+                "platform": "汽车之家论坛"
+              }
+            ],
             "detailEntries": []
           }
         ]
@@ -492,7 +557,7 @@
                 "url": "https://www.ithome.com/1/038/096.htm",
                 "date": "2026-12-07",
                 "scope": "问界｜产品沟通",
-                "text": "架构图解与当前交付级别"
+                "text": "IT之家把品牌问答的两层意思列开：整车架构预留未来更高等级能力，当前向车主交付的是 L2 辅助驾驶。"
               },
               {
                 "author": "新京报",
@@ -500,17 +565,19 @@
                 "url": "https://www.bjnews.com.cn/detail/1796611099129508.html",
                 "date": "2026-12-07",
                 "scope": "问界｜产品沟通",
-                "text": "广州车展技术分享背景"
+                "text": "新京报从广州车展技术分享切入，记录赛力斯技术负责人如何解释整车架构和冗余设计。报道焦点是设计思路和车展展示。"
               }
             ],
-            "detailEntries": []
+            "detailEntries": [],
+            "shortfall": "本次收录 2 条可核验独立媒体报道，距 4 条还差 2 条。"
           },
           {
             "kind": "users",
             "focus": "问界｜公开用户原帖",
             "conclusion": "截至 12 月 7 日，本条收录范围内无可同时核实作者、原帖和日期的用户样本。",
             "entries": [],
-            "detailEntries": []
+            "detailEntries": [],
+            "shortfall": "本次收录 0 条可核验用户原帖，距 4 条还差 4 条。"
           }
         ]
       },
@@ -523,7 +590,8 @@
           "alt": "问界新 M8 架构说明",
           "caption": "问界新 M8 架构说明",
           "credit": "问界／IT之家",
-          "label": "查看原始配图"
+          "label": "查看完整长图",
+          "openFullImage": true
         }
       ]
     },
@@ -569,16 +637,26 @@
                 "date": "2026-12-07",
                 "scope": "鸿蒙智行·智界｜品牌活动",
                 "text": "品牌之夜定档及品牌背景"
+              },
+              {
+                "author": "周易",
+                "url": "https://www.autohome.com.cn/news/202612/1318904.html",
+                "date": "2026-12-07",
+                "scope": "鸿蒙智行·智界｜本次报道",
+                "text": "从智界三周年和轿车、SUV、MPV 的布局解读品牌之夜，并列出 R7 累计交付达 13 万台与 V9 累计交付突破 3 万台两项品牌口径。",
+                "platform": "汽车之家"
               }
             ],
-            "detailEntries": []
+            "detailEntries": [],
+            "shortfall": "本次收录 2 条可核验独立媒体报道，距 4 条还差 2 条。"
           },
           {
             "kind": "users",
             "focus": "鸿蒙智行·智界｜公开用户原帖",
             "conclusion": "截至 12 月 7 日，本条收录范围内无可同时核实作者、原帖和日期的用户样本。",
             "entries": [],
-            "detailEntries": []
+            "detailEntries": [],
+            "shortfall": "本次收录 0 条可核验用户原帖，距 4 条还差 4 条。"
           }
         ]
       },
@@ -637,16 +715,26 @@
                 "date": "2026-12-07",
                 "scope": "广汽埃安｜海外渠道与服务",
                 "text": "首站投运与泰国建站目标"
+              },
+              {
+                "author": "经济通",
+                "url": "https://www.etnet.com.hk/www/tc/stocks/ah_news_detail.php?newsid=20261207843",
+                "date": "2026-12-07",
+                "scope": "广汽埃安｜本次报道",
+                "text": "从广汽泰国补能网络建设切入，报道首站投入运营，年底计划建成 4 座并在次年扩展至 20 座。",
+                "platform": "经济通"
               }
             ],
-            "detailEntries": []
+            "detailEntries": [],
+            "shortfall": "本次收录 2 条可核验独立媒体报道，距 4 条还差 2 条。"
           },
           {
             "kind": "users",
             "focus": "广汽埃安｜公开用户原帖",
             "conclusion": "截至 12 月 7 日，本条收录范围内无可同时核实作者、原帖和日期的用户样本。",
             "entries": [],
-            "detailEntries": []
+            "detailEntries": [],
+            "shortfall": "本次收录 0 条可核验用户原帖，距 4 条还差 4 条。"
           }
         ]
       },
@@ -705,16 +793,35 @@
                 "date": "2026-12-07",
                 "scope": "北京现代｜声誉与用户服务",
                 "text": "品牌声明及官方核验渠道"
+              },
+              {
+                "author": "车质网",
+                "url": "https://m.12365auto.com/news/20261208/580594.shtml",
+                "date": "2026-12-08",
+                "scope": "北京现代｜本次报道",
+                "text": "从车主核验角度跟进，说明冒名通知以召回理赔为由引导扫码，并提醒从正规渠道确认召回。",
+                "platform": "车质网",
+                "timing": "补刊补录"
+              },
+              {
+                "author": "北京日报客户端",
+                "url": "https://xinwen.bjd.com.cn/content/s6b167ba6e4b0e42f8f03d954.html",
+                "date": "2026-12-07",
+                "scope": "北京现代｜本次报道",
+                "text": "转述北京现代声明，提醒伪造内容冒用公司名义，车主应通过官方渠道核对通知。",
+                "platform": "北京日报客户端"
               }
             ],
-            "detailEntries": []
+            "detailEntries": [],
+            "shortfall": "本次收录 3 条可核验独立媒体报道，距 4 条还差 1 条。"
           },
           {
             "kind": "users",
             "focus": "北京现代｜公开用户原帖",
             "conclusion": "截至 12 月 7 日，本条收录范围内无可同时核实作者、原帖和日期的用户样本。",
             "entries": [],
-            "detailEntries": []
+            "detailEntries": [],
+            "shortfall": "本次收录 0 条可核验用户原帖，距 4 条还差 4 条。"
           }
         ]
       },
@@ -772,17 +879,19 @@
                 "url": "https://www.ithome.com/1/038/006.htm",
                 "date": "2026-12-07",
                 "scope": "北汽集团·卓驭｜产业合作",
-                "text": "经营者集中公示及股权安排"
+                "text": "IT之家按公示区分了交易与既有合作：拟设公司研发新能源乘用车 ADAS，双方持股 60% 和 40% 并共同控制，12 月 13 日公示截止。极狐贝塔 S3 搭载卓驭方案是之前的合作。"
               }
             ],
-            "detailEntries": []
+            "detailEntries": [],
+            "shortfall": "本次收录 1 条可核验独立媒体报道，距 4 条还差 3 条。"
           },
           {
             "kind": "users",
             "focus": "北汽集团·卓驭｜公开用户原帖",
             "conclusion": "截至 12 月 7 日，本条收录范围内无可同时核实作者、原帖和日期的用户样本。",
             "entries": [],
-            "detailEntries": []
+            "detailEntries": [],
+            "shortfall": "本次收录 0 条可核验用户原帖，距 4 条还差 4 条。"
           }
         ]
       },
@@ -841,6 +950,30 @@
                 "date": "2026-12-07",
                 "scope": "Lucid｜海外产品体验",
                 "text": "北美首试、起价及配置"
+              },
+              {
+                "author": "InsideEVs",
+                "url": "https://insideevs.com/reviews/817935/lucid-gravity-gts-touring-review/",
+                "date": "2026-12-07",
+                "scope": "Lucid｜本次报道",
+                "text": "作者轮流驾驶多款 Gravity 后更倾向 Touring。他认为 GT-S 的千匹马力有吸引力，日常家庭用途更看重价格和实用性。",
+                "platform": "InsideEVs"
+              },
+              {
+                "author": "The Drive",
+                "url": "https://www.thedrive.com/car-reviews/2027-lucid-gravity-gt-s-first-drive-review",
+                "date": "2026-12-07",
+                "scope": "Lucid｜本次报道",
+                "text": "首试从产品线内部对照切入，认为动力最强的 GT-S 对多数 Gravity 买家未必是最合适的选择。",
+                "platform": "The Drive"
+              },
+              {
+                "author": "Electrek",
+                "url": "https://electrek.co/2026/12/07/first-drive-lucids-1070hp-gravity-gt-s-is-a-gorgeous-supercar-family-hauler/",
+                "date": "2026-12-07",
+                "scope": "Lucid｜本次报道",
+                "text": "把 GT-S 的卖点归纳为 1,070 马力与家用空间同车提供，以三排家庭车的实用性评价性能版。",
+                "platform": "Electrek"
               }
             ],
             "detailEntries": []
@@ -850,7 +983,8 @@
             "focus": "Lucid｜公开用户原帖",
             "conclusion": "截至 12 月 7 日，本条收录范围内无可同时核实作者、原帖和日期的用户样本。",
             "entries": [],
-            "detailEntries": []
+            "detailEntries": [],
+            "shortfall": "本次收录 0 条可核验用户原帖，距 4 条还差 4 条。"
           }
         ]
       },
@@ -911,14 +1045,33 @@
                 "text": "改款交付、版本与首销价格"
               }
             ],
-            "detailEntries": []
+            "detailEntries": [],
+            "shortfall": "本次收录 1 条可核验独立媒体报道，距 4 条还差 3 条。"
           },
           {
             "kind": "users",
-            "focus": "理想汽车｜公开用户原帖",
-            "conclusion": "截至 12 月 7 日，本条收录范围内无可同时核实作者、原帖和日期的用户样本。",
-            "entries": [],
-            "detailEntries": []
+            "focus": "中国市场理想 i6｜实车交付与改款前购车讨论",
+            "conclusion": "一位 2026 款两驱买家记录银色车等了约一个月。改款前的购车帖关注等待时间和颜色选择。",
+            "entries": [
+              {
+                "author": "苏州车友8983699",
+                "url": "https://club.autohome.com.cn/bbs/thread/42244216e538bee8/116704544-1.html",
+                "date": "2026-11-13",
+                "scope": "中国 2026 款理想 i6 两驱标准版",
+                "text": "发帖者在常州试驾后下单，银色车源紧张，等了约一个月，11 月 8 日提车，验车和上牌过程顺畅。",
+                "platform": "汽车之家论坛"
+              },
+              {
+                "author": "白海豚降临",
+                "url": "https://club.autohome.com.cn/bbs/thread/71f4739e49a1be18/116408888-1.html",
+                "date": "2026-10-13",
+                "scope": "中国理想 i6｜改款前购车讨论",
+                "text": "发帖者称旧款门店现车能较快交付，但颜色和内饰搭配固定，并以电池与芯片变化解释为何部分消费者可能愿意等改款。",
+                "platform": "汽车之家论坛"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "本次收录 2 条可核验用户原帖，距 4 条还差 2 条。"
           }
         ]
       },
@@ -1014,7 +1167,8 @@
           "credit": "IT之家",
           "label": "查看原始配图"
         }
-      ]
+      ],
+      "mediaLayout": "stacked"
     },
     {
       "id": "huawei-fold-keyboard-d7",
@@ -1093,7 +1247,8 @@
           "credit": "华为／IT之家",
           "label": "查看原始配图"
         }
-      ]
+      ],
+      "mediaLayout": "stacked"
     },
     {
       "id": "sony-spider-teaser-d7",
@@ -1253,5 +1408,6 @@
         ]
       }
     ]
-  }
+  },
+  "feedbackReviewedOn": "2026-12-08"
 }
