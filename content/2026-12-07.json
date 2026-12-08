@@ -1,0 +1,1257 @@
+{
+  "date": "2026-12-07",
+  "leadCount": 2,
+  "readMinutes": 5,
+  "news": [
+    {
+      "id": "audi-e7x-l3-d7",
+      "brand": "上汽奥迪",
+      "category": "技术与合规",
+      "title": "上汽奥迪 E7X 获批在上海开展 L3 公共道路测试",
+      "eventDate": "2026-12-07",
+      "facts": "12 月 7 日，上汽奥迪宣布 E7X 获批上海 L3 级有条件自动驾驶公共道路测试牌照。它是奥迪品牌首款获得 L3 公共路测资质的车型。现售车搭载的是 Momenta L2 级辅助驾驶方案。",
+      "topics": [
+        "辅助驾驶合规"
+      ],
+      "sources": [
+        {
+          "id": "mom",
+          "name": "Momenta",
+          "url": "https://www.momenta.cn/article/649.html",
+          "publishedOn": "2026-12-07",
+          "label": "阅读获批范围和量产前提",
+          "supports": "获批范围和量产前提"
+        },
+        {
+          "id": "038194",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/038/194.htm",
+          "publishedOn": "2026-12-07",
+          "label": "阅读此前路测申请及现售车型背景",
+          "supports": "此前路测申请及现售车型背景"
+        }
+      ],
+      "summarySources": [
+        "mom",
+        "038194"
+      ],
+      "detailIntro": [
+        "12 月 7 日，上汽奥迪宣布 E7X 获批上海 L3 级有条件自动驾驶公共道路测试牌照。它是奥迪品牌首款获得 L3 公共路测资质的车型。现售车搭载的是 Momenta L2 级辅助驾驶方案。",
+        "广州车展期间，上汽奥迪曾披露正在申请 L3 路测。此次公开的进展是通过上海技术方案专家评审并拿到测试牌照。Momenta 表示，未来全新 E7X L3 版本要等法规允许并取得准入后才会搭载这套方案。"
+      ],
+      "caseSummary": "",
+      "sections": [
+        {
+          "title": "从车展披露申请到取得上海路测牌照",
+          "paragraphs": [
+            "上汽奥迪营销事业部副总经理谢施奇在广州车展接受采访时称，E7X 已申请 L3 路测。12 月 7 日，合作方 Momenta 公布其通过《上海市智能网联汽车测试与示范实施办法》的技术方案专家评审，获发公共道路测试牌照。"
+          ],
+          "sources": [
+            "038194",
+            "mom"
+          ]
+        },
+        {
+          "title": "现售车、测试车与未来 L3 版本分别处于什么阶段",
+          "paragraphs": [
+            "E7X 现售车型 5 月上市，售价 26.98 万元起。Momenta 说明上汽奥迪 AUDI 品牌现有车型搭载 L2 方案。本次路测试验采用基于 R7 世界模型的方案，未来拟用于全新 E7X L3 版本，前提是法规允许并取得准入。",
+            "公告未给出允许测试的具体路段、面向消费者的开放日期，或现售车型的升级安排。"
+          ],
+          "sources": [
+            "mom",
+            "038194"
+          ]
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "上海 E7X 公共路测｜媒体对读",
+            "conclusion": "四家稿件对路测许可一致，均以品牌或合作方公开材料为基础。IT之家补充车展申请前情，快科技着重已有车辆的软件计划，另外两家补充在售版本与未来准入条件。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/038/194.htm",
+                "date": "2026-12-07",
+                "scope": "上海 E7X 路测",
+                "text": "补充广州车展期间披露的申请进度，以及 5 月上市的现售车型背景。"
+              },
+              {
+                "author": "快科技",
+                "platform": "新浪财经",
+                "url": "https://finance.sina.cn/stock/jdts/2026-12-07/detail-inkcifpf7044894.d.html?vt=4",
+                "date": "2026-12-07",
+                "scope": "E7X 现售车软件计划与路测",
+                "text": "回顾面向已交付 E7X 的 R7 世界模型分批 OTA 计划，便于把软件升级安排与 L3 路测区分。"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "汽车中国",
+                "platform": "汽车中国",
+                "url": "https://www.auto-cn.com/views-15496",
+                "date": "2026-12-07",
+                "scope": "上海 E7X 路测与未来准入",
+                "text": "汇总专家评审经过，明确未来 L3 版本仍以取得准入为前提。"
+              },
+              {
+                "author": "太平洋汽车",
+                "platform": "中讯社",
+                "url": "https://cnsonews.com.cn/auto-news/20261207/20e8943a6d47ca61501330c22c069738.html",
+                "date": "2026-12-07",
+                "scope": "中国 E7X 现售版型",
+                "text": "原报道由太平洋汽车提供，中讯社转载，着重给出现售区间、后驱和四驱选项。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "中国现售 E7X｜车主与购车讨论，路测牌照公布前",
+            "conclusion": "现款车主的讨论集中在 NOA 路线选择、人工介入和不同道路的体验。购车留言另关心版本、报价和低温续航。样本均发生在路测公告前，可用于理解现款用户在问什么。",
+            "entries": [
+              {
+                "author": "AekoAH",
+                "platform": "汽车之家论坛",
+                "url": "https://club.m.autohome.com.cn/bbs/thread-c-8449-115740508-1.html?type=None",
+                "date": "2026-07-31",
+                "scope": "中国现售 E7X｜车主与购车讨论，路测牌照公布前｜300 kW 后驱",
+                "text": "称高速和城区 NOA 的跟车、避让等体验总体顺畅，并描述手动干预结束后辅助恢复的体验。"
+              },
+              {
+                "author": "熊哆哆5255",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/threadowner/bf30dfd1d01b6aed/115443731-1.html",
+                "date": "2026-06-23",
+                "scope": "中国现售 E7X｜车主与购车讨论，路测牌照公布前",
+                "text": "满意高速辅助驾驶，遇到城区连续路口频繁变道时选择自己介入。"
+              },
+              {
+                "author": "微光31",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/thread/451afef25d0261d4/116710907-1.html#20",
+                "date": "2026-12-06",
+                "scope": "中国现售 E7X｜车主与购车讨论，路测牌照公布前",
+                "text": "称自己更喜欢小鹏的辅助驾驶体验，未说明具体软件版本。"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "coolbee998",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/thread/451afef25d0261d4/116710907-1.html#6",
+                "date": "2026-11-22",
+                "scope": "中国现售 E7X｜车主与购车讨论，路测牌照公布前",
+                "text": "询问哪个版本适合购买，以及实际成交价。"
+              },
+              {
+                "author": "南京万事嘉",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/thread/451afef25d0261d4/116710907-1.html#3",
+                "date": "2026-11-15",
+                "scope": "中国现售 E7X｜车主与购车讨论，路测牌照公布前",
+                "text": "准备走乡间不平道路，询问底盘升高幅度和通过能力。"
+              },
+              {
+                "author": "Kennedd",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/thread/451afef25d0261d4/116710907-1.html#7",
+                "date": "2026-11-22",
+                "scope": "中国现售 E7X｜车主与购车讨论，路测牌照公布前",
+                "text": "询问北京当季的真实续航。"
+              }
+            ]
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/audi-e7x-l3-d7-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/016da329-7dbb-4ea9-9bcd-6de55ce61b36.png",
+          "width": 703,
+          "height": 1350,
+          "alt": "E7X 公共道路测试发布物料",
+          "caption": "E7X 公共道路测试发布物料",
+          "credit": "上汽奥迪／IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/audi-e7x-l3-d7-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/04081c22-4794-47ed-b14c-a8cefba19967.jpg",
+          "width": 1350,
+          "height": 761,
+          "alt": "上汽奥迪 E7X 车型资料",
+          "caption": "上汽奥迪 E7X 车型资料",
+          "credit": "上汽奥迪／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "tesla-shanghai-5m-d7",
+      "brand": "特斯拉",
+      "category": "制造与出海",
+      "title": "特斯拉上海工厂第 500 万辆整车下线，里程碑车型为 Model Y L",
+      "eventDate": "2026-12-07",
+      "facts": "12 月 7 日，星光金 Model Y L 驶下上海临港产线，成为上海超级工厂第 500 万辆下线整车。特斯拉称，上海制造的车辆已出口至约 50 个市场，上海工厂是其全球最大的出口中心。",
+      "topics": [
+        "产能与全球市场"
+      ],
+      "sources": [
+        {
+          "id": "east",
+          "name": "上海证券报",
+          "url": "https://finance.eastmoney.com/a/202612073949005380.html",
+          "publishedOn": "2026-12-07",
+          "label": "阅读下线车型、时间线和供应链口径",
+          "supports": "下线车型、时间线和供应链口径"
+        },
+        {
+          "id": "037926",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/926.htm",
+          "publishedOn": "2026-12-07",
+          "label": "阅读全球累计交付及历史背景",
+          "supports": "全球累计交付及历史背景"
+        }
+      ],
+      "summarySources": [
+        "east",
+        "037926"
+      ],
+      "detailIntro": [
+        "12 月 7 日，星光金 Model Y L 驶下上海临港产线，成为上海超级工厂第 500 万辆下线整车。特斯拉称，上海制造的车辆已出口至约 50 个市场，上海工厂是其全球最大的出口中心。",
+        "工厂于 2019 年 1 月动工，同年 12 月开始首批交付。上海证券报援引乘联会数据称，2026 年前 11 个月上海工厂累计交付近 90 万辆，同比增长 18.83%。这是期间交付口径，500 万辆则是建厂以来累计下线口径。"
+      ],
+      "caseSummary": "",
+      "sections": [
+        {
+          "title": "七年累计下线与今年交付是两套口径",
+          "paragraphs": [
+            "2019 年 1 月开工，2019 年 12 月启动首批交付，2026 年 12 月 7 日达成累计下线 500 万辆。特斯拉今年 7 月公布全球累计交付突破 1000 万辆，品牌称其中近半数来自上海工厂。7 月全球累计交付与 12 月单厂下线的统计时点不同。",
+            "乘联会的前 11 个月数据是上海工厂当年累计交付近 90 万辆。解读时要保留统计周期与工厂范围。"
+          ],
+          "sources": [
+            "east",
+            "037926"
+          ]
+        },
+        {
+          "title": "上海工厂的出口与零部件体系",
+          "paragraphs": [
+            "特斯拉称上海制造车辆出口至约 50 个市场，上海工厂从中国供应商采购的零部件本土化率在 2026 年 11 月达到 98%。品牌同时表示，400 余家中国一级供应商中已有 60 余家进入其全球供应链。",
+            "通稿展示的第 500 万辆是星光金 Model Y L。品牌所说的约 50 个市场覆盖上海制造车型的整体出口网络，各地销售版本仍应查当地产品资料。"
+          ],
+          "sources": [
+            "east",
+            "037926"
+          ]
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "上海工厂累计下线｜媒体统计口径",
+            "conclusion": "四家共同确认单厂累计下线 500 万辆。上海证券报和新华社着重制造和供应商，中新社梳理历次下线节点并列出批发销量口径，汽车之家另外回顾了不同车型的年末购车政策。",
+            "entries": [
+              {
+                "author": "上海证券报",
+                "platform": "东方财富",
+                "url": "https://finance.eastmoney.com/a/202612073949005380.html",
+                "date": "2026-12-07",
+                "scope": "上海工厂及中国供应链",
+                "text": "确认下线车型，补充建厂时间、出口分布及中国供应商进入全球体系的情况。"
+              },
+              {
+                "author": "中新社",
+                "platform": "中新网",
+                "url": "https://www.chinanews.com/cj/2026/12-07/10744291.shtml",
+                "date": "2026-12-07",
+                "scope": "上海工厂里程碑与特斯拉中国批发",
+                "text": "逐年列出百万辆节点，并把前 11 个月约 89.66 万辆标作批发销量初步数据。"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "新华社",
+                "platform": "新华网",
+                "url": "https://www3.xinhuanet.com/politics/20261207/6f4e9b32d12c467288e7b569057c801b/c.html",
+                "date": "2026-12-07",
+                "scope": "上海工厂与供应链",
+                "text": "补充当期产线供应的海外地区、本土化率和供应商数量。"
+              },
+              {
+                "author": "汽车之家",
+                "platform": "汽车之家",
+                "url": "https://www.autohome.com.cn/news/202612/1318909.html?from=m&platform-key=pc",
+                "date": "2026-12-07",
+                "scope": "中国市场不同车型的购车安排",
+                "text": "回顾此前 Model 3、Model Y 和 Model Y L 各自年末权益与金融安排。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "中国市场 Model Y L｜下线纪念日前的用车与购车讨论",
+            "conclusion": "公开车主帖主要讨论三排空间、按驾驶条件变化的续航和辅助驾驶。它们反映纪念车型所在车系的使用关注点，样本早于第 500 万辆下线。",
+            "entries": [
+              {
+                "author": "贝壳0083",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/thread/7f0d7d8ef2598aba/116364803-1.html",
+                "date": "2026-10-08",
+                "scope": "中国市场 Model Y L｜下线纪念日前的用车与购车讨论",
+                "text": "日常把第三排放倒当四座车使用，记录了城市与高速电耗的差别。"
+              },
+              {
+                "author": "小凡仔8733",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/threadowner/3be75b6d89b06c19/115925689-1.html",
+                "date": "2026-08-23",
+                "scope": "中国市场 Model Y L｜下线纪念日前的用车与购车讨论｜长续航全轮驱动版",
+                "text": "评价免费版 AP 在高架和高速够用，也提出雨刮和车窗联动体验问题。"
+              },
+              {
+                "author": "秦皇岛车友4104155",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/thread/bc6cffc10e1dcd38/116425031-1.html",
+                "date": "2026-10-15",
+                "scope": "中国市场 Model Y L｜下线纪念日前的用车与购车讨论",
+                "text": "分享自己的提车经历及表显续航，引发留言讨论驾驶条件和电耗。"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "泰安车友geunjw",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/thread/bc6cffc10e1dcd38/116425031-1.html#3",
+                "date": "2026-10-24",
+                "scope": "中国市场 Model Y L｜下线纪念日前的用车与购车讨论",
+                "text": "认为在自己的驾驶速度条件下续航够用。"
+              },
+              {
+                "author": "京QRL412",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/thread/bc6cffc10e1dcd38/116425031-1.html#4",
+                "date": "2026-10-27",
+                "scope": "中国市场 Model Y L｜下线纪念日前的用车与购车讨论",
+                "text": "追问帖中提到的省电幅度能否用具体电量说明。"
+              },
+              {
+                "author": "ag5rzw9f6",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/thread/bc6cffc10e1dcd38/116425031-1.html#5",
+                "date": "2026-10-28",
+                "scope": "中国市场 Model Y L｜下线纪念日前的用车与购车讨论",
+                "text": "追问标称续航与帖子里提到的约 550 公里有何区别。"
+              }
+            ]
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/tesla-shanghai-5m-d7-1.jpg",
+          "url": "https://np-newspic.dfcfw.com/download/D22129881648768159744_w889h592.jpg",
+          "width": 1350,
+          "height": 899,
+          "alt": "上海超级工厂第 500 万辆整车下线",
+          "caption": "上海超级工厂第 500 万辆整车下线",
+          "credit": "上海证券报",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/tesla-shanghai-5m-d7-2.jpg",
+          "url": "https://np-newspic.dfcfw.com/download/D22129881649367945216_w812h541.jpg",
+          "width": 1350,
+          "height": 899,
+          "alt": "上海超级工厂生产现场",
+          "caption": "上海超级工厂生产现场",
+          "credit": "上海证券报",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "benz-mbos2-d7",
+      "brand": "梅赛德斯-奔驰",
+      "category": "软件与交付",
+      "title": "奔驰向纯电 GLC 和纯电 CLA 推送 MB.OS 2.0.0",
+      "eventDate": "2026-12-07",
+      "facts": "奔驰 12 月 7 日向全新纯电 GLC、纯电 CLA 率先推送 MB.OS 2.0.0。更新将记忆泊车与城市、高速场景的领航辅助衔接，座舱同步加入数字钥匙并优化导航。",
+      "topics": [
+        "OTA 与用户关系"
+      ],
+      "sources": [
+        {
+          "id": "038011",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/038/011.htm",
+          "publishedOn": "2026-12-07",
+          "label": "阅读推送车型与功能清单",
+          "supports": "推送车型与功能清单"
+        }
+      ],
+      "summarySources": [
+        "038011"
+      ],
+      "detailIntro": [
+        "奔驰 12 月 7 日向全新纯电 GLC、纯电 CLA 率先推送 MB.OS 2.0.0。更新将记忆泊车与城市、高速场景的领航辅助衔接，座舱同步加入数字钥匙并优化导航。",
+        "单个车位最长记忆距离为 3 公里，支持跨楼层泊车。按照发布资料，用户可通过 iPhone 或 Apple Watch 控制车辆，并支持分享数字钥匙。"
+      ],
+      "caseSummary": "奔驰本次给出了首批适用车型和具体操作场景。后续可按车型持续记录推送批次与车主端实际收到的功能。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "梅赛德斯-奔驰｜报道关注点",
+            "conclusion": "报道按首批适用车型列出驾驶辅助和座舱两类更新。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/038/011.htm",
+                "date": "2026-12-07",
+                "scope": "梅赛德斯-奔驰｜软件与交付",
+                "text": "推送车型与功能清单"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "梅赛德斯-奔驰｜公开用户原帖",
+            "conclusion": "截至 12 月 7 日，本条收录范围内无可同时核实作者、原帖和日期的用户样本。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/benz-mbos2-d7-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/5fe08e12-b096-4a54-8975-9f77d2c20009.jpg",
+          "width": 792,
+          "height": 1350,
+          "alt": "奔驰 MB.OS 2.0.0 发布物料",
+          "caption": "奔驰 MB.OS 2.0.0 发布物料",
+          "credit": "奔驰／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "aito-m8-l3-d7",
+      "brand": "问界",
+      "category": "产品沟通",
+      "title": "问界明确新 M8 当前交付为 L2 驾驶辅助",
+      "eventDate": "2026-12-07",
+      "facts": "问界 12 月 7 日发布新 M8 整车一体 L3 架构图文，说明目前交付的是 L2 级辅助驾驶，更高等级能力属于架构预留。新 M8 已于 11 月 13 日上市。",
+      "topics": [
+        "技术传播"
+      ],
+      "sources": [
+        {
+          "id": "038096",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/038/096.htm",
+          "publishedOn": "2026-12-07",
+          "label": "阅读架构图解与当前交付级别",
+          "supports": "架构图解与当前交付级别"
+        },
+        {
+          "id": "bj",
+          "name": "新京报",
+          "url": "https://www.bjnews.com.cn/detail/1796611099129508.html",
+          "publishedOn": "2026-12-07",
+          "label": "阅读广州车展技术分享背景",
+          "supports": "广州车展技术分享背景"
+        }
+      ],
+      "summarySources": [
+        "038096",
+        "bj"
+      ],
+      "detailIntro": [
+        "问界 12 月 7 日发布新 M8 整车一体 L3 架构图文，说明目前交付的是 L2 级辅助驾驶，更高等级能力属于架构预留。新 M8 已于 11 月 13 日上市。",
+        "此次说明补充了感知、制动等八大冗余设计的背景。新京报同日记录了广州车展上的技术分享，报道重点是整车安全架构。"
+      ],
+      "caseSummary": "同一款车的硬件架构和已经交付的软件能力需要分别标明。面向车主的版本说明应写出适用车型、使用条件与当前责任。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "问界｜报道关注点",
+            "conclusion": "IT之家强调当前交付级别，新京报着重广州车展技术分享。两稿的关注点分别是使用边界和系统设计。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/038/096.htm",
+                "date": "2026-12-07",
+                "scope": "问界｜产品沟通",
+                "text": "架构图解与当前交付级别"
+              },
+              {
+                "author": "新京报",
+                "platform": "新京报",
+                "url": "https://www.bjnews.com.cn/detail/1796611099129508.html",
+                "date": "2026-12-07",
+                "scope": "问界｜产品沟通",
+                "text": "广州车展技术分享背景"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "问界｜公开用户原帖",
+            "conclusion": "截至 12 月 7 日，本条收录范围内无可同时核实作者、原帖和日期的用户样本。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/aito-m8-l3-d7-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/bbe23788-9da4-46fe-a0b4-44d25e47c236.jpg",
+          "width": 143,
+          "height": 1350,
+          "alt": "问界新 M8 架构说明",
+          "caption": "问界新 M8 架构说明",
+          "credit": "问界／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "luxeed-brand-night-d7",
+      "brand": "鸿蒙智行·智界",
+      "category": "品牌活动",
+      "title": "智界官宣 12 月 17 日举行品牌之夜",
+      "eventDate": "2026-12-07",
+      "facts": "智界汽车发布品牌之夜定档海报，将于 12 月 17 日举办活动。智界由华为和奇瑞合作打造，属于鸿蒙智行体系。",
+      "topics": [
+        "品牌架构"
+      ],
+      "sources": [
+        {
+          "id": "037828",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/828.htm",
+          "publishedOn": "2026-12-07",
+          "label": "阅读品牌之夜定档及品牌背景",
+          "supports": "品牌之夜定档及品牌背景"
+        }
+      ],
+      "summarySources": [
+        "037828"
+      ],
+      "detailIntro": [
+        "智界汽车发布品牌之夜定档海报，将于 12 月 17 日举办活动。智界由华为和奇瑞合作打造，属于鸿蒙智行体系。",
+        "品牌在 11 月底已公布第 20 万台整车下线。本次新增的是品牌活动日期，可用来观察智界会如何把轿车、SUV 和 MPV 连成一套品牌叙事。"
+      ],
+      "caseSummary": "活动定档后，产品线如何共同承接品牌定位还有待现场材料说明。归档时可将定档海报与当日发布内容关联。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "鸿蒙智行·智界｜报道关注点",
+            "conclusion": "报道将活动定档放在第 20 万台下线和品类扩展的背景中。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/037/828.htm",
+                "date": "2026-12-07",
+                "scope": "鸿蒙智行·智界｜品牌活动",
+                "text": "品牌之夜定档及品牌背景"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "鸿蒙智行·智界｜公开用户原帖",
+            "conclusion": "截至 12 月 7 日，本条收录范围内无可同时核实作者、原帖和日期的用户样本。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/luxeed-brand-night-d7-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/9f5f4308-7372-4794-8237-51349f8f715f.jpg",
+          "width": 759,
+          "height": 1350,
+          "alt": "智界品牌之夜定档海报",
+          "caption": "智界品牌之夜定档海报",
+          "credit": "智界／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "gac-thailand-swap-d7",
+      "brand": "广汽埃安",
+      "category": "海外渠道与服务",
+      "title": "广汽确认泰国首座换电站投运，年底计划建成 4 座",
+      "eventDate": "2026-12-07",
+      "facts": "广汽埃安 12 月 7 日宣布广汽在泰国的首座换电站已经投运，计划到 2026 年底建成 4 座、2027 年年中达到 20 座。",
+      "topics": [
+        "中国品牌出海"
+      ],
+      "sources": [
+        {
+          "id": "gac",
+          "name": "CnEVPost",
+          "url": "https://cnevpost.com/2026/12/07/gac-expands-battery-swap-push-thailand/",
+          "publishedOn": "2026-12-07",
+          "label": "阅读首站投运与泰国建站目标",
+          "supports": "首站投运与泰国建站目标"
+        }
+      ],
+      "summarySources": [
+        "gac"
+      ],
+      "detailIntro": [
+        "广汽埃安 12 月 7 日宣布广汽在泰国的首座换电站已经投运，计划到 2026 年底建成 4 座、2027 年年中达到 20 座。",
+        "换电版 Aion Y Plus 在泰国国际车展首次面向当地亮相，并现场演示 99 秒换电。广汽同时在泰国经营充电网络，并布局包含销售、租赁、维护和充电的综合服务点。"
+      ],
+      "caseSummary": "99 秒是车展演示口径。当地用户是否便利，还可结合站点位置、设备可用率、价格和适用车型跟进。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "广汽埃安｜报道关注点",
+            "conclusion": "报道依次区分车展演示、首站投运和下一阶段建站目标。",
+            "entries": [
+              {
+                "author": "CnEVPost",
+                "platform": "CnEVPost",
+                "url": "https://cnevpost.com/2026/12/07/gac-expands-battery-swap-push-thailand/",
+                "date": "2026-12-07",
+                "scope": "广汽埃安｜海外渠道与服务",
+                "text": "首站投运与泰国建站目标"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "广汽埃安｜公开用户原帖",
+            "conclusion": "截至 12 月 7 日，本条收录范围内无可同时核实作者、原帖和日期的用户样本。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/gac-thailand-swap-d7-1.jpg",
+          "url": "https://cnevpost.com/wp-content/uploads/2026/12/2026120707450152.jpg",
+          "width": 1350,
+          "height": 759,
+          "alt": "广汽埃安泰国换电项目资料图",
+          "caption": "广汽埃安泰国换电项目资料图",
+          "credit": "广汽埃安／CnEVPost",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "beijing-hyundai-fake-recall-d7",
+      "brand": "北京现代",
+      "category": "声誉与用户服务",
+      "title": "北京现代提醒车主警惕冒名召回通知",
+      "eventDate": "2026-12-07",
+      "facts": "北京现代 12 月 7 日发布声明，提醒车主有人冒用公司名义发送虚假召回通知，相关文件、印章和网址均属伪造。",
+      "topics": [
+        "品牌信任"
+      ],
+      "sources": [
+        {
+          "id": "038086",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/038/086.htm",
+          "publishedOn": "2026-12-07",
+          "label": "阅读品牌声明及官方核验渠道",
+          "supports": "品牌声明及官方核验渠道"
+        }
+      ],
+      "summarySources": [
+        "038086"
+      ],
+      "detailIntro": [
+        "北京现代 12 月 7 日发布声明，提醒车主有人冒用公司名义发送虚假召回通知，相关文件、印章和网址均属伪造。",
+        "该声明列出伪造通知冒用的召回理由，并提醒车主勿扫描相关二维码。车主可通过市场监管总局缺陷产品召回技术中心核对车辆是否涉及召回。"
+      ],
+      "caseSummary": "危机沟通应同时给出识别特征和可信核验入口，便于门店、客服和车主使用同一套核验信息。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "北京现代｜报道关注点",
+            "conclusion": "报道将本次声明与其他车企相似案例对照，并给出车辆召回核验入口。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/038/086.htm",
+                "date": "2026-12-07",
+                "scope": "北京现代｜声誉与用户服务",
+                "text": "品牌声明及官方核验渠道"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "北京现代｜公开用户原帖",
+            "conclusion": "截至 12 月 7 日，本条收录范围内无可同时核实作者、原帖和日期的用户样本。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/beijing-hyundai-fake-recall-d7-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/3c177e01-0b50-4a8d-8638-36b869798d13.png",
+          "width": 791,
+          "height": 1350,
+          "alt": "北京现代官方声明",
+          "caption": "北京现代官方声明",
+          "credit": "北京现代／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "baic-zhuoyu-jv-d7",
+      "brand": "北汽集团·卓驭",
+      "category": "产业合作",
+      "title": "北汽研究院与卓驭拟合设辅助驾驶研发公司",
+      "eventDate": "2026-12-07",
+      "facts": "北京市场监管部门公示北汽研究院与卓驭新设合营企业案，公示期至 12 月 13 日。双方拟分别持股 60% 和 40%，共同控制企业。",
+      "topics": [
+        "产业合作"
+      ],
+      "sources": [
+        {
+          "id": "038006",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/038/006.htm",
+          "publishedOn": "2026-12-07",
+          "label": "阅读经营者集中公示及股权安排",
+          "supports": "经营者集中公示及股权安排"
+        }
+      ],
+      "summarySources": [
+        "038006"
+      ],
+      "detailIntro": [
+        "北京市场监管部门公示北汽研究院与卓驭新设合营企业案，公示期至 12 月 13 日。双方拟分别持股 60% 和 40%，共同控制企业。",
+        "拟合作的业务范围是新能源乘用车先进驾驶辅助系统研发。双方此前已有项目合作，极狐贝塔 S3 搭载卓驭辅助驾驶方案。"
+      ],
+      "caseSummary": "这次披露明确的是拟议业务和股权安排。若后续项目落地，可进一步分辨合营研发范围和既有供应项目的边界。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "北汽集团·卓驭｜报道关注点",
+            "conclusion": "报道从监管公示提取股权比例、业务范围和公示截止日。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/038/006.htm",
+                "date": "2026-12-07",
+                "scope": "北汽集团·卓驭｜产业合作",
+                "text": "经营者集中公示及股权安排"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "北汽集团·卓驭｜公开用户原帖",
+            "conclusion": "截至 12 月 7 日，本条收录范围内无可同时核实作者、原帖和日期的用户样本。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/baic-zhuoyu-jv-d7-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/f6007215-26d8-421c-b5a4-66e07eb624dc.jpg",
+          "width": 1350,
+          "height": 291,
+          "alt": "合营企业公示相关材料",
+          "caption": "合营企业公示相关材料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "lucid-gravity-gts-drive-d7",
+      "brand": "Lucid",
+      "category": "海外产品体验",
+      "title": "Lucid Gravity GT-S 北美媒体首试公开",
+      "eventDate": "2026-12-07",
+      "facts": "Ars Technica 于北京时间 12 月 7 日晚刊发 Lucid Gravity GT-S 北美首试。该版本起价 125,900 美元，面向希望兼顾性能和家庭空间的高端纯电 SUV 买家。",
+      "topics": [
+        "海外豪华定位"
+      ],
+      "sources": [
+        {
+          "id": "lucid",
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
+          "publishedOn": "2026-12-07",
+          "label": "阅读北美首试、起价及配置",
+          "supports": "北美首试、起价及配置"
+        }
+      ],
+      "summarySources": [
+        "lucid"
+      ],
+      "detailIntro": [
+        "Ars Technica 于北京时间 12 月 7 日晚刊发 Lucid Gravity GT-S 北美首试。该版本起价 125,900 美元，面向希望兼顾性能和家庭空间的高端纯电 SUV 买家。",
+        "报道列出 123 kWh 电池、900 V 平台及原生 NACS 充电口，并描述湿冷道路上对空气悬架、转向与能量回收的体验。车内蓝色安全带和外部蓝色制动卡钳共同标记性能版身份。"
+      ],
+      "caseSummary": "性能版的视觉记号可以贯穿车内外。媒体试驾安排可同时覆盖高性能驾驶和家庭日常任务，让报道有足够的使用场景。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "Lucid｜报道关注点",
+            "conclusion": "首试以雨后道路为样本，记录空气悬架与刹车能量回收体验。",
+            "entries": [
+              {
+                "author": "Ars Technica",
+                "platform": "Ars Technica",
+                "url": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
+                "date": "2026-12-07",
+                "scope": "Lucid｜海外产品体验",
+                "text": "北美首试、起价及配置"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "Lucid｜公开用户原帖",
+            "conclusion": "截至 12 月 7 日，本条收录范围内无可同时核实作者、原帖和日期的用户样本。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/lucid-gravity-gts-drive-d7-1.jpg",
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM26-452_GravityEPKMY27_MountainTerrace_851A4035_GTS_EXT-1152x648.jpg",
+          "width": 1350,
+          "height": 759,
+          "alt": "北美版 Lucid Gravity GT-S",
+          "caption": "北美版 Lucid Gravity GT-S",
+          "credit": "Lucid／Ars Technica",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "li-i6-deliveries-d7",
+      "brand": "理想汽车",
+      "category": "用户交付",
+      "title": "理想公布 2026 款 i6 首个完整交付月突破 2 万辆",
+      "eventDate": "2026-12-07",
+      "facts": "理想汽车 12 月 7 日公布，2026 款 i6 首个完整交付月交付超过 2 万辆。该款车型于 10 月 28 日推出，11 月是首个完整交付月。",
+      "topics": [
+        "用户交付"
+      ],
+      "sources": [
+        {
+          "id": "lixiang",
+          "name": "汽车中国",
+          "url": "https://www.auto-cn.com/views-15488",
+          "publishedOn": "2026-12-07",
+          "label": "阅读改款交付、版本与首销价格",
+          "supports": "改款交付、版本与首销价格"
+        }
+      ],
+      "summarySources": [
+        "lixiang"
+      ],
+      "detailIntro": [
+        "理想汽车 12 月 7 日公布，2026 款 i6 首个完整交付月交付超过 2 万辆。该款车型于 10 月 28 日推出，11 月是首个完整交付月。",
+        "2026 款改用 96 kWh 连山电池，并更新座舱屏幕和芯片。24.98 万元是上市指导价，报道提到的 23.98 万元为首销权益口径。"
+      ],
+      "caseSummary": "单车交付数据体现特定改款和统计周期。做品牌复盘时，可与用户实际等待时长和交车体验一并观察。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "理想汽车｜报道关注点",
+            "conclusion": "报道把单车型首个完整月的交付增量放在理想纯电产品线中讨论。",
+            "entries": [
+              {
+                "author": "汽车中国",
+                "platform": "汽车中国",
+                "url": "https://www.auto-cn.com/views-15488",
+                "date": "2026-12-07",
+                "scope": "理想汽车｜用户交付",
+                "text": "改款交付、版本与首销价格"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "理想汽车｜公开用户原帖",
+            "conclusion": "截至 12 月 7 日，本条收录范围内无可同时核实作者、原帖和日期的用户样本。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/li-i6-deliveries-d7-1.jpg",
+          "url": "https://www.auto-cn.com/uploadfile/202612/4fe1a54aaca6404.png",
+          "width": 1350,
+          "height": 723,
+          "alt": "2026 款理想 i6 相关配图",
+          "caption": "2026 款理想 i6 相关配图",
+          "credit": "汽车中国",
+          "label": "查看原始配图"
+        }
+      ]
+    }
+  ],
+  "cross": [
+    {
+      "id": "xiaomi18-teaser-d7",
+      "brand": "小米 × 徕卡",
+      "category": "消费电子",
+      "title": "小米 18 定档 12 月 10 日，以徕卡影像作为预热主线",
+      "eventDate": "2026-12-07",
+      "facts": "小米 12 月 7 日发布预热物料，宣布小米 18 将于 12 月 10 日晚发布。官方海报保留小米与徕卡的联合研发关系，以徕卡光学和瞬间捕捉组织首轮传播。",
+      "topics": [
+        "联合品牌"
+      ],
+      "sources": [
+        {
+          "id": "037825",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/825.htm",
+          "publishedOn": "2026-12-07",
+          "label": "阅读官方预热海报与发布会时间",
+          "supports": "官方预热海报与发布会时间"
+        }
+      ],
+      "summarySources": [
+        "037825"
+      ],
+      "detailIntro": [
+        "小米 12 月 7 日发布预热物料，宣布小米 18 将于 12 月 10 日晚发布。官方海报保留小米与徕卡的联合研发关系，以徕卡光学和瞬间捕捉组织首轮传播。",
+        "预热海报面向关注影像表现和小尺寸旗舰的受众，先交代发布时间和影像主题。报道中来自跑分平台或早期爆料的配置仍待发布会确认。"
+      ],
+      "caseSummary": "联合品牌预热可先确定消费者能复述的一项能力，例如夜间成像或语音交互。车企、合作方和门店同时沿用同一主题，再在发布日提供对照实拍、测试条件和适配车型，让合作伙伴的能力在真实体验里被记住。",
+      "why": "联合品牌预热可先确定消费者能复述的一项能力，例如夜间成像或语音交互。车企、合作方和门店同时沿用同一主题，再在发布日提供对照实拍、测试条件和适配车型，让合作伙伴的能力在真实体验里被记住。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "小米 × 徕卡｜报道关注点",
+            "conclusion": "报道可核验发布会时间和徕卡主题，并列举了仍待发布会确认的早期配置线索。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/037/825.htm",
+                "date": "2026-12-07",
+                "scope": "小米 × 徕卡｜消费电子",
+                "text": "官方预热海报与发布会时间"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "小米 × 徕卡｜公开用户原帖",
+            "conclusion": "截至 12 月 7 日，本条收录范围内无可同时核实作者、原帖和日期的用户样本。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/xiaomi18-teaser-d7-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/510faa74-1222-4e83-9790-c01dfd0b0151.png",
+          "width": 1012,
+          "height": 1350,
+          "alt": "小米 18 发布会预热海报",
+          "caption": "小米 18 发布会预热海报",
+          "credit": "小米／IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/xiaomi18-teaser-d7-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/61e41bab-df33-4567-9b70-593ad1d8bd10.jpg",
+          "width": 1350,
+          "height": 578,
+          "alt": "小米 18 预热报道配图",
+          "caption": "小米 18 预热报道配图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "huawei-fold-keyboard-d7",
+      "brand": "华为",
+      "category": "消费电子",
+      "title": "华为开售星跃折叠键盘，延续鸿蒙移动办公场景",
+      "eventDate": "2026-12-07",
+      "facts": "华为星跃折叠键盘 12 月 7 日正式开售，建议零售价 1299 元。键盘重 186 克，支持蓝牙和星闪，可在不同设备间切换，展开后带触控板。",
+      "topics": [
+        "生态产品营销"
+      ],
+      "sources": [
+        {
+          "id": "037875",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/875.htm",
+          "publishedOn": "2026-12-07",
+          "label": "阅读开售价格和跨设备功能",
+          "supports": "开售价格和跨设备功能"
+        }
+      ],
+      "summarySources": [
+        "037875"
+      ],
+      "detailIntro": [
+        "华为星跃折叠键盘 12 月 7 日正式开售，建议零售价 1299 元。键盘重 186 克，支持蓝牙和星闪，可在不同设备间切换，展开后带触控板。",
+        "这件配件此前和 MateBook Fold S 同台亮相。两种配色配合同色保护套，产品图把折叠收纳和展开操作作为展示重点，面向高频移动办公用户。"
+      ],
+      "caseSummary": "配件开售可以成为主产品上市后的第二次传播。车企可在新车亮相时展示收纳、装载或供电场景，等原厂配件进入零售时再推出安装短片、门店实演和兼容表，持续强化一个可体验的品牌主张。",
+      "why": "配件开售可以成为主产品上市后的第二次传播。车企可在新车亮相时展示收纳、装载或供电场景，等原厂配件进入零售时再推出安装短片、门店实演和兼容表，持续强化一个可体验的品牌主张。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "华为｜报道关注点",
+            "conclusion": "报道以开售价格、折叠形态和多设备切换解释移动办公场景。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/037/875.htm",
+                "date": "2026-12-07",
+                "scope": "华为｜消费电子",
+                "text": "开售价格和跨设备功能"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "华为｜公开用户原帖",
+            "conclusion": "截至 12 月 7 日，本条收录范围内无可同时核实作者、原帖和日期的用户样本。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/huawei-fold-keyboard-d7-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/f159acbb-5d68-4422-9ad3-db05801798e6.jpg",
+          "width": 1350,
+          "height": 1350,
+          "alt": "华为星跃折叠键盘开售物料",
+          "caption": "华为星跃折叠键盘开售物料",
+          "credit": "华为／IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/huawei-fold-keyboard-d7-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/f9450264-5c5a-4bdf-9579-10cd73242541.jpg",
+          "width": 1350,
+          "height": 1350,
+          "alt": "星跃折叠键盘产品图",
+          "caption": "星跃折叠键盘产品图",
+          "credit": "华为／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "sony-spider-teaser-d7",
+      "brand": "索尼影业",
+      "category": "娱乐营销",
+      "title": "索尼为《蜘蛛侠：超越宇宙》释出先导预告",
+      "eventDate": "2026-12-07",
+      "facts": "索尼释出《蜘蛛侠：超越宇宙》先导片，以《崭新之日》的片尾线索引出动画系列终章。中国社媒上的系列官方账号同步传播 2027 年 6 月全球献映的信息。",
+      "topics": [
+        "内容续作预热"
+      ],
+      "sources": [
+        {
+          "id": "037932",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/932.htm",
+          "publishedOn": "2026-12-07",
+          "label": "阅读先导物料、前作网播与档期",
+          "supports": "先导物料、前作网播与档期"
+        },
+        {
+          "id": "sony",
+          "name": "索尼影业日本",
+          "url": "https://www.sonypictures.jp/index.php/corp/press/2026-12-07",
+          "publishedOn": "2026-12-07",
+          "label": "阅读日本和美国上映档期",
+          "supports": "日本和美国上映档期"
+        }
+      ],
+      "summarySources": [
+        "037932",
+        "sony"
+      ],
+      "detailIntro": [
+        "索尼释出《蜘蛛侠：超越宇宙》先导片，以《崭新之日》的片尾线索引出动画系列终章。中国社媒上的系列官方账号同步传播 2027 年 6 月全球献映的信息。",
+        "前作从院线转到长视频平台后，观众仍可回看被重新唤起的彩蛋。先导片提出故事线索，后续剧情由正式物料确认。"
+      ],
+      "caseSummary": "家族车型换代可从老车主熟悉的设计细节、颜色或功能切入。先用一段短片提出线索，再由发布会说明这项资产如何延续，最后让门店实车承担验证。每一阶段的传播内容都给受众一个继续关注的理由。",
+      "why": "家族车型换代可从老车主熟悉的设计细节、颜色或功能切入。先用一段短片提出线索，再由发布会说明这项资产如何延续，最后让门店实车承担验证。每一阶段的传播内容都给受众一个继续关注的理由。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "索尼影业｜报道关注点",
+            "conclusion": "国内科技媒体着重前作彩蛋与网播，日本索尼官方提供当地与美国同步上映日期。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/037/932.htm",
+                "date": "2026-12-07",
+                "scope": "索尼影业｜娱乐营销",
+                "text": "先导物料、前作网播与档期"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "索尼影业｜公开用户原帖",
+            "conclusion": "截至 12 月 7 日，本条收录范围内无可同时核实作者、原帖和日期的用户样本。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/sony-spider-teaser-d7-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/45a47150-0191-47a3-b2aa-b41aa4bf9b1d.jpg",
+          "width": 1350,
+          "height": 759,
+          "alt": "《蜘蛛侠：超越宇宙》先导片相关画面",
+          "caption": "《蜘蛛侠：超越宇宙》先导片相关画面",
+          "credit": "索尼影业／IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/sony-spider-teaser-d7-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/f8d34b60-4457-4de4-9f97-1745e7510e8a.png",
+          "width": 910,
+          "height": 1350,
+          "alt": "《蜘蛛侠：超越宇宙》发行宣传物料",
+          "caption": "《蜘蛛侠：超越宇宙》发行宣传物料",
+          "credit": "索尼影业／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "points": [
+      {
+        "title": "智能驾驶进入分阶段沟通，交付能力要有自己的口径",
+        "text": "奥迪先公布路测资质，问界主动说明架构预留和当前交付，奔驰则公布已推送的车型与功能。这三类材料分别回答能否测试、车主现在能用什么、哪些车辆正在收到更新。品牌可以给官网、投放和门店共用一份能力表，逐项记录车型、市场、版本、开放条件和更新时间。",
+        "cases": [
+          {
+            "id": "audi-e7x-l3-d7",
+            "sources": [
+              "mom"
+            ]
+          },
+          {
+            "id": "aito-m8-l3-d7",
+            "sources": [
+              "038096"
+            ]
+          },
+          {
+            "id": "benz-mbos2-d7",
+            "sources": [
+              "038011"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "出海品牌承诺逐渐延伸到本地补能与服务",
+        "text": "特斯拉用上海工厂及出口网络讲规模，广汽在泰国把车展演示、首站投运和后续建站目标放到同一条服务线上。做市场发布时，可把产能、首批可用服务和后续计划分别呈现，给用户保留查站点、查服务地域与车型适配的固定入口。",
+        "cases": [
+          {
+            "id": "tesla-shanghai-5m-d7",
+            "sources": [
+              "east"
+            ]
+          },
+          {
+            "id": "gac-thailand-swap-d7",
+            "sources": [
+              "gac"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "预热和正式发布之间，可以靠可识别的品牌资产接力",
+        "text": "小米用徕卡光学串联预热和发布，索尼让前作彩蛋承担新片预告，智界用品牌之夜为不同品类安排同一传播节点。车企可先选一个与品牌定位长期相关的主题，再依次安排预热、现场证据和门店体验，复盘时分别看受众记住了什么、愿意进一步了解什么。",
+        "cases": [
+          {
+            "id": "xiaomi18-teaser-d7",
+            "sources": [
+              "037825"
+            ]
+          },
+          {
+            "id": "sony-spider-teaser-d7",
+            "sources": [
+              "037932"
+            ]
+          },
+          {
+            "id": "luxeed-brand-night-d7",
+            "sources": [
+              "037828"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
