@@ -69,7 +69,7 @@
           {
             "kind": "market",
             "focus": "中国市场全新至境世家｜媒体报道角度",
-            "conclusion": "IT之家侧重辅助驾驶与充电规格，太平洋汽车整理版本和置换条件。",
+            "conclusion": "中文媒体主要比较指导价、置换条件和续航，英文媒体补充从海外读者视角介绍中国上市与动力规格。",
             "entries": [
               {
                 "author": "IT之家",
@@ -96,18 +96,50 @@
                 "url": "https://auto.sina.com.cn/newcar/2026-12-04/detail-inkayqiq8667708.shtml",
                 "scope": "中国市场全新至境世家",
                 "text": "独立刊出上海上市消息与三个档位定价"
+              },
+              {
+                "author": "CarNewsChina",
+                "platform": "CarNewsChina",
+                "date": "2026-12-05",
+                "url": "https://carnewschina.com/2026/12/05/updated-buick-gl8-encasa-phev-minivan-launched-in-china-with-738-hp/",
+                "text": "海外媒体复核中国上市时间，着重说明插混旗舰与动力规格。",
+                "scope": "中国市场｜英文报道",
+                "timing": "补刊补录"
               }
-            ],
-            "shortfall": "详情已核验 3 家独立媒体，距目标缺 1 家。同源转载未重复计算。",
-            "detailConclusion": "IT之家侧重辅助驾驶与充电规格，太平洋汽车整理版本和置换条件。新浪汽车补充上海发布现场。"
+            ]
           },
           {
             "kind": "users",
             "focus": "中国市场全新至境世家｜用户公开讨论",
-            "conclusion": "截至本期覆盖日结束，可逐项核验的独立原文样本为零。",
-            "entries": [],
+            "conclusion": "前序车型车友主要关心乘坐舒适、纯电用车及具体版型配置。以下是前序车型语境下的体验和购车讨论。",
+            "entries": [
+              {
+                "author": "郑州车友8882721",
+                "platform": "汽车之家论坛",
+                "date": "2026-10-27",
+                "url": "https://club.autohome.com.cn/bbs/thread/82d732d3b733abfb/116540489-1.html",
+                "text": "此前购车者看重空气悬架滤震，提车一个月后提到主驾座椅异响及实际纯电里程。",
+                "scope": "前序在售款｜车主用车背景，非 12 月新款实测"
+              },
+              {
+                "author": "广州车友0672787",
+                "platform": "汽车之家论坛",
+                "date": "2026-05-13",
+                "url": "https://club.autohome.com.cn/bbs/thread/c36c3ae34c778415/115110740-1.html",
+                "text": "购车者发帖比较极氪 009 和别克至境世家。",
+                "scope": "前序车型｜购车咨询"
+              },
+              {
+                "author": "晚点相遇IIII",
+                "platform": "汽车之家论坛",
+                "date": "2026-11-05",
+                "url": "https://club.autohome.com.cn/bbs/thread/82d732d3b733abfb/116540489-1.html#3",
+                "text": "在用车帖询问万家版是否配空气悬架。",
+                "scope": "前序车型｜配置咨询"
+              }
+            ],
             "detailEntries": [],
-            "shortfall": "核对汽车之家论坛、IT之家原文评论入口及公开社媒索引。无法同时确认作者、日期、适用范围和原帖的留言未计入。"
+            "shortfall": "核验更新至 12 月 8 日。首页 3/3，详情 3/6。未计入匿名转述、来源无法定位或与本案例无明确关联的内容。"
           }
         ]
       },
@@ -196,7 +228,7 @@
           {
             "kind": "market",
             "focus": "上海国际汽联年会及颁奖礼｜媒体报道角度",
-            "conclusion": "报道从参会嘉宾和年度冠军的交通安排切入。报道明确合作服务于年会和颁奖典礼。",
+            "conclusion": "两家媒体首先确认上海活动的接送职责。补录的行业媒体进一步区分活动交通、车辆展示和可能的赛事参与。",
             "entries": [
               {
                 "author": "Neural Drive",
@@ -215,16 +247,34 @@
                 "text": "报道明确合作服务于年会和颁奖典礼"
               }
             ],
-            "detailEntries": [],
-            "shortfall": "核对媒体原文、品牌及合作方公告。同源转载和合作主体稿件未计入独立媒体。"
+            "detailEntries": [
+              {
+                "author": "Motor Racing Industry",
+                "platform": "Motor Racing Industry",
+                "date": "2026-12-05",
+                "url": "https://www.motorracingindustry.com/news/byd-fia-awards-four-brand-event-platform",
+                "text": "分析四品牌接送与展示如何结合，指出公开权益限于上海年会及颁奖礼。",
+                "scope": "上海 FIA 年会及颁奖礼",
+                "timing": "补刊补录"
+              },
+              {
+                "author": "CarNewsChina",
+                "platform": "CarNewsChina",
+                "date": "2026-12-06",
+                "url": "https://carnewschina.com/2026/12/06/byd-teams-up-with-formula-1s-governing-body-fia-in-shanghai-as-f1-entry-talks-continue/",
+                "text": "补充活动周的车队与仰望 U9 Xtreme 展示，并把 F1 讨论作为另一个议题。",
+                "scope": "上海 FIA 年会及颁奖礼",
+                "timing": "补刊补录"
+              }
+            ]
           },
           {
             "kind": "users",
             "focus": "上海国际汽联年会及颁奖礼｜用户公开讨论",
-            "conclusion": "截至本期覆盖日结束，可逐项核验的独立原文样本为零。",
+            "conclusion": "检索到的公开内容主要是品牌公告、行业媒体和汽车创作者报道。尚未核验到与这次上海合作直接相关、可定位的普通用户评论。",
             "entries": [],
             "detailEntries": [],
-            "shortfall": "核对汽车之家论坛、IT之家原文评论入口及公开社媒索引。无法同时确认作者、日期、适用范围和原帖的留言未计入。"
+            "shortfall": "核验更新至 12 月 8 日。首页 0/3，详情 0/6。未计入匿名转述、来源无法定位或与本案例无明确关联的内容。"
           }
         ]
       },
@@ -887,5 +937,6 @@
         ]
       }
     ]
-  }
+  },
+  "feedbackReviewedOn": "2026-12-08"
 }

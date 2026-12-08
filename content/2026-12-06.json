@@ -78,7 +78,7 @@
           {
             "kind": "market",
             "focus": "中国市场星越 L PLUS 及预售讨论｜媒体报道角度",
-            "conclusion": "两家媒体对限时价格区间的报道一致。IT之家列出五档价格与配置；太平洋汽车把指导价和限时价并列。",
+            "conclusion": "媒体都给出五档价格区间。IT之家着重配置，太平洋汽车区分指导价和限时价，新浪与次日网通社晨报进一步写明下定期限。",
             "entries": [
               {
                 "author": "IT之家",
@@ -105,10 +105,17 @@
                 "url": "https://auto.sina.com.cn/newcar/2026-12-06/detail-inkcemru7367796.shtml",
                 "text": "补充 12 月 31 日前正式下定可享 1 万元先享金。",
                 "scope": "中国市场上市期下定"
+              },
+              {
+                "author": "网通社",
+                "platform": "网通社",
+                "date": "2026-12-07",
+                "url": "https://www.news18a.com/news/storys_321820.html",
+                "text": "次日晨报把五档指导价、优惠后价和下定期限放在同一条。",
+                "scope": "中国市场｜正式上市价与权益",
+                "timing": "补刊补录"
               }
-            ],
-            "shortfall": "详情核验 3 家独立媒体，距目标缺 1 家。",
-            "detailConclusion": "两家媒体对限时价格区间的报道一致。IT之家列出五档价格与配置；太平洋汽车把指导价和限时价并列。 新浪汽车进一步写明先享金与下定截止日。"
+            ]
           },
           {
             "kind": "users",
@@ -244,7 +251,7 @@
           {
             "kind": "market",
             "focus": "广州悠游 Robotaxi 示范运营｜媒体报道角度",
-            "conclusion": "IT之家梳理社会开放计划与主驾无人示范安排。驱动中国从示范运营资质及悠游品牌命名切入。",
+            "conclusion": "报道普遍区分司庆活动试乘、当月公众开放计划与年底部分区域的主驾无人示范。公众准入条件、运营时段和计费仍需查看小鹏公告。",
             "entries": [
               {
                 "author": "IT之家",
@@ -263,16 +270,49 @@
                 "url": "https://www.qudong.com/article/531432.html"
               }
             ],
-            "detailEntries": [],
-            "shortfall": "核对媒体原文、品牌及合作方公告。同源转载和合作主体稿件未计入独立媒体。"
+            "detailEntries": [
+              {
+                "author": "网通社",
+                "platform": "凤凰汽车",
+                "date": "2026-12-06",
+                "url": "https://auto.ifeng.com/c/8ydeYprlPj6",
+                "text": "报道把司庆接送、当月公众开放计划和年底部分区域的主驾无人示范分开。",
+                "scope": "广州｜司庆与公众运营"
+              },
+              {
+                "author": "大众财经网",
+                "platform": "大众财经网",
+                "date": "2026-12-06",
+                "url": "https://dazcjw.com/qiche/14972.html",
+                "text": "整理既有资质和邀约安排，指出公众准入范围和计费仍未公布。",
+                "scope": "广州｜同事件媒体汇编"
+              }
+            ]
           },
           {
             "kind": "users",
             "focus": "广州悠游 Robotaxi 示范运营｜用户公开讨论",
-            "conclusion": "截至本期覆盖日结束，可逐项核验的独立原文样本为零。",
-            "entries": [],
+            "conclusion": "补入公众开放前的实际试乘记录。其中一段有安全员随车，体验无法覆盖之后正式运营的路线、价格和服务范围。",
+            "entries": [
+              {
+                "author": "EVs & Beyond",
+                "platform": "YouTube",
+                "date": "2026-12-02",
+                "url": "https://www.youtube.com/watch?v=VzB8YS6hTO8",
+                "text": "在广州试乘了有安全员版本。作者称变道较好预测，同时记录到施工车辆场景需要安全员处理。",
+                "scope": "广州｜开放前试乘，有安全员，非公众开放阶段"
+              },
+              {
+                "author": "EV Review Ireland",
+                "platform": "YouTube",
+                "date": "2026-11-24",
+                "url": "https://www.youtube.com/watch?v=RFrqnrVavtA",
+                "text": "发布在中国首次试乘 YOYO Robotaxi 的原始体验视频。",
+                "scope": "广州 YOYO｜开放前首乘视频，非公众开放阶段"
+              }
+            ],
             "detailEntries": [],
-            "shortfall": "核对汽车之家论坛、IT之家原文评论入口及公开社媒索引。无法同时确认作者、日期、适用范围和原帖的留言未计入。"
+            "shortfall": "核验更新至 12 月 8 日。首页 2/3，详情 2/6。未计入匿名转述、来源无法定位或与本案例无明确关联的内容。"
           }
         ]
       },
@@ -1035,5 +1075,6 @@
         ]
       }
     ]
-  }
+  },
+  "feedbackReviewedOn": "2026-12-08"
 }

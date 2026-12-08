@@ -201,7 +201,8 @@ function feedback(item, headingTag, detail = false) {
         ${visibleEntries.map((entry) => `<li class="feedback-post">
           ${entry.quote ? `<blockquote>“${escape(entry.quote)}”</blockquote>` : `<p>${escape(entry.text)}</p>`}
           ${entry.scope ? `<span class="feedback-note">${escape(entry.scope)}</span>` : ""}
-          ${external(entry.url, entry.author + " · " + entry.platform + " · " + shortDate(entry.date))}
+          ${entry.timing ? `<span class="feedback-note">${escape(entry.timing)}</span>` : ""}
+          ${external(entry.url, entry.author + " · " + entry.platform + " · " + (entry.timing ? fullDate(entry.date) : shortDate(entry.date)))}
         </li>`).join("")}
       </ul>
       ${shortfall ? `<p class="feedback-note">${escape(shortfall)}</p>` : ""}

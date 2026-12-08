@@ -57,7 +57,7 @@
           {
             "kind": "market",
             "focus": "中国市场 YU7 靛石绿｜首批交付与选装",
-            "conclusion": "报道把现场图与 12 月免费选装并列，交代实际交付和购买入口。",
+            "conclusion": "IT之家记录首批交付与限免，快科技补充品牌挑选的车主反应。较早的两篇报道解释选装适用期，不能据此推断新订单的交付时间。",
             "entries": [
               {
                 "author": "IT之家",
@@ -66,18 +66,93 @@
                 "date": "2026-12-05",
                 "scope": "中国市场 YU7 靛石绿",
                 "text": "报道把现场图与 12 月免费选装并列，交代实际交付和购买入口"
+              },
+              {
+                "author": "快科技",
+                "platform": "新浪财经",
+                "date": "2026-12-06",
+                "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-06/doc-inkcewfq7225613.shtml",
+                "text": "转述同一批首批交付照片，还引述小米高管整理的车主感受，主要涉及颜色观感和交付流程。",
+                "scope": "中国市场｜首批交付，链接为 12 月 6 日刊发版本",
+                "timing": "补刊补录"
               }
             ],
-            "detailEntries": [],
-            "shortfall": "首页缺 1 家，详情缺 3 家。筛查 IT之家、快科技、什么值得买和新浪汽车，排除 12 月 6 日才公开的报道及对同一官方帖的转述。"
+            "detailEntries": [
+              {
+                "author": "油城车事",
+                "platform": "汽车之家车家号",
+                "date": "2026-12-01",
+                "url": "https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27018759",
+                "text": "权益发布时区分靛石绿免费选装与 YU7 GT 次月调价。",
+                "scope": "中国市场｜选装政策背景，首批交付前"
+              },
+              {
+                "author": "CNMO",
+                "platform": "CNMO",
+                "date": "2026-12-01",
+                "url": "https://m.cnmo.com/news/823628.html",
+                "text": "列出 12 月下定的起止时间，并把车漆权益与舒享套装及现车金融分别列出。",
+                "scope": "中国市场｜选装政策背景，首批交付前"
+              }
+            ]
           },
           {
             "kind": "users",
             "focus": "中国市场 YU7 靛石绿｜用户公开讨论",
-            "conclusion": "截至本期覆盖日结束，可逐项核验的独立原文样本为零。",
-            "entries": [],
-            "detailEntries": [],
-            "shortfall": "核对汽车之家论坛、IT之家原文评论入口及公开社媒索引。无法同时确认作者、日期、适用范围和原帖的留言未计入。"
+            "conclusion": "配色原帖的评论集中在实车观感、看车和下定条件。12 月 6 日的留言也已补录；这些是车友讨论，未据此推算首批交付满意度。",
+            "entries": [
+              {
+                "author": "hcg2580",
+                "platform": "汽车之家论坛",
+                "date": "2026-12-04",
+                "url": "https://club.autohome.com.cn/bbs/thread/790a59b8a4d33c8d/116909502-1.html#3",
+                "text": "认为靛石绿看起来有质感。",
+                "scope": "中国市场 YU7 靛石绿｜配色讨论"
+              },
+              {
+                "author": "孤夜星风",
+                "platform": "汽车之家论坛",
+                "date": "2026-12-04",
+                "url": "https://club.autohome.com.cn/bbs/thread/790a59b8a4d33c8d/116909502-1.html#5",
+                "text": "希望到实体店看看这款车漆。",
+                "scope": "中国市场 YU7 靛石绿｜看车意向"
+              },
+              {
+                "author": "寒雪飘影",
+                "platform": "汽车之家论坛",
+                "date": "2026-12-06",
+                "url": "https://club.autohome.com.cn/bbs/thread/790a59b8a4d33c8d/116909502-1.html#8",
+                "text": "表达购车意向，但想等预算和金融条件合适。",
+                "scope": "中国市场 YU7 靛石绿｜购车讨论",
+                "timing": "补刊补录"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "萧声萧风深吹过",
+                "platform": "汽车之家论坛",
+                "date": "2026-12-04",
+                "url": "https://club.autohome.com.cn/bbs/thread/790a59b8a4d33c8d/116909502-1.html#4",
+                "text": "询问 12 月具体何时能选到该颜色。",
+                "scope": "中国市场 YU7 靛石绿｜选装时点"
+              },
+              {
+                "author": "士k大夫特大",
+                "platform": "汽车之家论坛",
+                "date": "2026-12-04",
+                "url": "https://club.autohome.com.cn/bbs/thread/790a59b8a4d33c8d/116909502-1.html#6",
+                "text": "看好这款配色，期待看到实车。",
+                "scope": "中国市场 YU7 靛石绿｜看车意向"
+              },
+              {
+                "author": "骑毛驴看海",
+                "platform": "汽车之家论坛",
+                "date": "2026-12-04",
+                "url": "https://club.autohome.com.cn/bbs/thread/790a59b8a4d33c8d/116909502-1.html#2",
+                "text": "觉得配色上新的传播节奏比较低调。",
+                "scope": "中国市场 YU7 靛石绿｜配色传播"
+              }
+            ]
           }
         ]
       },
@@ -156,7 +231,7 @@
           {
             "kind": "market",
             "focus": "中国市场辅助驾驶测评邀约｜媒体报道角度",
-            "conclusion": "报道追溯博主邀约和埃安回应，并注明 N60 先前采用较早路线。",
+            "conclusion": "IT之家记录广汽埃安接受邀约及较早的 N60 试跑；活动组织方次日发帖，明确这轮预告用车为 Ray 7。",
             "entries": [
               {
                 "author": "IT之家",
@@ -165,18 +240,61 @@
                 "date": "2026-12-05",
                 "scope": "中国市场辅助驾驶测评邀约",
                 "text": "报道追溯博主邀约和埃安回应，并注明 N60 先前采用较早路线"
+              },
+              {
+                "author": "智能车研究所",
+                "platform": "新浪微博",
+                "date": "2026-12-06",
+                "url": "https://www.sina.cn/news/detail/5373129840922452.html",
+                "text": "发出同路线直播预告并指明参与车辆为埃安 Ray 7。",
+                "scope": "12 月 6 日｜测试方原帖，Ray 7 与此前 N60 的测试须分别理解",
+                "timing": "补刊补录"
               }
             ],
             "detailEntries": [],
-            "shortfall": "首页缺 1 家，详情缺 3 家。同日能获取完整原文的独立报道仅 IT之家，未把品牌回应或转载另计。"
+            "shortfall": "核验更新至 12 月 8 日。首页 2/2，详情 2/4。同源转载未重复计数。"
           },
           {
             "kind": "users",
             "focus": "中国市场辅助驾驶测评邀约｜用户公开讨论",
-            "conclusion": "截至本期覆盖日结束，可逐项核验的独立原文样本为零。",
-            "entries": [],
-            "detailEntries": [],
-            "shortfall": "核对汽车之家论坛、IT之家原文评论入口及公开社媒索引。无法同时确认作者、日期、适用范围和原帖的留言未计入。"
+            "conclusion": "这里收录 N60 车友在日常道路中的使用背景，读者关心变道时机与不同风格的边界。Ray 7 的同路线实测仍按该车型与录像单独判断。",
+            "entries": [
+              {
+                "author": "上海车友3227708",
+                "platform": "汽车之家论坛",
+                "date": "2026-06-17",
+                "url": "https://club.autohome.com.cn/bbs/thread/0c8247f8de8fd61d/115394275-1.html#2",
+                "text": "分享 N60 610 版本一次在上海中环转高速时未提前变道的经历。",
+                "scope": "埃安 N60 610 版本｜日常辅助驾驶，非 Ray 7 同路线测试"
+              },
+              {
+                "author": "来匆匆5125",
+                "platform": "汽车之家论坛",
+                "date": "2026-10-13",
+                "url": "https://club.autohome.com.cn/bbs/thread/6575a289ef2c7436/116411464-1.html",
+                "text": "关心 N60 三档辅助驾驶风格在高速变道、城区通行等场景的差异。",
+                "scope": "埃安 N60 OTA｜日常功能讨论，非 Ray 7 同路线测试"
+              },
+              {
+                "author": "天津车友mfape6",
+                "platform": "汽车之家论坛",
+                "date": "2026-06-17",
+                "url": "https://club.autohome.com.cn/bbs/thread/0c8247f8de8fd61d/115394275-1.html#1",
+                "text": "认为不宜对辅助驾驶预期过高，激光雷达的存在不足以说明实际表现。",
+                "scope": "埃安 N60｜用车帖讨论，非 Ray 7 同路线测试"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "上海车友1233079",
+                "platform": "汽车之家论坛",
+                "date": "2026-08-28",
+                "url": "https://club.autohome.com.cn/bbs/thread/0a6f4b7a540ad6a5/115951935-1.html#3",
+                "text": "表示从零跑 C11 转到 N60 后，个人感受是辅助驾驶动作更平顺。",
+                "scope": "埃安 N60｜所在车主帖体验，非 Ray 7 同路线测试"
+              }
+            ],
+            "shortfall": "核验更新至 12 月 8 日。首页 3/3，详情 4/6。未计入匿名转述、来源无法定位或与本案例无明确关联的内容。"
           }
         ]
       },
@@ -845,5 +963,6 @@
         ]
       }
     ]
-  }
+  },
+  "feedbackReviewedOn": "2026-12-08"
 }
