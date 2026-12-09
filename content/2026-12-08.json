@@ -1,0 +1,1271 @@
+{
+  "date": "2026-12-08",
+  "leadCount": 2,
+  "readMinutes": 5,
+  "news": [
+    {
+      "id": "zeekr-deliveries-1m-d8",
+      "brand": "极氪",
+      "category": "用户运营",
+      "title": "极氪全球累计交付突破 100 万辆，邀请车主到宁波工厂见证",
+      "eventDate": "2026-12-08",
+      "topics": [
+        "用户运营"
+      ],
+      "facts": "12 月 8 日，极氪在宁波杭州湾智慧工厂举行第 100 万台交付活动，一百多位车主代表参与。11 月底的百万辆节点是量产车下线，本次公布的是全球累计交付。",
+      "detailIntro": [
+        "12 月 8 日，极氪在宁波杭州湾智慧工厂举行第 100 万台交付活动，一百多位车主代表参与。11 月底的百万辆节点是量产车下线，本次公布的是全球累计交付。",
+        "极氪 001 于 2021 年 10 月正式下线、同月开启交付。品牌披露 2026 年 11 月交付 32,879 辆，同比增长 14%，前 11 个月累计交付超过 35 万辆。"
+      ],
+      "caseSummary": "",
+      "sources": [
+        {
+          "id": "766",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/038/766.htm",
+          "publishedOn": "2026-12-08",
+          "label": "阅读交付统计与首台车时间",
+          "supports": "交付统计与首台车时间"
+        },
+        {
+          "id": "photo",
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8yhEcvTq1uG",
+          "publishedOn": "2026-12-08",
+          "label": "阅读第 100 万台交付现场",
+          "supports": "第 100 万台交付现场"
+        },
+        {
+          "id": "wts",
+          "name": "网通社",
+          "url": "https://auto.ifeng.com/c/8yh2JkqcUHc",
+          "publishedOn": "2026-12-08",
+          "label": "阅读车主代表与品牌现场发言",
+          "supports": "车主代表与品牌现场发言"
+        }
+      ],
+      "summarySources": [
+        "766",
+        "photo",
+        "wts"
+      ],
+      "sections": [
+        {
+          "title": "从首台极氪 001 到百万辆交付",
+          "paragraphs": [
+            "2021 年 10 月，首辆极氪 001 下线并开始交付。2026 年 11 月底首先达到第 100 万辆量产车下线，12 月 8 日公布累计交付达到 100 万辆。品牌披露的 11 月交付量为 32,879 辆。"
+          ],
+          "sources": [
+            "766"
+          ]
+        },
+        {
+          "title": "让车主在生产地点参与交付仪式",
+          "paragraphs": [
+            "活动选在宁波杭州湾智慧工厂。网通社称，有一百多位车主代表共同见证。极氪销售公司总经理林杰在现场把下一阶段的重点落到交付质量与服务上。"
+          ],
+          "sources": [
+            "photo",
+            "wts"
+          ]
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "极氪全球累计交付",
+            "conclusion": "四篇均围绕全球累计交付。IT之家提醒量产下线和交付是两个节点，新华社、网通社与 PChome 分别记录交付现场、参与人数和车主运营的意义。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "url": "https://www.ithome.com/1/038/766.htm",
+                "date": "2026-12-08",
+                "scope": "极氪全球累计交付",
+                "text": "把 11 月底第 100 万辆量产车下线和 12 月 8 日全球累计交付分别标记，并列出首款 001 在 2021 年 10 月启动交付。",
+                "platform": "IT之家"
+              },
+              {
+                "author": "新华社",
+                "url": "https://news.ifeng.com/c/8yhEcvTq1uG",
+                "date": "2026-12-08",
+                "scope": "极氪全球累计交付",
+                "text": "用宁波杭州湾智慧工厂的现场照片记录交付仪式，将这一里程碑落实到现场人物和地点。",
+                "platform": "凤凰网"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "网通社",
+                "url": "https://auto.ifeng.com/c/8yh2JkqcUHc",
+                "date": "2026-12-08",
+                "scope": "极氪全球累计交付",
+                "text": "报道百余位车主代表参加，并记下林杰把下一阶段要求落到车辆、交付和服务的发言。",
+                "platform": "凤凰汽车"
+              },
+              {
+                "author": "PChome",
+                "url": "https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27070907",
+                "date": "2026-12-08",
+                "scope": "极氪全球累计交付",
+                "text": "把工厂邀请车主视为持续经营社区的动作，认为跨过百万交付后仍需把规模转成稳定的品牌竞争力。",
+                "platform": "汽车之家车家号"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "中国焕新极氪 001｜较早车主体验与购车讨论",
+            "conclusion": "早期焕新 001 车主记录了选装、提车等待和补贴的关系。回复还追问补贴怎么领，并讨论隔音、座椅和刹车脚感。",
+            "entries": [
+              {
+                "author": "尛龍亽",
+                "url": "https://club.autohome.com.cn/bbs/thread/30db332878f5269c/114232145-1.html",
+                "date": "2026-01-26",
+                "scope": "中国焕新极氪 001｜较早车主体验与购车讨论",
+                "text": "首批下单后因选装大尾翼到 12 月才提车，自称因此错过 1.5 万元置换补贴，最终取得 9,000 元新购补贴。",
+                "platform": "汽车之家论坛"
+              },
+              {
+                "author": "roywong7",
+                "url": "https://club.autohome.com.cn/bbs/thread/30db332878f5269c/114232145-1.html#1",
+                "date": "2026-01-27",
+                "scope": "中国焕新极氪 001｜较早车主体验与购车讨论",
+                "text": "认可隔音有提升，反映后排没有实体遮阳帘、座椅不能电动放倒，觉得躺椅角度不够。",
+                "platform": "汽车之家论坛"
+              },
+              {
+                "author": "稻草人word",
+                "url": "https://club.autohome.com.cn/bbs/thread/30db332878f5269c/114232145-1.html#2",
+                "date": "2026-01-27",
+                "scope": "中国焕新极氪 001｜较早车主体验与购车讨论",
+                "text": "询问帖主如何办理新购补贴。",
+                "platform": "汽车之家论坛",
+                "quote": "新购补贴怎么领"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "ardwjdjkwuw",
+                "url": "https://club.autohome.com.cn/bbs/thread/30db332878f5269c/114232145-1.html#3",
+                "date": "2026-01-28",
+                "scope": "中国焕新极氪 001｜较早车主体验与购车讨论",
+                "text": "自称同为焕新 001 车主，整体认同主帖体验。",
+                "platform": "汽车之家论坛",
+                "quote": "同焕新001车主，比较认同你的观点，车子总体来说算是瑕不掩瑜吧"
+              },
+              {
+                "author": "深圳车友6825329",
+                "url": "https://club.autohome.com.cn/bbs/thread/30db332878f5269c/114232145-1.html#4",
+                "date": "2026-01-28",
+                "scope": "中国焕新极氪 001｜较早车主体验与购车讨论",
+                "text": "评论 001 的交付等待时间。",
+                "platform": "汽车之家论坛",
+                "quote": "001的提车速度都快赶上小米了"
+              },
+              {
+                "author": "Cz宇",
+                "url": "https://club.autohome.com.cn/bbs/thread/30db332878f5269c/114232145-1.html#6",
+                "date": "2026-01-29",
+                "scope": "中国焕新极氪 001｜较早车主体验与购车讨论",
+                "text": "反馈刹车踏板前段的脚感。",
+                "platform": "汽车之家论坛",
+                "quote": "刹车前段总是感觉很软"
+              }
+            ]
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/zeekr-deliveries-1m-d8-1.jpg",
+          "url": "https://x0.ifengimg.com/res/2026/D506578138CBF7CB51DE09E0C1C0C0693DB847FD_size1691_w5185_h3457.jpg",
+          "width": 1350,
+          "height": 900,
+          "alt": "极氪百万辆交付现场",
+          "caption": "极氪百万辆交付现场",
+          "credit": "凤凰网",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/zeekr-deliveries-1m-d8-2.jpg",
+          "url": "https://x0.ifengimg.com/res/2026/62AA2A7D68751143D55238313125539C3DF89C08_size99_w1080_h810.jpg",
+          "width": 1350,
+          "height": 1012,
+          "alt": "宁波杭州湾极氪智慧工厂活动",
+          "caption": "宁波杭州湾极氪智慧工厂活动",
+          "credit": "凤凰网",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "aito-m7-test-drive-d8",
+      "brand": "问界",
+      "category": "零售体验",
+      "title": "问界公布新 M7 全国试驾安排，覆盖 228 座城市、936 家门店",
+      "eventDate": "2026-12-08",
+      "topics": [
+        "零售体验"
+      ],
+      "facts": "12 月 8 日，问界公布新 M7 试驾车陆续到达全国 228 座城市、936 家门店，并确认 12 月 15 日将在深圳举行上市发布会。试驾车到店为当日新增信息，具体门店的体验时间以实际安排为准。",
+      "detailIntro": [
+        "12 月 8 日，问界公布新 M7 试驾车陆续到达全国 228 座城市、936 家门店，并确认 12 月 15 日将在深圳举行上市发布会。试驾车到店为当日新增信息，具体门店的体验时间以实际安排为准。",
+        "新 M7 于 11 月 23 日首发亮相，此前已披露新配色、迎宾电动踏板和 ADS 5 等配置方向。车型申报资料包含纯电和增程两类动力，并提供五座、六座布局。"
+      ],
+      "caseSummary": "",
+      "sources": [
+        {
+          "id": "642",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/038/642.htm",
+          "publishedOn": "2026-12-08",
+          "label": "阅读试驾覆盖、发布会与申报配置",
+          "supports": "试驾覆盖、发布会与申报配置"
+        },
+        {
+          "id": "cns",
+          "name": "中讯社",
+          "url": "https://www.cnsonews.com.cn/auto-news/20261208/25e92b27c2f0cc425e038d221ef7a2c6.html",
+          "publishedOn": "2026-12-08",
+          "label": "阅读预售口径与上市日期",
+          "supports": "预售口径与上市日期"
+        },
+        {
+          "id": "sina",
+          "name": "新浪",
+          "url": "https://www.sina.cn/gc/article/nkcmuzh6001163.html",
+          "publishedOn": "2026-12-08",
+          "label": "阅读媒体试驾与动力版本",
+          "supports": "媒体试驾与动力版本"
+        }
+      ],
+      "summarySources": [
+        "642",
+        "cns",
+        "sina"
+      ],
+      "sections": [
+        {
+          "title": "体验网络从展车推进到试驾车",
+          "paragraphs": [
+            "本次品牌披露 228 座城市、936 家门店陆续收到试驾车。正式上市发布会排在 12 月 15 日深圳，具体车款和提车计划以正式上市信息为准。"
+          ],
+          "sources": [
+            "642",
+            "cns"
+          ]
+        },
+        {
+          "title": "首发设计、车型申报与预售价格",
+          "paragraphs": [
+            "11 月首发披露翡冷翠和暖阳金两款新色。最新报道并列纯电、增程动力和五座、六座布置。中讯社报道的 30.98 万元起是预售价。ADS 5 和面向 L3 的架构分别属于产品技术信息，公开材料中的架构描述不能直接推导出道路使用许可。"
+          ],
+          "sources": [
+            "642",
+            "cns"
+          ]
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "中国市场新 M7｜试驾及预售",
+            "conclusion": "各稿一致写到 12 月 15 日深圳上市。IT之家和车家号突出试驾铺店，中讯社刊载的太平洋汽车稿分列预售版型，数码新声侧重试驾内容。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "url": "https://www.ithome.com/1/038/642.htm",
+                "date": "2026-12-08",
+                "scope": "中国市场新 M7｜试驾及预售",
+                "text": "明确试驾车在 228 座城市、936 家门店陆续到店，申报资料列出纯电、增程和五座、六座布置。",
+                "platform": "IT之家"
+              },
+              {
+                "author": "太平洋汽车",
+                "url": "https://www.cnsonews.com.cn/auto-news/20261208/25e92b27c2f0cc425e038d221ef7a2c6.html",
+                "date": "2026-12-08",
+                "scope": "中国市场新 M7｜试驾及预售",
+                "text": "区分 Max 和 Ultra 预售口径，分别 30.98 万元及 34.98 万元起，并列出五座、六座和两种动力。",
+                "platform": "中讯社"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "数码新声",
+                "url": "https://www.sina.cn/gc/article/nkcmuzh6001163.html",
+                "date": "2026-12-08",
+                "scope": "中国市场新 M7｜试驾及预售",
+                "text": "记录多位博主在 12 月 8 日发布动态测评，报道重点是底盘、悬架和辅助驾驶体验。",
+                "platform": "新浪"
+              },
+              {
+                "author": "汽车之家车家号",
+                "url": "https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27069713",
+                "date": "2026-12-08",
+                "scope": "中国市场新 M7｜试驾及预售",
+                "text": "并列深圳发布会和试驾铺开，把关注点落到潜在买家何时能到店体验。",
+                "platform": "汽车之家"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "中国市场 M7 前序车型自述",
+            "conclusion": "较早的 M7 买家用五座空间、增程或纯电的补能条件筛选版本，到店试驾和跨家庭成员的可用性也影响选择。以下是前序车型的使用经验。",
+            "entries": [
+              {
+                "author": "拖拉机越野0794",
+                "url": "https://club.autohome.com.cn/bbs/thread/45ae546de4ccae48/116187289-1.html",
+                "date": "2026-09-19",
+                "scope": "中国 M7 前序车型｜增程 Max 四驱",
+                "text": "在华为门店偶然试坐后转向问界。他因三口之家用不上第三排而选五座，交付中心代办上牌并讲解车机和保养。",
+                "platform": "汽车之家论坛"
+              },
+              {
+                "author": "mrgwell",
+                "url": "https://club.autohome.com.cn/bbs/thread/c67d40bd855e44db/115778015-1.html",
+                "date": "2026-08-05",
+                "scope": "中国 M7 前序车型｜2026 款增程 Max 五座",
+                "text": "想要四驱大五座和能放平当床的后排，试驾后选择 896 线激光雷达版本，从下单到提车约 20 天。",
+                "platform": "汽车之家论坛"
+              },
+              {
+                "author": "aqk6x3key",
+                "url": "https://club.autohome.com.cn/bbs/thread/5e1772510894388b/115472646-1.html",
+                "date": "2026-06-27",
+                "scope": "中国 M7 前序车型｜纯电车型",
+                "text": "试驾跟车和变道后决定下定，选了后排电视。提车后才发现老人和孩子上下车不方便，后悔没有选电动踏板。",
+                "platform": "汽车之家论坛"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "北京车友9025558",
+                "url": "https://club.autohome.com.cn/bbs/thread/35c2935bb8732b3b/114488777-1.html",
+                "date": "2026-03-04",
+                "scope": "中国 M7 前序车型｜增程 Max 长续航五座",
+                "text": "在鸿蒙智行 App 下订后等车 26 天，通过提前办保险和临牌把当日验车、车机激活及交付压到约一小时。",
+                "platform": "汽车之家论坛"
+              },
+              {
+                "author": "武汉车友8439316",
+                "url": "https://club.autohome.com.cn/bbs/thread/e4c1b307399e39bb/114533059-1.html",
+                "date": "2026-03-10",
+                "scope": "中国 M7 前序车型｜增程 Pro+ 五座",
+                "text": "经常装孩子的玩具车和露营器材。用车后发现三块屏幕不能独立满足不同人的影音需求。",
+                "platform": "汽车之家论坛"
+              },
+              {
+                "author": "迪力木拉提2669",
+                "url": "https://club.autohome.com.cn/bbs/thread/653bf26836c790f7/115872899-1.html",
+                "date": "2026-08-17",
+                "scope": "中国 M7 前序车型｜2026 款增程 Pro+ 四驱五座",
+                "text": "先比过多款家庭 SUV，到店看中珊瑚红和星云红的搭配，验车时特意迎光查看深色漆的橘皮和划痕。",
+                "platform": "汽车之家论坛"
+              }
+            ]
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/aito-m7-test-drive-d8-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/3654ac08-05cf-4bbc-9d80-26be9e25ac05.jpg",
+          "width": 759,
+          "height": 1350,
+          "alt": "问界新 M7 定档物料",
+          "caption": "问界新 M7 定档物料",
+          "credit": "问界／IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/aito-m7-test-drive-d8-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/54fbaa1f-acb7-4fd5-97a9-28443ab3fea7.jpg",
+          "width": 850,
+          "height": 1350,
+          "alt": "问界新 M7 试驾车到店物料",
+          "caption": "问界新 M7 试驾车到店物料",
+          "credit": "问界／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "voyah-wang-yibo-d8",
+      "brand": "岚图",
+      "category": "品牌代言",
+      "title": "岚图官宣王一博出任品牌全球代言人",
+      "eventDate": "2026-12-08",
+      "topics": [
+        "品牌代言"
+      ],
+      "facts": "12 月 8 日，岚图官宣王一博担任品牌全球代言人，合作覆盖品牌层面。同日另有 2027 款岚图泰山上市，官方定价 42.99 万元。",
+      "detailIntro": [
+        "12 月 8 日，岚图官宣王一博担任品牌全球代言人，合作覆盖品牌层面。同日另有 2027 款岚图泰山上市，官方定价 42.99 万元。",
+        "官方代言主视觉把人物与岚图车型同框。网通社报道，泰山推出一款六座 SUV 配置，配套包含一年免费充电的购车福利。"
+      ],
+      "caseSummary": "代言官宣与车型上市同日沟通时，品牌主视觉和单车型权益应分别标注适用对象。",
+      "sources": [
+        {
+          "id": "voy2",
+          "name": "盖世汽车",
+          "url": "https://auto.gasgoo.com/news/202612/8I70480397C109.shtml",
+          "publishedOn": "2026-12-08",
+          "label": "阅读全球代言官宣",
+          "supports": "全球代言官宣"
+        },
+        {
+          "id": "voy",
+          "name": "网通社",
+          "url": "https://www.news18a.com/news/storys_322160.html",
+          "publishedOn": "2026-12-08",
+          "label": "阅读泰山定价与上市权益",
+          "supports": "泰山定价与上市权益"
+        }
+      ],
+      "summarySources": [
+        "voy2",
+        "voy"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "岚图｜本次报道",
+            "conclusion": "12 月 8 日，岚图官宣王一博担任品牌全球代言人，合作覆盖品牌层面。同日另有 2027 款岚图泰山上市，官方定价 42.99 万元。",
+            "entries": [
+              {
+                "author": "盖世汽车",
+                "url": "https://auto.gasgoo.com/news/202612/8I70480397C109.shtml",
+                "date": "2026-12-08",
+                "scope": "岚图｜品牌代言",
+                "text": "官方代言主视觉把人物与岚图车型同框。网通社报道，泰山推出一款六座 SUV 配置，配套包含一年免费充电的购车福利。",
+                "platform": "盖世汽车"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "本次仅收录 1 家直接支持本条事实的报道，距 4 家还差 3 家。"
+          },
+          {
+            "kind": "users",
+            "focus": "岚图｜相关用户原帖",
+            "conclusion": "本期没有收录可核验的相关用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "本次可引用条目 0 条，距 4 条还差 4 条。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/voyah-wang-yibo-d8-1.jpg",
+          "url": "https://n.sinaimg.cn/auto/transform/233/w660h1173/20261208/349f-d044b864cf25f380478861de9372f158.jpg",
+          "width": 759,
+          "height": 1350,
+          "alt": "岚图王一博官宣海报",
+          "caption": "岚图王一博官宣海报",
+          "credit": "岚图／新浪汽车",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "nio-g317-d8",
+      "brand": "蔚来",
+      "category": "用户服务",
+      "title": "蔚来贯通 G317 川藏北线，沿线布局 22 座充换电站",
+      "eventDate": "2026-12-08",
+      "topics": [
+        "用户服务"
+      ],
+      "facts": "蔚来 12 月 8 日宣布，第 98 条加电风景线 G317 川藏北线贯通，从成都到拉萨全长 2,422 公里，沿线布局 22 座充换电站。",
+      "detailIntro": [
+        "蔚来 12 月 8 日宣布，第 98 条加电风景线 G317 川藏北线贯通，从成都到拉萨全长 2,422 公里，沿线布局 22 座充换电站。",
+        "品牌同步公开了成都、都江堰、马尔康、甘孜、昌都、那曲和拉萨等沿线路径。长途车主可据此提前检查站点、补能方式和运营信息。"
+      ],
+      "caseSummary": "服务传播可以把线路总数转成用户能使用的路线图，标出各站位置、补能方式和查询入口。",
+      "sources": [
+        {
+          "id": "938",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/038/938.htm",
+          "publishedOn": "2026-12-08",
+          "label": "阅读线路地图及沿途站点",
+          "supports": "线路地图及沿途站点"
+        }
+      ],
+      "summarySources": [
+        "938"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "蔚来｜本次报道",
+            "conclusion": "蔚来 12 月 8 日宣布，第 98 条加电风景线 G317 川藏北线贯通，从成都到拉萨全长 2,422 公里，沿线布局 22 座充换电站。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "url": "https://www.ithome.com/1/038/938.htm",
+                "date": "2026-12-08",
+                "scope": "蔚来｜用户服务",
+                "text": "品牌同步公开了成都、都江堰、马尔康、甘孜、昌都、那曲和拉萨等沿线路径。长途车主可据此提前检查站点、补能方式和运营信息。",
+                "platform": "IT之家"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "本次仅收录 1 家直接支持本条事实的报道，距 4 家还差 3 家。"
+          },
+          {
+            "kind": "users",
+            "focus": "蔚来｜相关用户原帖",
+            "conclusion": "本期没有收录可核验的相关用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "本次可引用条目 0 条，距 4 条还差 4 条。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/nio-g317-d8-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/d8519f51-6bf4-4ea9-8c7d-52c1498f3dd2.png",
+          "width": 1012,
+          "height": 1350,
+          "alt": "蔚来 G317 川藏北线发布物料",
+          "caption": "蔚来 G317 川藏北线发布物料",
+          "credit": "蔚来／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "vw-aura-l5-d8",
+      "brand": "一汽-大众",
+      "category": "新能源产品",
+      "title": "一汽-大众 ID. AURA L5 被曝计划于 12 月 17 日上市",
+      "eventDate": "2026-12-08",
+      "topics": [
+        "新能源产品"
+      ],
+      "facts": "CnEVPost 12 月 8 日援引汽车媒体消息称，一汽-大众首款 ID. AURA 纯电轿车 L5 计划在 12 月 17 日上市。该报道发布时，一汽-大众官方渠道尚未宣布日期。",
+      "detailIntro": [
+        "CnEVPost 12 月 8 日援引汽车媒体消息称，一汽-大众首款 ID. AURA 纯电轿车 L5 计划在 12 月 17 日上市。该报道发布时，一汽-大众官方渠道尚未宣布日期。",
+        "车型 11 月开放意向预订，99 元意向金可抵 2,000 元购车款。报道列出 580 Plus、Pro、Max 三个版本，区分顶配激光雷达和其他车型。"
+      ],
+      "caseSummary": "车企可在同一车型页面区分意向登记、正式预售和上市时间，便于用户按确定程度理解信息。",
+      "sources": [
+        {
+          "id": "vw",
+          "name": "CnEVPost",
+          "url": "https://cnevpost.com/2026/12/08/faw-vw-to-launch-id-aura-l5-dec-17/",
+          "publishedOn": "2026-12-08",
+          "label": "阅读媒体所获日程、意向权益和版型",
+          "supports": "媒体所获日程、意向权益和版型"
+        }
+      ],
+      "summarySources": [
+        "vw"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "一汽-大众｜本次报道",
+            "conclusion": "CnEVPost 12 月 8 日援引汽车媒体消息称，一汽-大众首款 ID. AURA 纯电轿车 L5 计划在 12 月 17 日上市。该报道发布时，一汽-大众官方渠道尚未宣布日期。",
+            "entries": [
+              {
+                "author": "CnEVPost",
+                "url": "https://cnevpost.com/2026/12/08/faw-vw-to-launch-id-aura-l5-dec-17/",
+                "date": "2026-12-08",
+                "scope": "一汽-大众｜新能源产品",
+                "text": "车型 11 月开放意向预订，99 元意向金可抵 2,000 元购车款。报道列出 580 Plus、Pro、Max 三个版本，区分顶配激光雷达和其他车型。",
+                "platform": "CnEVPost"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "本次仅收录 1 家直接支持本条事实的报道，距 4 家还差 3 家。"
+          },
+          {
+            "kind": "users",
+            "focus": "一汽-大众｜相关用户原帖",
+            "conclusion": "本期没有收录可核验的相关用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "本次可引用条目 0 条，距 4 条还差 4 条。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/vw-aura-l5-d8-1.jpg",
+          "url": "https://cnevpost.com/wp-content/uploads/2026/12/2026120812253676.jpg",
+          "width": 1350,
+          "height": 759,
+          "alt": "一汽-大众 ID. AURA L5 官图",
+          "caption": "一汽-大众 ID. AURA L5 官图",
+          "credit": "一汽-大众／CnEVPost",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "tesla-eu-tad-d8",
+      "brand": "特斯拉",
+      "category": "海外软件",
+      "title": "特斯拉辅助驾驶 v14.3.13 在欧洲逐步推送",
+      "eventDate": "2026-12-08",
+      "topics": [
+        "海外软件"
+      ],
+      "facts": "特斯拉开始向欧洲用户逐步推送 TAD v14.3.13，随车辆固件 2026.45.3.1 上线。本轮增加人工接管原因反馈，并提供无干预里程记录。",
+      "detailIntro": [
+        "特斯拉开始向欧洲用户逐步推送 TAD v14.3.13，随车辆固件 2026.45.3.1 上线。本轮增加人工接管原因反馈，并提供无干预里程记录。",
+        "据报道，欧洲固件与北美同版本仍有功能差异，停车选择和驾驶配置文件等功能未同步开放。软件更新不改变当地许可条件。"
+      ],
+      "caseSummary": "同一软件版本跨地区推送时，可按市场列出适用范围和功能差异，并把用户如何反馈异常写进更新通知。",
+      "sources": [
+        {
+          "id": "350",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/038/350.htm",
+          "publishedOn": "2026-12-08",
+          "label": "阅读欧洲版本功能与地域差异",
+          "supports": "欧洲版本功能与地域差异"
+        }
+      ],
+      "summarySources": [
+        "350"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "特斯拉｜本次报道",
+            "conclusion": "特斯拉开始向欧洲用户逐步推送 TAD v14.3.13，随车辆固件 2026.45.3.1 上线。本轮增加人工接管原因反馈，并提供无干预里程记录。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "url": "https://www.ithome.com/1/038/350.htm",
+                "date": "2026-12-08",
+                "scope": "特斯拉｜海外软件",
+                "text": "据报道，欧洲固件与北美同版本仍有功能差异，停车选择和驾驶配置文件等功能未同步开放。软件更新不改变当地许可条件。",
+                "platform": "IT之家"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "本次仅收录 1 家直接支持本条事实的报道，距 4 家还差 3 家。"
+          },
+          {
+            "kind": "users",
+            "focus": "特斯拉｜相关用户原帖",
+            "conclusion": "本期没有收录可核验的相关用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "本次可引用条目 0 条，距 4 条还差 4 条。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/tesla-eu-tad-d8-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/81bff9f3-c7cc-421c-8a08-489114388cc2.jpg",
+          "width": 1350,
+          "height": 759,
+          "alt": "特斯拉欧洲 TAD 报道配图",
+          "caption": "特斯拉欧洲 TAD 报道配图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "tesla-china-nov-d8",
+      "brand": "特斯拉",
+      "category": "经营与出海",
+      "title": "特斯拉 11 月中国零售 54,591 辆，上海工厂出口 31,138 辆",
+      "eventDate": "2026-12-08",
+      "topics": [
+        "经营与出海"
+      ],
+      "facts": "乘联会 12 月 8 日发布数据。特斯拉 11 月中国零售较上年同期下降约 25.4%，上海工厂出口较上年同期增长约 129.7%。",
+      "detailIntro": [
+        "乘联会 12 月 8 日发布数据。特斯拉 11 月中国零售较上年同期下降约 25.4%，上海工厂出口较上年同期增长约 129.7%。",
+        "CnEVPost 将国内零售和出口相加得到月度批发 85,729 辆。出口占批发约 36.3%，10 月约为 87%。"
+      ],
+      "caseSummary": "同一座工厂同时服务国内和出口市场，品牌汇报应先明确使用零售、出口、批发还是生产口径。",
+      "sources": [
+        {
+          "id": "ts",
+          "name": "CnEVPost",
+          "url": "https://cnevpost.com/2026/12/08/tesla-china-retail-shanghai-plant-exports-nov-2026/",
+          "publishedOn": "2026-12-08",
+          "label": "阅读乘联会数据及地区拆分",
+          "supports": "乘联会数据及地区拆分"
+        }
+      ],
+      "summarySources": [
+        "ts"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "特斯拉｜本次报道",
+            "conclusion": "乘联会 12 月 8 日发布数据。特斯拉 11 月中国零售较上年同期下降约 25.4%，上海工厂出口较上年同期增长约 129.7%。",
+            "entries": [
+              {
+                "author": "CnEVPost",
+                "url": "https://cnevpost.com/2026/12/08/tesla-china-retail-shanghai-plant-exports-nov-2026/",
+                "date": "2026-12-08",
+                "scope": "特斯拉｜经营与出海",
+                "text": "CnEVPost 将国内零售和出口相加得到月度批发 85,729 辆。出口占批发约 36.3%，10 月约为 87%。",
+                "platform": "CnEVPost"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "本次仅收录 1 家直接支持本条事实的报道，距 4 家还差 3 家。"
+          },
+          {
+            "kind": "users",
+            "focus": "特斯拉｜相关用户原帖",
+            "conclusion": "本期没有收录可核验的相关用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "本次可引用条目 0 条，距 4 条还差 4 条。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/tesla-china-nov-d8-1.jpg",
+          "url": "https://cnevpost.com/wp-content/uploads/2026/12/2026120807400774.jpg",
+          "width": 1350,
+          "height": 765,
+          "alt": "特斯拉中国零售与出口报道配图",
+          "caption": "特斯拉中国零售与出口报道配图",
+          "credit": "CnEVPost",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-tt-30k-d8",
+      "brand": "吉利银河",
+      "category": "用户交付",
+      "title": "吉利银河 TT 上市 88 天累计交付超过 3 万辆",
+      "eventDate": "2026-12-08",
+      "topics": [
+        "用户交付"
+      ],
+      "facts": "CarNewsChina 12 月 8 日报道，吉利银河 TT 上市 88 天累计交付突破 3 万辆。该车上市时推出五个版本，当时限时售价为 12.99 万至 18.59 万元。",
+      "detailIntro": [
+        "CarNewsChina 12 月 8 日报道，吉利银河 TT 上市 88 天累计交付突破 3 万辆。该车上市时推出五个版本，当时限时售价为 12.99 万至 18.59 万元。",
+        "银河 TT 采用掀背式造型，提供单电机与双电机车型。不同版本的续航、动力和辅助驾驶方案不同，历史上市权益按当时口径理解。"
+      ],
+      "caseSummary": "交付节点适合配合明确的上市时间和版本范围，后续可用交付周期及车主版本偏好检验增长来源。",
+      "sources": [
+        {
+          "id": "tt",
+          "name": "CarNewsChina",
+          "url": "https://carnewschina.com/2026/12/08/geely-galaxy-tt-tops-30000-deliveries-in-88-days-after-launch/",
+          "publishedOn": "2026-12-08",
+          "label": "阅读交付节点与车型背景",
+          "supports": "交付节点与车型背景"
+        }
+      ],
+      "summarySources": [
+        "tt"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "吉利银河｜本次报道",
+            "conclusion": "CarNewsChina 12 月 8 日报道，吉利银河 TT 上市 88 天累计交付突破 3 万辆。该车上市时推出五个版本，当时限时售价为 12.99 万至 18.59 万元。",
+            "entries": [
+              {
+                "author": "CarNewsChina",
+                "url": "https://carnewschina.com/2026/12/08/geely-galaxy-tt-tops-30000-deliveries-in-88-days-after-launch/",
+                "date": "2026-12-08",
+                "scope": "吉利银河｜用户交付",
+                "text": "银河 TT 采用掀背式造型，提供单电机与双电机车型。不同版本的续航、动力和辅助驾驶方案不同，历史上市权益按当时口径理解。",
+                "platform": "CarNewsChina"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "本次仅收录 1 家直接支持本条事实的报道，距 4 家还差 3 家。"
+          },
+          {
+            "kind": "users",
+            "focus": "吉利银河｜相关用户原帖",
+            "conclusion": "本期没有收录可核验的相关用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "本次可引用条目 0 条，距 4 条还差 4 条。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/galaxy-tt-30k-d8-1.jpg",
+          "url": "https://carnewschina.com/wp-content/uploads/2026/12/e59bbee78987-41-scaled-e1796692176548_webhook_1500x900_q85_1796692468.jpg",
+          "width": 1350,
+          "height": 757,
+          "alt": "吉利银河 TT 交付报道配图",
+          "caption": "吉利银河 TT 交付报道配图",
+          "credit": "CarNewsChina",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "byd-europe-registrations-d8",
+      "brand": "比亚迪",
+      "category": "海外经营",
+      "title": "比亚迪 11 月在英德意西四国注册量超过特斯拉，插混贡献主要增量",
+      "eventDate": "2026-12-08",
+      "topics": [
+        "海外经营"
+      ],
+      "facts": "CarNewsChina 汇总四国 11 月注册统计。比亚迪在英国、德国、意大利、西班牙的全动力车注册总量分别超过特斯拉。德国、意大利和西班牙拆分动力后，特斯拉纯电注册量仍高于比亚迪。",
+      "detailIntro": [
+        "CarNewsChina 汇总四国 11 月注册统计。比亚迪在英国、德国、意大利、西班牙的全动力车注册总量分别超过特斯拉。德国、意大利和西班牙拆分动力后，特斯拉纯电注册量仍高于比亚迪。",
+        "德国 KBA 数据显示，比亚迪注册 3,022 辆纯电和 4,658 辆插混，特斯拉注册 6,292 辆纯电。比亚迪德国销量较高的车型中，Seal U 主要由插混版本贡献。"
+      ],
+      "caseSummary": "海外汇报可以同时保留全动力、纯电和插混数据，并注明涉及的国家，便于看清各地需求由什么产品带动。",
+      "sources": [
+        {
+          "id": "byd",
+          "name": "CarNewsChina",
+          "url": "https://carnewschina.com/2026/12/08/byd-outsold-tesla-in-four-european-markets-in-november-2026/",
+          "publishedOn": "2026-12-08",
+          "label": "阅读四国注册数据与动力分项",
+          "supports": "四国注册数据与动力分项"
+        }
+      ],
+      "summarySources": [
+        "byd"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "比亚迪｜本次报道",
+            "conclusion": "CarNewsChina 汇总四国 11 月注册统计。比亚迪在英国、德国、意大利、西班牙的全动力车注册总量分别超过特斯拉。德国、意大利和西班牙拆分动力后，特斯拉纯电注册量仍高于比亚迪。",
+            "entries": [
+              {
+                "author": "CarNewsChina",
+                "url": "https://carnewschina.com/2026/12/08/byd-outsold-tesla-in-four-european-markets-in-november-2026/",
+                "date": "2026-12-08",
+                "scope": "比亚迪｜海外经营",
+                "text": "德国 KBA 数据显示，比亚迪注册 3,022 辆纯电和 4,658 辆插混，特斯拉注册 6,292 辆纯电。比亚迪德国销量较高的车型中，Seal U 主要由插混版本贡献。",
+                "platform": "CarNewsChina"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "本次仅收录 1 家直接支持本条事实的报道，距 4 家还差 3 家。"
+          },
+          {
+            "kind": "users",
+            "focus": "比亚迪｜相关用户原帖",
+            "conclusion": "本期没有收录可核验的相关用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "本次可引用条目 0 条，距 4 条还差 4 条。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/byd-europe-registrations-d8-1.jpg",
+          "url": "https://carnewschina.com/wp-content/uploads/2026/12/byd-seal-u-e6b5b7e5a496e5ae98e7bd91-01.jpg",
+          "width": 1350,
+          "height": 759,
+          "alt": "比亚迪 Seal U 欧洲车型资料",
+          "caption": "比亚迪 Seal U 欧洲车型资料",
+          "credit": "CarNewsChina",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "vw-golf-platform-d8",
+      "brand": "大众汽车",
+      "category": "海外产品策略",
+      "title": "媒体披露下一代大众高尔夫或保留燃油动力与 GTI",
+      "eventDate": "2026-12-08",
+      "topics": [
+        "海外产品策略"
+      ],
+      "facts": "汽车之家 12 月 8 日援引外媒消息称，大众或继续保留燃油版高尔夫及 GTI 路线，未来车型可能沿用 MQB Evo 平台。",
+      "detailIntro": [
+        "汽车之家 12 月 8 日援引外媒消息称，大众或继续保留燃油版高尔夫及 GTI 路线，未来车型可能沿用 MQB Evo 平台。",
+        "报道提及下一代车型有望继续保留经典两厢轮廓，并参考第四代高尔夫的设计元素。上市及生产地点仍属于媒体披露的方案。"
+      ],
+      "caseSummary": "经典车型转型值得追踪动力路线与设计识别资产如何共存，后续以品牌的正式产品规划核对。",
+      "sources": [
+        {
+          "id": "golf",
+          "name": "汽车之家",
+          "url": "https://www.autohome.com.cn/news/202612/1318920.html",
+          "publishedOn": "2026-12-08",
+          "label": "阅读媒体披露的动力与设计方向",
+          "supports": "媒体披露的动力与设计方向"
+        }
+      ],
+      "summarySources": [
+        "golf"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "大众汽车｜本次报道",
+            "conclusion": "汽车之家 12 月 8 日援引外媒消息称，大众或继续保留燃油版高尔夫及 GTI 路线，未来车型可能沿用 MQB Evo 平台。",
+            "entries": [
+              {
+                "author": "汽车之家",
+                "url": "https://www.autohome.com.cn/news/202612/1318920.html",
+                "date": "2026-12-08",
+                "scope": "大众汽车｜海外产品策略",
+                "text": "报道提及下一代车型有望继续保留经典两厢轮廓，并参考第四代高尔夫的设计元素。上市及生产地点仍属于媒体披露的方案。",
+                "platform": "汽车之家"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "本次仅收录 1 家直接支持本条事实的报道，距 4 家还差 3 家。"
+          },
+          {
+            "kind": "users",
+            "focus": "大众汽车｜相关用户原帖",
+            "conclusion": "本期没有收录可核验的相关用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "本次可引用条目 0 条，距 4 条还差 4 条。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/vw-golf-platform-d8-1.jpg",
+          "url": "https://www2.autoimg.cn/chejiahaodfs/g34/M02/D2/34/620x0_1_autohomecar__ChxpV2sXckKAdo_gAAB5d5Ox9tg042.jpg",
+          "width": 1350,
+          "height": 757,
+          "alt": "下一代高尔夫报道参考图",
+          "caption": "下一代高尔夫报道参考图",
+          "credit": "汽车之家",
+          "label": "查看原始配图"
+        }
+      ]
+    }
+  ],
+  "cross": [
+    {
+      "id": "nintendo-music-recap-d8",
+      "brand": "任天堂",
+      "category": "会员营销",
+      "title": "任天堂上线 Nintendo Music 年度回顾，可保存个人前十曲目",
+      "eventDate": "2026-12-08",
+      "topics": [
+        "会员营销"
+      ],
+      "facts": "12 月 8 日，任天堂向符合播放记录要求的 Nintendo Switch Online 会员开放年度回顾，提供收听时长、热门曲目和一键保存个人前十歌单。",
+      "detailIntro": [
+        "12 月 8 日，任天堂向符合播放记录要求的 Nintendo Switch Online 会员开放年度回顾，提供收听时长、热门曲目和一键保存个人前十歌单。",
+        "个人统计采用 1 月 1 日至 11 月 30 日的数据。品牌同时提供官方年度选集，回顾入口通过手机、平板和电脑访问。"
+      ],
+      "caseSummary": "汽车品牌可把车主主动授权的年度出行记录转成可保存的用车纪念，明示统计方法和关闭分享的方式，形成服务记忆。",
+      "sources": [
+        {
+          "id": "560",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/038/560.htm",
+          "publishedOn": "2026-12-08",
+          "label": "阅读年度回顾功能与统计范围",
+          "supports": "年度回顾功能与统计范围"
+        },
+        {
+          "id": "nt",
+          "name": "任天堂",
+          "url": "https://www.nintendo.com/us/whatsnew/listen-back-on-2026-with-nintendo-music/",
+          "publishedOn": "2026-12-08",
+          "label": "阅读官方活动入口",
+          "supports": "官方活动入口"
+        }
+      ],
+      "summarySources": [
+        "560",
+        "nt"
+      ],
+      "why": "汽车品牌可把车主主动授权的年度出行记录转成可保存的用车纪念，明示统计方法和关闭分享的方式，形成服务记忆。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "任天堂｜本次报道",
+            "conclusion": "12 月 8 日，任天堂向符合播放记录要求的 Nintendo Switch Online 会员开放年度回顾，提供收听时长、热门曲目和一键保存个人前十歌单。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "url": "https://www.ithome.com/1/038/560.htm",
+                "date": "2026-12-08",
+                "scope": "任天堂｜会员营销",
+                "text": "个人统计采用 1 月 1 日至 11 月 30 日的数据。品牌同时提供官方年度选集，回顾入口通过手机、平板和电脑访问。",
+                "platform": "IT之家"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "任天堂｜相关用户原帖",
+            "conclusion": "本期没有收录可核验的相关用户原帖。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/nintendo-music-recap-d8-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/9dd3cc51-68bb-40c1-ad9a-0b3d82a6b372.png",
+          "width": 1350,
+          "height": 753,
+          "alt": "Nintendo Music 年度回顾物料",
+          "caption": "Nintendo Music 年度回顾物料",
+          "credit": "任天堂／IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/nintendo-music-recap-d8-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/28f96f8e-d489-40b8-b8a9-61272257cde8.png",
+          "width": 1350,
+          "height": 757,
+          "alt": "年度回顾界面",
+          "caption": "年度回顾界面",
+          "credit": "任天堂／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "1688-trade-event-d8",
+      "brand": "1688",
+      "category": "零售平台",
+      "title": "1688 重启商人节，用 1 元拿样切入商家年终换供",
+      "eventDate": "2026-12-08",
+      "topics": [
+        "零售平台"
+      ],
+      "facts": "1688 于 12 月 8 日开始年终采购活动预热，计划 12 月 15 日正式启动。平台面向批发、找厂和定制采购，推出 1 元拿样、跨店满减和分行业包邮。",
+      "detailIntro": [
+        "1688 于 12 月 8 日开始年终采购活动预热，计划 12 月 15 日正式启动。平台面向批发、找厂和定制采购，推出 1 元拿样、跨店满减和分行业包邮。",
+        "平台将低成本试样与后续询价、试单和复购接起来。活动返场计划排在 12 月 16 至 18 日，包邮门槛按行业设 200、500 和 1,000 元三档。"
+      ],
+      "caseSummary": "车企企业客户、授权经销商和改装合作方引入新产品时，可以有明确的先试后签流程，把体验、报价适用范围和后续服务接起来。",
+      "sources": [
+        {
+          "id": "434",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/038/434.htm",
+          "publishedOn": "2026-12-08",
+          "label": "阅读活动时间、拿样与采购组织",
+          "supports": "活动时间、拿样与采购组织"
+        }
+      ],
+      "summarySources": [
+        "434"
+      ],
+      "why": "车企企业客户、授权经销商和改装合作方引入新产品时，可以有明确的先试后签流程，把体验、报价适用范围和后续服务接起来。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "1688｜本次报道",
+            "conclusion": "1688 于 12 月 8 日开始年终采购活动预热，计划 12 月 15 日正式启动。平台面向批发、找厂和定制采购，推出 1 元拿样、跨店满减和分行业包邮。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "url": "https://www.ithome.com/1/038/434.htm",
+                "date": "2026-12-08",
+                "scope": "1688｜零售平台",
+                "text": "平台将低成本试样与后续询价、试单和复购接起来。活动返场计划排在 12 月 16 至 18 日，包邮门槛按行业设 200、500 和 1,000 元三档。",
+                "platform": "IT之家"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "1688｜相关用户原帖",
+            "conclusion": "本期没有收录可核验的相关用户原帖。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/1688-trade-event-d8-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/6fc7228b-a608-4169-8657-9f72513e395a.png",
+          "width": 1350,
+          "height": 1012,
+          "alt": "1688 商人节活动物料",
+          "caption": "1688 商人节活动物料",
+          "credit": "1688／IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/1688-trade-event-d8-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/e2a81169-631b-42cf-a507-84230c9eb1d0.jpg",
+          "width": 1350,
+          "height": 832,
+          "alt": "商人节报道配图",
+          "caption": "商人节报道配图",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "bosideng-xjtlu-d8",
+      "brand": "波司登 × 西交利物浦大学",
+      "category": "联合品牌",
+      "title": "波司登与西交利物浦大学推出联名羽绒服",
+      "eventDate": "2026-12-08",
+      "topics": [
+        "联合品牌"
+      ],
+      "facts": "12 月 8 日，扬子晚报报道西交利物浦大学与波司登推出联名羽绒服，把校园文化元素放进可日常穿着的联合产品。",
+      "detailIntro": [
+        "12 月 8 日，扬子晚报报道西交利物浦大学与波司登推出联名羽绒服，把校园文化元素放进可日常穿着的联合产品。",
+        "2026 年既是西浦建校 20 周年，也是波司登成立 50 周年。西浦纪念品商店参与推出轻暖立领羽绒服、立领马甲和连帽中长款三款产品，均为绒子含量 90% 的鸭绒。"
+      ],
+      "caseSummary": "车企与高校或城市机构做联名时，可以先确定用户会重复使用的物件和场景，再从设计上保留合作双方可识别的元素。",
+      "sources": [
+        {
+          "id": "coat",
+          "name": "扬子晚报",
+          "url": "https://www.yangtse.com/news/jiangsu/suzhou/202612/t20261208_420368.html",
+          "publishedOn": "2026-12-08",
+          "label": "阅读校企联名与产品设计",
+          "supports": "校企联名与产品设计"
+        }
+      ],
+      "summarySources": [
+        "coat"
+      ],
+      "why": "车企与高校或城市机构做联名时，可以先确定用户会重复使用的物件和场景，再从设计上保留合作双方可识别的元素。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "波司登 × 西交利物浦大学｜本次报道",
+            "conclusion": "12 月 8 日，扬子晚报报道西交利物浦大学与波司登推出联名羽绒服，把校园文化元素放进可日常穿着的联合产品。",
+            "entries": [
+              {
+                "author": "扬子晚报",
+                "url": "https://www.yangtse.com/news/jiangsu/suzhou/202612/t20261208_420368.html",
+                "date": "2026-12-08",
+                "scope": "波司登 × 西交利物浦大学｜联合品牌",
+                "text": "2026 年既是西浦建校 20 周年，也是波司登成立 50 周年。西浦纪念品商店参与推出轻暖立领羽绒服、立领马甲和连帽中长款三款产品，均为绒子含量 90% 的鸭绒。",
+                "platform": "扬子晚报"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "波司登 × 西交利物浦大学｜相关用户原帖",
+            "conclusion": "本期没有收录可核验的相关用户原帖。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/bosideng-xjtlu-d8-1.jpg",
+          "url": "https://imgcdn.yzwb.net/1796724774444fcapp_535483de-28e5-4810-8ad5-b8f06285656b_1796720743882coverWaterMark.jpg",
+          "width": 1350,
+          "height": 877,
+          "alt": "波司登 × 西浦羽绒服联名报道配图",
+          "caption": "波司登 × 西浦羽绒服联名报道配图",
+          "credit": "扬子晚报",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/bosideng-xjtlu-d8-2.jpg",
+          "url": "https://imgcdn.yzwb.net/1796724774507fcapp_84084204-a224-4567-babc-d3c5dc40fe05_1796720743886coverWaterMark.jpg",
+          "width": 1350,
+          "height": 883,
+          "alt": "波司登 × 西浦第二张联名配图",
+          "caption": "波司登 × 西浦第二张联名配图",
+          "credit": "扬子晚报",
+          "label": "查看原始配图"
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "points": [
+      {
+        "title": "发布前的试驾与买家的试错成本",
+        "text": "问界提前公布试驾覆盖，1688 用 1 元拿样降低首次尝试成本。两个案例都将传播落到预约、体验和决策。车企可同步设计门店排期、可试版本和反馈回填，再观察体验到下定之间最常卡在哪些信息。",
+        "cases": [
+          {
+            "id": "aito-m7-test-drive-d8",
+            "sources": [
+              "642"
+            ]
+          },
+          {
+            "id": "1688-trade-event-d8",
+            "sources": [
+              "434"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "里程碑与日常服务可以形成相互印证",
+        "text": "极氪选择让车主进入交付现场，蔚来把补能扩张变成一条可查询的出行路线。品牌长期跟踪应保留可复查的交付与服务口径，也应收集车主实际经历，便于区分规模增长和体验变化。",
+        "cases": [
+          {
+            "id": "zeekr-deliveries-1m-d8",
+            "sources": [
+              "766"
+            ]
+          },
+          {
+            "id": "nio-g317-d8",
+            "sources": [
+              "938"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "海外经营更需要按市场与动力拆分",
+        "text": "比亚迪的四国注册增长部分来自插混，特斯拉上海工厂出口与中国零售变化方向不同。面向总部的月报宜同时列出国家、动力路线与零售或出口口径，形成下个月的可比基线。",
+        "cases": [
+          {
+            "id": "byd-europe-registrations-d8",
+            "sources": [
+              "byd"
+            ]
+          },
+          {
+            "id": "tesla-china-nov-d8",
+            "sources": [
+              "ts"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
