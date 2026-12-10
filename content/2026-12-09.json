@@ -1,0 +1,1212 @@
+{
+  "date": "2026-12-09",
+  "leadCount": 2,
+  "readMinutes": 5,
+  "news": [
+    {
+      "id": "li-mega-hong-kong-d9",
+      "brand": "理想汽车",
+      "category": "右舵市场与渠道",
+      "title": "理想汽车进入香港，右舵 MEGA 售 104.88 万港元",
+      "eventDate": "2026-12-09",
+      "topics": [
+        "右舵市场与渠道"
+      ],
+      "facts": "12 月 9 日，理想汽车在香港发布右舵版 MEGA，公布售价 104.88 万港元。香港首家门店同步在九龙湾 MegaBox 开业，由仁孚集团参与在地经营。",
+      "detailIntro": [
+        "12 月 9 日，理想汽车在香港发布右舵版 MEGA，公布售价 104.88 万港元。香港首家门店同步在九龙湾 MegaBox 开业，由仁孚集团参与在地经营。",
+        "车型针对右舵市场开发了后视镜、充电接口及通信服务。香港版本配备 CCS Type 2 接口，支持 11 kW 交流充电。"
+      ],
+      "caseSummary": "",
+      "sources": [
+        {
+          "id": "lis",
+          "name": "理想汽车",
+          "url": "https://www.sina.cn/news/detail/5374304852116462.html",
+          "publishedOn": "2026-12-09",
+          "label": "阅读香港发布与门店公告",
+          "supports": "香港发布与门店公告"
+        },
+        {
+          "id": "lihk",
+          "name": "香港商报",
+          "url": "https://www.hkcd.com/hkcdweb/content/2026/12/09/content_8789842.html",
+          "publishedOn": "2026-12-09",
+          "label": "阅读经销与本地适配",
+          "supports": "经销与本地适配"
+        },
+        {
+          "id": "linbd",
+          "name": "每日经济新闻",
+          "url": "https://www.nbd.com.cn/articles/2026-12-09/4673745.html",
+          "publishedOn": "2026-12-09",
+          "label": "阅读充电标准与出海规划",
+          "supports": "充电标准与出海规划"
+        }
+      ],
+      "summarySources": [
+        "lis",
+        "lihk",
+        "linbd"
+      ],
+      "sections": [
+        {
+          "title": "香港发布、门店与服务",
+          "paragraphs": [
+            "12 月 9 日香港品牌首秀公布 104.88 万港元售价，九龙湾 MegaBox 首店同日开业。仁孚集团通过富迪汽车承担品牌推广、新车销售和售后服务。"
+          ],
+          "sources": [
+            "lis",
+            "lihk",
+            "linbd"
+          ]
+        },
+        {
+          "title": "右舵车对哪些环节做了本地适配",
+          "paragraphs": [
+            "香港商报记录了后视镜、充电标准、安全认证和气候调校。每日经济新闻补充，车辆采用 CCS Type 2 接口和 11 kW 交流充电，电源插座、车机语言和车载 SIM 卡服务也有属地适配。",
+            "这一车型已在 12 月 1 日泰国国际车展亮相。香港商报引述理想管理层预计 2027 年中在港推出右舵 i6，属于后续计划。"
+          ],
+          "sources": [
+            "lihk",
+            "linbd"
+          ]
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "香港版右舵 MEGA",
+            "conclusion": "报道均确认售价为 104.88 万港元及九龙湾首店。香港商报写到经销和工程适配，每日经济新闻给出充电规格，观点网跟进在港产品计划。",
+            "entries": [
+              {
+                "author": "香港商报",
+                "platform": "香港商报",
+                "url": "https://www.hkcd.com/hkcdweb/content/2026/12/09/content_8789842.html",
+                "date": "2026-12-09",
+                "scope": "香港版右舵 MEGA",
+                "text": "说明仁孚集团承担本地销售和售后，并列出右舵开发所涉及的后视镜、充电、认证和气候调校。"
+              },
+              {
+                "author": "每日经济新闻",
+                "platform": "每日经济新闻",
+                "url": "https://www.nbd.com.cn/articles/2026-12-09/4673745.html",
+                "date": "2026-12-09",
+                "scope": "香港版右舵 MEGA",
+                "text": "补充 CCS Type 2、11 kW 交流充电，并把香港开业与泰国首秀、当地交付安排以及亚太经销商布局放在同条时间线上。"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "观点网",
+                "platform": "观点网",
+                "url": "https://www.guandian.hk/article/20261209/10094294.html",
+                "date": "2026-12-09",
+                "scope": "香港版右舵 MEGA",
+                "text": "将香港首发车型与下一步拟引入的右舵 i6 放在一起，说明品牌后续会覆盖更广的家庭价格段。"
+              }
+            ],
+            "shortfall": "详情收录 3 家独立媒体，距目标还差 1 家。品牌官宣单列为事件来源，12 月 10 日发出的星岛报道未纳入本期样本。"
+          },
+          {
+            "kind": "users",
+            "focus": "香港售价讨论与内地左舵车主自述",
+            "conclusion": "香港售价引发高端定价讨论。内地较早车型样本涉及交付安排、储物和座舱使用，具体版本已标出。",
+            "entries": [
+              {
+                "author": "我是HYK",
+                "platform": "新浪微博",
+                "url": "https://www.sina.cn/news/detail/5374255970912017.html",
+                "date": "2026-12-09",
+                "scope": "香港版右舵 MEGA｜价格评论",
+                "text": "发帖者认为香港价格已经进入百万级豪华车范围。",
+                "quote": "理想 MEGA 在香港真贵啊，这落地真是百万豪车了"
+              },
+              {
+                "author": "聊城车友wmp01b",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/thread/8bdedc8d48a8c784/116784541-1.html",
+                "date": "2026-11-21",
+                "scope": "中国内地版 MEGA｜较早车主与选购讨论",
+                "text": "发帖者说车到后十多天没提，后来被告知该车已交给其他买家，询问是否需要重新排产。"
+              },
+              {
+                "author": "Cr桔子",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/thread/bbe1ce5d8e151a5b/107776682-1.html",
+                "date": "2024-03-14",
+                "scope": "中国内地版 MEGA｜较早车主与选购讨论｜早期款",
+                "text": "提车帖逐项记录车门储物、座椅加热和应急开门细节，认为车载冰箱容量比预期大。"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "少府就是我",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/thread/bbe1ce5d8e151a5b/107776682-1.html#3",
+                "date": "2024-03-14",
+                "scope": "中国内地版 MEGA｜较早车主与选购讨论｜早期购车评价",
+                "text": "在早期内地车主提车帖下，对当时车型的价格给出正向判断。",
+                "quote": "这车其实值这个价"
+              }
+            ],
+            "shortfall": "详情可核验 4 条，距目标还差 2 条。只纳入能定位原帖的香港价格评论与标明适用范围的内地早期资料。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/li-mega-hong-kong-d9-1.jpg",
+          "url": "https://wx4.sinaimg.cn/middle/006y8J29gy1ijuvbj0ldsj3694463u18.jpg",
+          "width": 1350,
+          "height": 900,
+          "alt": "理想汽车香港品牌发布物料",
+          "caption": "理想汽车香港品牌发布物料",
+          "credit": "理想汽车／新浪",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/li-mega-hong-kong-d9-2.jpg",
+          "url": "https://wx4.sinaimg.cn/middle/006y8J29gy1ijuvbhcsb8j34bi2vou10.jpg",
+          "width": 1350,
+          "height": 900,
+          "alt": "右舵 MEGA 香港上市资料",
+          "caption": "右舵 MEGA 香港上市资料",
+          "credit": "理想汽车／新浪",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "geely-galaxy-m8-d9",
+      "brand": "吉利银河",
+      "category": "旗舰上市",
+      "title": "吉利银河 M8 上市，四款大五座插混的限时先享价 16.98 万元起",
+      "eventDate": "2026-12-09",
+      "topics": [
+        "旗舰上市"
+      ],
+      "facts": "12 月 9 日，吉利推出银河 M8 四款配置，官方市场指导价 17.98 万至 22.58 万元，限时先享指导价 16.98 万至 21.58 万元。两驱车型提供 230 和 360 公里纯电续航口径，三电机四驱车型为 330 公里。",
+      "detailIntro": [
+        "12 月 9 日，吉利推出银河 M8 四款配置，官方市场指导价 17.98 万至 22.58 万元，限时先享指导价 16.98 万至 21.58 万元。两驱车型提供 230 和 360 公里纯电续航口径，三电机四驱车型为 330 公里。",
+        "银河 M8 采用插混动力和大五座布局。上市报道分别公开了两驱、四驱的性能差异及限时权益的锁单、付款和提车条件。"
+      ],
+      "caseSummary": "",
+      "sources": [
+        {
+          "id": "498",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/039/498.htm",
+          "publishedOn": "2026-12-09",
+          "label": "阅读四款配置与定价",
+          "supports": "四款配置与定价"
+        },
+        {
+          "id": "m8s",
+          "name": "新浪汽车",
+          "url": "https://auto.sina.com.cn/newcar/2026-12-09/detail-inkchqrp7046641.shtml",
+          "publishedOn": "2026-12-09",
+          "label": "阅读权益条件与动力版本",
+          "supports": "权益条件与动力版本"
+        },
+        {
+          "id": "m8a",
+          "name": "汽车之家",
+          "url": "https://www.autohome.com.cn/news/202612/1318950.html",
+          "publishedOn": "2026-12-09",
+          "label": "阅读上市与座舱细节",
+          "supports": "上市与座舱细节"
+        }
+      ],
+      "summarySources": [
+        "498",
+        "m8s",
+        "m8a"
+      ],
+      "sections": [
+        {
+          "title": "四款配置分别怎么定价",
+          "paragraphs": [
+            "230 两驱激光版指导价／限时先享价为 17.98／16.98 万元，360 两驱激光版为 18.98／17.98 万元，360 两驱旗舰版为 19.98／18.98 万元，330 三电机四驱旗舰+版为 22.58／21.58 万元。"
+          ],
+          "sources": [
+            "498"
+          ]
+        },
+        {
+          "title": "哪些权益有截止日期，哪些参数跟配置有关",
+          "paragraphs": [
+            "新浪汽车将限时先享价对应到 12 月 31 日前下订并锁单，并说明对应上市权益还要求 12 月 31 日（含）前完成尾款支付和提车。6000 元购置税补贴、4000 元保险补贴与适用于置换用户的 5000 元补贴需分别看资格。",
+            "两款 360 版的 CLTC 综合续航最高为 1560 公里。330 三电机四驱版的 CLTC 纯电续航为 330 公里、综合 1375 公里，最大功率 640 kW。"
+          ],
+          "sources": [
+            "m8s",
+            "m8a"
+          ]
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "中国银河 M8｜12 月 9 日上市",
+            "conclusion": "各稿均写到四款车型和 16.98 万元限时起价。版型、真正可享权益的截止日以及座舱布局，是报道之间有用的补充。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/039/498.htm",
+                "date": "2026-12-09",
+                "scope": "中国银河 M8｜12 月 9 日上市",
+                "text": "逐款对照指导价与限时先享价，区分 230、360 两驱和 330 四驱。"
+              },
+              {
+                "author": "新浪汽车",
+                "platform": "新浪汽车",
+                "url": "https://auto.sina.com.cn/newcar/2026-12-09/detail-inkchqrp7046641.shtml",
+                "date": "2026-12-09",
+                "scope": "中国银河 M8｜12 月 9 日上市",
+                "text": "说明 12 月 31 日锁单、付尾款和提车等权益条件，并分别列出税费、保险和置换补贴。"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "汽车之家",
+                "platform": "汽车之家",
+                "url": "https://www.autohome.com.cn/news/202612/1318950.html",
+                "date": "2026-12-09",
+                "scope": "中国银河 M8｜12 月 9 日上市",
+                "text": "用二排最大躺倒角、双腿托和座舱两种内饰颜色说明大五座的空间与舒适定位。"
+              },
+              {
+                "author": "盖世汽车",
+                "platform": "盖世汽车",
+                "url": "https://auto.gasgoo.com/news/202612/9I70480589C107.shtml",
+                "date": "2026-12-09",
+                "scope": "中国银河 M8｜12 月 9 日上市",
+                "text": "核对四款版型的官方指导价与限时先享价区间，并记录车型的发布定位。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "银河 M8 中国预售期｜独立车评作者购车建议",
+            "conclusion": "公开的预售观点主要讨论五座和六座的取舍，以及最终价格与权益如何一起比较。已收录的是作者自己的购车分析。",
+            "entries": [
+              {
+                "author": "中越侃车",
+                "platform": "汽车之家车家号",
+                "url": "https://chejiahao.m.autohome.com.cn/info/27067457",
+                "date": "2026-12-08",
+                "scope": "银河 M8 中国预售｜购车分析",
+                "text": "作者认为大五座适合很少用第三排、但常装婴儿车或露营装备的家庭，并建议买家到店体验底盘和隔音。"
+              },
+              {
+                "author": "车坛显眼包",
+                "platform": "汽车之家车家号",
+                "url": "https://chejiahao.m.autohome.com.cn/info/27073422",
+                "date": "2026-12-09",
+                "scope": "银河 M8 上市前｜购车分析",
+                "text": "作者认为应把当晚正式价与预售权益放在同一张价表里比较，并提醒家庭用户核对实际到手条件。"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "首页和详情各收录 2 条，分别距目标还差 1 条和 4 条。检查汽车之家车家号和什么值得买，重复稿件、未见试驾经历的转述与匿名反馈未计入。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/geely-galaxy-m8-d9-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/7970f8cc-2f93-4ca1-99f6-5ea236929727.png",
+          "width": 1012,
+          "height": 1350,
+          "alt": "吉利银河 M8 发布资料",
+          "caption": "吉利银河 M8 发布资料",
+          "credit": "吉利银河／IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/geely-galaxy-m8-d9-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/ad50716c-f1c0-4e7b-a167-fd502d2f6c58.png",
+          "width": 192,
+          "height": 1350,
+          "alt": "吉利银河 M8 上市配置说明长图",
+          "caption": "银河 M8 上市长图与配置说明",
+          "credit": "吉利银河／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "audi-os-221-d9",
+      "brand": "上汽奥迪",
+      "category": "软件交付",
+      "title": "上汽奥迪开始推送 AUDI OS 2.2.1，引入 Momenta R7 世界模型",
+      "eventDate": "2026-12-09",
+      "topics": [
+        "软件交付"
+      ],
+      "facts": "上汽奥迪 12 月 9 日宣布 AUDI OS 2.2.1 陆续推送，奥迪 E7X 获得 Momenta R7 世界模型相关能力。",
+      "detailIntro": [
+        "上汽奥迪 12 月 9 日宣布 AUDI OS 2.2.1 陆续推送，奥迪 E7X 获得 Momenta R7 世界模型相关能力。",
+        "12 月 7 日公开的是上海 L3 公共道路测试资质。此次新增的是面向量产车辆的车机更新。"
+      ],
+      "caseSummary": "把测试牌照和量产 OTA 分开说明，可以帮助用户看清自己能使用的功能、适用车型和推送批次。",
+      "sources": [
+        {
+          "id": "70",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/039/070.htm",
+          "publishedOn": "2026-12-09",
+          "label": "阅读推送公告与历史路测背景",
+          "supports": "推送公告与历史路测背景"
+        }
+      ],
+      "summarySources": [
+        "70"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "上汽奥迪｜报道焦点",
+            "conclusion": "上汽奥迪 12 月 9 日宣布 AUDI OS 2.2.1 陆续推送，奥迪 E7X 获得 Momenta R7 世界模型相关能力。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/039/070.htm",
+                "date": "2026-12-09",
+                "scope": "上汽奥迪｜软件交付",
+                "text": "12 月 7 日公开的是上海 L3 公共道路测试资质。此次新增的是面向量产车辆的车机更新。"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "当前收录 1 家直接支持该事实的报道，距目标还差 3 家。"
+          },
+          {
+            "kind": "users",
+            "focus": "上汽奥迪｜用户原帖",
+            "conclusion": "本期未收录可核验的用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "本期可核验样本 0 条，距目标还差 4 条。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/audi-os-221-d9-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/9e92ab61-7cfe-486e-ac8f-ffcc6d2f743b.jpg",
+          "width": 918,
+          "height": 1350,
+          "alt": "AUDI OS 2.2.1 推送资料",
+          "caption": "AUDI OS 2.2.1 推送资料",
+          "credit": "上汽奥迪／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "xpeng-mona-l05-delivery-d9",
+      "brand": "小鹏汽车",
+      "category": "交付",
+      "title": "小鹏公布 MONA L05 首月交付超过 1.6 万辆",
+      "eventDate": "2026-12-09",
+      "topics": [
+        "交付"
+      ],
+      "facts": "小鹏在 12 月 9 日披露 MONA SUV 家族 11 月数据，L05 首月交付超过 1.6 万辆，L03 连续两个月交付逾 2 万辆。",
+      "detailIntro": [
+        "小鹏在 12 月 9 日披露 MONA SUV 家族 11 月数据，L05 首月交付超过 1.6 万辆，L03 连续两个月交付逾 2 万辆。",
+        "11 月小鹏集团交付 60,041 辆的总量此前已公布。本次新增了 MONA 单车型的交付信息。"
+      ],
+      "caseSummary": "品牌披露家族成绩时附上单车型的起止月份，有利于区分上市爬坡和持续需求。",
+      "sources": [
+        {
+          "id": "992",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/038/992.htm",
+          "publishedOn": "2026-12-09",
+          "label": "阅读两款 MONA SUV 交付数据",
+          "supports": "两款 MONA SUV 交付数据"
+        }
+      ],
+      "summarySources": [
+        "992"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "小鹏汽车｜报道焦点",
+            "conclusion": "小鹏在 12 月 9 日披露 MONA SUV 家族 11 月数据，L05 首月交付超过 1.6 万辆，L03 连续两个月交付逾 2 万辆。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/038/992.htm",
+                "date": "2026-12-09",
+                "scope": "小鹏汽车｜交付",
+                "text": "11 月小鹏集团交付 60,041 辆的总量此前已公布。本次新增了 MONA 单车型的交付信息。"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "当前收录 1 家直接支持该事实的报道，距目标还差 3 家。"
+          },
+          {
+            "kind": "users",
+            "focus": "小鹏汽车｜用户原帖",
+            "conclusion": "本期未收录可核验的用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "本期可核验样本 0 条，距目标还差 4 条。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/xpeng-mona-l05-delivery-d9-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/9ca23f24-e897-463f-96b1-dc93d25f6e12.jpg",
+          "width": 1013,
+          "height": 1350,
+          "alt": "MONA SUV 家族交付统计",
+          "caption": "MONA SUV 家族交付统计",
+          "credit": "小鹏汽车／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "byd-germany-charge-demo-d9",
+      "brand": "比亚迪",
+      "category": "海外技术传播",
+      "title": "媒体报道王传福在德国演示比亚迪闪充",
+      "eventDate": "2026-12-09",
+      "topics": [
+        "海外技术传播"
+      ],
+      "facts": "网通社 12 月 9 日报道，王传福近日在德国现场演示闪充，报道记录约 9 分钟充满和现场最高 1000 kW 的功率。",
+      "detailIntro": [
+        "网通社 12 月 9 日报道，王传福近日在德国现场演示闪充，报道记录约 9 分钟充满和现场最高 1000 kW 的功率。",
+        "网通社称现场采用光储充方案，由储能柜缓冲供电。报道未给出这次测试的起始电量、车型与普通站点的适用条件。"
+      ],
+      "caseSummary": "将演示条件、设备额定或峰值功率和用户可用站点分别公开，有利于本地消费者理解实际补能条件。",
+      "sources": [
+        {
+          "id": "byd",
+          "name": "网通社",
+          "url": "https://auto.news18a.com/news/storys_322504.html",
+          "publishedOn": "2026-12-09",
+          "label": "阅读德国闪充演示与条件",
+          "supports": "德国闪充演示与条件"
+        }
+      ],
+      "summarySources": [
+        "byd"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "比亚迪｜报道焦点",
+            "conclusion": "网通社 12 月 9 日报道，王传福近日在德国现场演示闪充，报道记录约 9 分钟充满和现场最高 1000 kW 的功率。",
+            "entries": [
+              {
+                "author": "网通社",
+                "platform": "网通社",
+                "url": "https://auto.news18a.com/news/storys_322504.html",
+                "date": "2026-12-09",
+                "scope": "比亚迪｜海外技术传播",
+                "text": "网通社称现场采用光储充方案，由储能柜缓冲供电。报道未给出这次测试的起始电量、车型与普通站点的适用条件。"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "当前收录 1 家直接支持该事实的报道，距目标还差 3 家。"
+          },
+          {
+            "kind": "users",
+            "focus": "比亚迪｜用户原帖",
+            "conclusion": "本期未收录可核验的用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "本期可核验样本 0 条，距目标还差 4 条。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/byd-germany-charge-demo-d9-1.jpg",
+          "url": "https://img4.wtsimg.com/flashnews/images/images/20261209/feishu-U4XEbgdOBoeAgHxsO81c4FZfn5f-9ccdd7a2.png!1200",
+          "width": 1350,
+          "height": 967,
+          "alt": "比亚迪德国闪充演示报道配图",
+          "caption": "比亚迪德国闪充演示报道配图",
+          "credit": "网通社",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "hyundai-santa-fe-design-d9",
+      "brand": "现代汽车",
+      "category": "海外设计传播",
+      "title": "现代在韩国展示改款 Santa Fe，预览 H 形灯光和 Pleos 座舱",
+      "eventDate": "2026-12-09",
+      "topics": [
+        "海外设计传播"
+      ],
+      "facts": "CarExpert 12 月 9 日报道，现代韩国官网及社交资料展示改款 Santa Fe，前后使用 H-edge 灯组。座舱采用 Pleos 界面，并调整仪表布局。",
+      "detailIntro": [
+        "CarExpert 12 月 9 日报道，现代韩国官网及社交资料展示改款 Santa Fe，前后使用 H-edge 灯组。座舱采用 Pleos 界面，并调整仪表布局。",
+        "韩国公开物料也展示了 XRT 外观方向。澳大利亚是否引入这一版型及具体时间，仍需当地品牌确认。"
+      ],
+      "caseSummary": "造型发布应随地区提供版本和销售状态图注，可减少外观物料跨市场转发后的误读。",
+      "sources": [
+        {
+          "id": "santa",
+          "name": "CarExpert",
+          "url": "https://www.carexpert.com.au/car-news/2027-hyundai-santa-fe-facelift-revealed-likely-here-next-year",
+          "publishedOn": "2026-12-09",
+          "label": "阅读韩国发布设计与澳大利亚状态",
+          "supports": "韩国发布设计与澳大利亚状态"
+        }
+      ],
+      "summarySources": [
+        "santa"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "现代汽车｜报道焦点",
+            "conclusion": "CarExpert 12 月 9 日报道，现代韩国官网及社交资料展示改款 Santa Fe，前后使用 H-edge 灯组。座舱采用 Pleos 界面，并调整仪表布局。",
+            "entries": [
+              {
+                "author": "CarExpert",
+                "platform": "CarExpert",
+                "url": "https://www.carexpert.com.au/car-news/2027-hyundai-santa-fe-facelift-revealed-likely-here-next-year",
+                "date": "2026-12-09",
+                "scope": "现代汽车｜海外设计传播",
+                "text": "韩国公开物料也展示了 XRT 外观方向。澳大利亚是否引入这一版型及具体时间，仍需当地品牌确认。"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "当前收录 1 家直接支持该事实的报道，距目标还差 3 家。"
+          },
+          {
+            "kind": "users",
+            "focus": "现代汽车｜用户原帖",
+            "conclusion": "本期未收录可核验的用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "本期可核验样本 0 条，距目标还差 4 条。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/hyundai-santa-fe-design-d9-1.jpg",
+          "url": "https://images.carexpert.com.au/crop/1200/630/cms/v1/media/2027-hyundai-santa-fe-4.jpg",
+          "width": 1350,
+          "height": 708,
+          "alt": "现代韩国改款 Santa Fe 官图",
+          "caption": "现代韩国改款 Santa Fe 官图",
+          "credit": "现代汽车／CarExpert",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "hyundai-nexo-record-d9",
+      "brand": "现代汽车",
+      "category": "技术验证",
+      "title": "现代 NEXO 日本道路单次加氢挑战获吉尼斯认证",
+      "eventDate": "2026-12-09",
+      "topics": [
+        "技术验证"
+      ],
+      "facts": "现代 12 月 9 日公布 NEXO 单次加氢行驶 1,468.95 公里获得吉尼斯认证。挑战于 11 月 4 至 6 日在日本公共道路进行，三辆量产规格测试车均超过 1400 公里。",
+      "detailIntro": [
+        "现代 12 月 9 日公布 NEXO 单次加氢行驶 1,468.95 公里获得吉尼斯认证。挑战于 11 月 4 至 6 日在日本公共道路进行，三辆量产规格测试车均超过 1400 公里。",
+        "第三方裁判对加氢口封签并核验数据。纪录属于特定挑战，韩国认证续航为 720 公里。"
+      ],
+      "caseSummary": "可用第三方见证提升技术演示可信度，传播中同时标明测试方式和日常认证口径。",
+      "sources": [
+        {
+          "id": "52",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/039/052.htm",
+          "publishedOn": "2026-12-09",
+          "label": "阅读认证、路线及韩国认证续航",
+          "supports": "认证、路线及韩国认证续航"
+        }
+      ],
+      "summarySources": [
+        "52"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "现代汽车｜报道焦点",
+            "conclusion": "现代 12 月 9 日公布 NEXO 单次加氢行驶 1,468.95 公里获得吉尼斯认证。挑战于 11 月 4 至 6 日在日本公共道路进行，三辆量产规格测试车均超过 1400 公里。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/039/052.htm",
+                "date": "2026-12-09",
+                "scope": "现代汽车｜技术验证",
+                "text": "第三方裁判对加氢口封签并核验数据。纪录属于特定挑战，韩国认证续航为 720 公里。"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "当前收录 1 家直接支持该事实的报道，距目标还差 3 家。"
+          },
+          {
+            "kind": "users",
+            "focus": "现代汽车｜用户原帖",
+            "conclusion": "本期未收录可核验的用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "本期可核验样本 0 条，距目标还差 4 条。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/hyundai-nexo-record-d9-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/9d05dac5-0601-4fd3-8fbe-ccf810b8f43d.png",
+          "width": 1350,
+          "height": 756,
+          "alt": "现代 NEXO 加氢挑战",
+          "caption": "现代 NEXO 加氢挑战",
+          "credit": "现代汽车／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "vw-cea-europe-d9",
+      "brand": "大众集团 × 小鹏",
+      "category": "跨境技术合作",
+      "title": "媒体称大众高层讨论将小鹏合作架构扩展到欧洲",
+      "eventDate": "2026-12-09",
+      "topics": [
+        "跨境技术合作"
+      ],
+      "facts": "CnEVPost 12 月 9 日转述路透称，大众集团内部对是否在欧洲采用与小鹏共同开发的 CEA 存在分歧，集团尚未宣布欧洲采用方案。",
+      "detailIntro": [
+        "CnEVPost 12 月 9 日转述路透称，大众集团内部对是否在欧洲采用与小鹏共同开发的 CEA 存在分歧，集团尚未宣布欧洲采用方案。",
+        "报道把中国市场已使用的电子电气架构，与大众面向欧美和 Rivian 的合作放在一起，讨论开发成本和不同市场的技术选择。"
+      ],
+      "caseSummary": "对跨国平台合作，现有落地、候选市场与讨论中的计划应逐项注明。",
+      "sources": [
+        {
+          "id": "vw",
+          "name": "CnEVPost／路透",
+          "url": "https://cnevpost.com/2026/12/09/vw-leaders-split-bringing-xpeng-architecture-europe/",
+          "publishedOn": "2026-12-09",
+          "label": "阅读中国应用与欧洲讨论",
+          "supports": "中国应用与欧洲讨论"
+        }
+      ],
+      "summarySources": [
+        "vw"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "大众集团 × 小鹏｜报道焦点",
+            "conclusion": "CnEVPost 12 月 9 日转述路透称，大众集团内部对是否在欧洲采用与小鹏共同开发的 CEA 存在分歧，集团尚未宣布欧洲采用方案。",
+            "entries": [
+              {
+                "author": "CnEVPost／路透",
+                "platform": "CnEVPost／路透",
+                "url": "https://cnevpost.com/2026/12/09/vw-leaders-split-bringing-xpeng-architecture-europe/",
+                "date": "2026-12-09",
+                "scope": "大众集团 × 小鹏｜跨境技术合作",
+                "text": "报道把中国市场已使用的电子电气架构，与大众面向欧美和 Rivian 的合作放在一起，讨论开发成本和不同市场的技术选择。"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "当前收录 1 家直接支持该事实的报道，距目标还差 3 家。"
+          },
+          {
+            "kind": "users",
+            "focus": "大众集团 × 小鹏｜用户原帖",
+            "conclusion": "本期未收录可核验的用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "本期可核验样本 0 条，距目标还差 4 条。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/vw-cea-europe-d9-1.jpg",
+          "url": "https://cnevpost.com/wp-content/uploads/2026/12/2026120904561175.jpg",
+          "width": 1350,
+          "height": 759,
+          "alt": "大众与小鹏合作车型 ID. UNYX 09 资料图",
+          "caption": "大众与小鹏合作车型 ID. UNYX 09 资料图",
+          "credit": "CnEVPost",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "rivian-d2-uber-d9",
+      "brand": "Rivian × Uber",
+      "category": "海外服务设计",
+      "title": "Rivian 公布为 Uber 打造的 D2，计划 2028 年投入运营",
+      "eventDate": "2026-12-09",
+      "topics": [
+        "海外服务设计"
+      ],
+      "facts": "Rivian 公布基于 R2 的 D2 无人驾驶出租车，拟于 2028 年投入运营，首批预计覆盖旧金山和迈阿密。",
+      "detailIntro": [
+        "Rivian 公布基于 R2 的 D2 无人驾驶出租车，拟于 2028 年投入运营，首批预计覆盖旧金山和迈阿密。",
+        "两侧透视显示可呈现 Uber 标志和乘客姓名首字母。车型使用可拆杯架并减少易遗落物品的储物位，以适配网约运营。"
+      ],
+      "caseSummary": "服务产品的品牌识别可贯穿接驾、乘坐和清洁环节。发布日期与商业运营时间应分别公布。",
+      "sources": [
+        {
+          "id": "546",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/039/546.htm",
+          "publishedOn": "2026-12-09",
+          "label": "阅读车型设计及商业运营计划",
+          "supports": "车型设计及商业运营计划"
+        }
+      ],
+      "summarySources": [
+        "546"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "Rivian × Uber｜报道焦点",
+            "conclusion": "Rivian 公布基于 R2 的 D2 无人驾驶出租车，拟于 2028 年投入运营，首批预计覆盖旧金山和迈阿密。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/039/546.htm",
+                "date": "2026-12-09",
+                "scope": "Rivian × Uber｜海外服务设计",
+                "text": "两侧透视显示可呈现 Uber 标志和乘客姓名首字母。车型使用可拆杯架并减少易遗落物品的储物位，以适配网约运营。"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "当前收录 1 家直接支持该事实的报道，距目标还差 3 家。"
+          },
+          {
+            "kind": "users",
+            "focus": "Rivian × Uber｜用户原帖",
+            "conclusion": "本期未收录可核验的用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "本期可核验样本 0 条，距目标还差 4 条。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/rivian-d2-uber-d9-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/3e8e549f-22ef-4c2e-b754-de4b6fe507ba.jpg",
+          "width": 1350,
+          "height": 898,
+          "alt": "Rivian D2 发布图",
+          "caption": "Rivian D2 发布图",
+          "credit": "Rivian／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "weride-genesis-2-d9",
+      "brand": "文远知行",
+      "category": "技术研发传播",
+      "title": "文远知行发布 GENESIS 2.0 仿真世界模型",
+      "eventDate": "2026-12-09",
+      "topics": [
+        "技术研发传播"
+      ],
+      "facts": "文远知行 12 月 9 日公布 GENESIS 2.0。研发人员可以调整天气、道路参与者和车辆策略等变量，对同一场景开展多分支仿真。",
+      "detailIntro": [
+        "文远知行 12 月 9 日公布 GENESIS 2.0。研发人员可以调整天气、道路参与者和车辆策略等变量，对同一场景开展多分支仿真。",
+        "品牌公布可用文字或参考图生成场景资产，主要用途是自动驾驶研发和验证。相关效率数字来自公司测试。"
+      ],
+      "caseSummary": "对面向研发的技术传播，展示同一场景改变一项变量的对照过程，有助于读者理解工具为什么有用。",
+      "sources": [
+        {
+          "id": "312",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/039/312.htm",
+          "publishedOn": "2026-12-09",
+          "label": "阅读场景生成与对照机制",
+          "supports": "场景生成与对照机制"
+        }
+      ],
+      "summarySources": [
+        "312"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "文远知行｜报道焦点",
+            "conclusion": "文远知行 12 月 9 日公布 GENESIS 2.0。研发人员可以调整天气、道路参与者和车辆策略等变量，对同一场景开展多分支仿真。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/039/312.htm",
+                "date": "2026-12-09",
+                "scope": "文远知行｜技术研发传播",
+                "text": "品牌公布可用文字或参考图生成场景资产，主要用途是自动驾驶研发和验证。相关效率数字来自公司测试。"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "当前收录 1 家直接支持该事实的报道，距目标还差 3 家。"
+          },
+          {
+            "kind": "users",
+            "focus": "文远知行｜用户原帖",
+            "conclusion": "本期未收录可核验的用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "本期可核验样本 0 条，距目标还差 4 条。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/weride-genesis-2-d9-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/5e04ebcd-643e-4d5c-840e-82f12620b59a.png",
+          "width": 1350,
+          "height": 760,
+          "alt": "文远知行 GENESIS 2.0 发布资料",
+          "caption": "文远知行 GENESIS 2.0 发布资料",
+          "credit": "文远知行／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    }
+  ],
+  "cross": [
+    {
+      "id": "huawei-wandering-earth-d9",
+      "brand": "华为 × 流浪地球",
+      "category": "影视联名",
+      "title": "华为成为《流浪地球 3》手机行业独家合作伙伴",
+      "eventDate": "2026-12-09",
+      "topics": [
+        "影视联名"
+      ],
+      "facts": "12 月 9 日，电影官微公布华为终端成为手机行业独家合作伙伴，同步展示 Mate 90 RS 联动海报。同日电影公开首支片段。",
+      "detailIntro": [
+        "12 月 9 日，电影官微公布华为终端成为手机行业独家合作伙伴，同步展示 Mate 90 RS 联动海报。同日电影公开首支片段。",
+        "电影官微同时使用 Mate 90 RS 作为发帖设备标识，让合作在联合海报之外有一个轻量可见的触点。"
+      ],
+      "caseSummary": "车企做影视合作可事先区分行业排他、角色或场景关联，以及联合账号的具体发声方式。",
+      "sources": [
+        {
+          "id": "112",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/039/112.htm",
+          "publishedOn": "2026-12-09",
+          "label": "阅读独家合作及联动海报",
+          "supports": "独家合作及联动海报"
+        }
+      ],
+      "summarySources": [
+        "112"
+      ],
+      "why": "车企做影视合作可事先区分行业排他、角色或场景关联，以及联合账号的具体发声方式。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "华为 × 流浪地球｜报道焦点",
+            "conclusion": "12 月 9 日，电影官微公布华为终端成为手机行业独家合作伙伴，同步展示 Mate 90 RS 联动海报。同日电影公开首支片段。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/039/112.htm",
+                "date": "2026-12-09",
+                "scope": "华为 × 流浪地球｜影视联名",
+                "text": "电影官微同时使用 Mate 90 RS 作为发帖设备标识，让合作在联合海报之外有一个轻量可见的触点。"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "华为 × 流浪地球｜用户原帖",
+            "conclusion": "本期未收录可核验的用户原帖。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/huawei-wandering-earth-d9-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/75e376e8-1973-49e5-a726-ab05d31f1f89.png",
+          "width": 1350,
+          "height": 1340,
+          "alt": "电影官微公布华为为手机行业独家合作伙伴",
+          "caption": "电影官微发布的联动帖与 Mate 90 RS 海报",
+          "credit": "电影《流浪地球》／IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/huawei-wandering-earth-d9-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/543edaf9-8b1a-4d7a-a3e2-199ac5f8a323.jpg",
+          "width": 1350,
+          "height": 759,
+          "alt": "《流浪地球 3》公开物料",
+          "caption": "《流浪地球 3》公开物料",
+          "credit": "IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "nike-nocta-marquis-d9",
+      "brand": "Nike × NOCTA",
+      "category": "联名零售",
+      "title": "NOCTA Marquis 冬季系列在日本开售",
+      "eventDate": "2026-12-09",
+      "topics": [
+        "联名零售"
+      ],
+      "facts": "12 月 9 日，Nike 与 Drake 的 NOCTA 冬季联名在日本开售，渠道包括 NOCTA、SNKRS 和 A+S。",
+      "detailIntro": [
+        "12 月 9 日，Nike 与 Drake 的 NOCTA 冬季联名在日本开售，渠道包括 NOCTA、SNKRS 和 A+S。",
+        "Marquis 系列用夜间创作为灵感，主题通过保暖羽绒外套、防风外壳和围巾等实物呈现。"
+      ],
+      "caseSummary": "面向不同市场推出联名时，可同步说明发售时区、线上门店和区域专属入口，让看见内容的用户能找到正确渠道。",
+      "sources": [
+        {
+          "id": "hype",
+          "name": "Hypebeast",
+          "url": "https://hypebeast.com/2026/12/best-drops-december-week-2-supreme-palace-skateboards-carhartt-wip",
+          "publishedOn": "2026-12-09",
+          "label": "阅读日本发售与联名物料",
+          "supports": "日本发售与联名物料"
+        }
+      ],
+      "summarySources": [
+        "hype"
+      ],
+      "why": "面向不同市场推出联名时，可同步说明发售时区、线上门店和区域专属入口，让看见内容的用户能找到正确渠道。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "Nike × NOCTA｜报道焦点",
+            "conclusion": "12 月 9 日，Nike 与 Drake 的 NOCTA 冬季联名在日本开售，渠道包括 NOCTA、SNKRS 和 A+S。",
+            "entries": [
+              {
+                "author": "Hypebeast",
+                "platform": "Hypebeast",
+                "url": "https://hypebeast.com/2026/12/best-drops-december-week-2-supreme-palace-skateboards-carhartt-wip",
+                "date": "2026-12-09",
+                "scope": "Nike × NOCTA｜联名零售",
+                "text": "Marquis 系列用夜间创作为灵感，主题通过保暖羽绒外套、防风外壳和围巾等实物呈现。"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "Nike × NOCTA｜用户原帖",
+            "conclusion": "本期未收录可核验的用户原帖。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/nike-nocta-marquis-d9-1.jpg",
+          "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F08%2Fdrake-nike-nocta-holiday-2026-marquis-collection-release-info-001.jpg?w=1260&cbr=1&q=90&fit=max",
+          "width": 900,
+          "height": 1350,
+          "alt": "NOCTA Marquis 形象图",
+          "caption": "NOCTA Marquis 形象图",
+          "credit": "Nike NOCTA／Hypebeast",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/nike-nocta-marquis-d9-2.jpg",
+          "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F08%2Fdrake-nike-nocta-holiday-2026-marquis-collection-release-info-002.jpg?w=1260&cbr=1&q=90&fit=max",
+          "width": 900,
+          "height": 1350,
+          "alt": "NOCTA Marquis 系列另一款搭配",
+          "caption": "NOCTA Marquis 系列另一款搭配",
+          "credit": "Nike NOCTA／Hypebeast",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "north-face-skims-preview-d9",
+      "brand": "The North Face × SKIMS",
+      "category": "联名预热",
+      "title": "The North Face 与 SKIMS 新一季冬季联名公布发售渠道",
+      "eventDate": "2026-12-09",
+      "topics": [
+        "联名预热"
+      ],
+      "facts": "Hypebeast 12 月 9 日刊文介绍 The North Face 与 SKIMS 的第三季冬季联名。系列预告于美国东部时间 12 月 10 日 9 时开售。",
+      "detailIntro": [
+        "Hypebeast 12 月 9 日刊文介绍 The North Face 与 SKIMS 的第三季冬季联名。系列预告于美国东部时间 12 月 10 日 9 时开售。",
+        "配套素材将贴身打底与厚外套、保暖手套放在同一套穿搭中，覆盖雪道和滑雪后休闲。渠道包括两家官网、SKIMS 应用及指定门店。"
+      ],
+      "caseSummary": "联名产品可先明确双方各自提供的能力，再用一组真实场景体现组合效果。传播中把预览和可以买到的时间分别标明。",
+      "sources": [
+        {
+          "id": "hype",
+          "name": "Hypebeast",
+          "url": "https://hypebeast.com/2026/12/best-drops-december-week-2-supreme-palace-skateboards-carhartt-wip",
+          "publishedOn": "2026-12-09",
+          "label": "阅读联名设计与发布日程",
+          "supports": "联名设计与发布日程"
+        }
+      ],
+      "summarySources": [
+        "hype"
+      ],
+      "why": "联名产品可先明确双方各自提供的能力，再用一组真实场景体现组合效果。传播中把预览和可以买到的时间分别标明。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "The North Face × SKIMS｜报道焦点",
+            "conclusion": "Hypebeast 12 月 9 日刊文介绍 The North Face 与 SKIMS 的第三季冬季联名。系列预告于美国东部时间 12 月 10 日 9 时开售。",
+            "entries": [
+              {
+                "author": "Hypebeast",
+                "platform": "Hypebeast",
+                "url": "https://hypebeast.com/2026/12/best-drops-december-week-2-supreme-palace-skateboards-carhartt-wip",
+                "date": "2026-12-09",
+                "scope": "The North Face × SKIMS｜联名预热",
+                "text": "配套素材将贴身打底与厚外套、保暖手套放在同一套穿搭中，覆盖雪道和滑雪后休闲。渠道包括两家官网、SKIMS 应用及指定门店。"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "The North Face × SKIMS｜用户原帖",
+            "conclusion": "本期未收录可核验的用户原帖。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/north-face-skims-preview-d9-1.jpg",
+          "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2FThe-North-Face-SKIMS-Winter-2026-Collaboration-collection-Release-Info-1.jpg?w=1260&cbr=1&q=90&fit=max",
+          "width": 899,
+          "height": 1350,
+          "alt": "The North Face × SKIMS 冬季联名形象图",
+          "caption": "The North Face × SKIMS 冬季联名形象图",
+          "credit": "Jackie Nickerson／Hypebeast",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/north-face-skims-preview-d9-2.jpg",
+          "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2FThe-North-Face-SKIMS-Winter-2026-Collaboration-collection-Release-Info-2.jpg?w=1260&cbr=1&q=90&fit=max",
+          "width": 1350,
+          "height": 900,
+          "alt": "The North Face × SKIMS 冬季系列搭配",
+          "caption": "The North Face × SKIMS 冬季系列搭配",
+          "credit": "Jackie Nickerson／Hypebeast",
+          "label": "查看原始配图"
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "points": [
+      {
+        "title": "进入新市场，渠道和使用条件要随价格同步公开",
+        "text": "理想在香港同步上线右舵车型、当地门店和售后合作。现代先公开韩国设计资料，其他地区有各自的确认节奏。跨市场发布可按地区列出车型、渠道、充电或维修接口和当前阶段。",
+        "cases": [
+          {
+            "id": "li-mega-hong-kong-d9",
+            "sources": [
+              "lis"
+            ]
+          },
+          {
+            "id": "hyundai-santa-fe-design-d9",
+            "sources": [
+              "santa"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "技术传播要把演示、纪录和用户交付分开",
+        "text": "现代的加氢纪录有封签和测试路线，比亚迪德国快充是特定现场演示，奥迪则有明确的软件推送。把地点、设备、测试条件和用户开放状态写入同一张说明表，能让发布日期后的内容继续被复查。",
+        "cases": [
+          {
+            "id": "hyundai-nexo-record-d9",
+            "sources": [
+              "52"
+            ]
+          },
+          {
+            "id": "byd-germany-charge-demo-d9",
+            "sources": [
+              "byd"
+            ]
+          },
+          {
+            "id": "audi-os-221-d9",
+            "sources": [
+              "70"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "通过具体任务说明产品为什么要这样设计",
+        "text": "银河 M8 用五座空间和远近出行区分配置，Rivian 把接驾和清洁做到车灯、显示屏和储物位里，The North Face 与 SKIMS 用从雪道到休闲的转场解释穿搭。可以按实际使用任务编排官网、到店体验与短视频。",
+        "cases": [
+          {
+            "id": "geely-galaxy-m8-d9",
+            "sources": [
+              "498"
+            ]
+          },
+          {
+            "id": "rivian-d2-uber-d9",
+            "sources": [
+              "546"
+            ]
+          },
+          {
+            "id": "north-face-skims-preview-d9",
+            "sources": [
+              "hype"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
