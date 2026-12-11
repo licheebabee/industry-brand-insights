@@ -1,0 +1,1255 @@
+{
+  "date": "2026-12-10",
+  "leadCount": 2,
+  "readMinutes": 5,
+  "feedbackReviewedOn": "2026-12-11",
+  "news": [
+    {
+      "id": "nio-energy-10000-d10",
+      "brand": "蔚来",
+      "category": "补能服务",
+      "title": "蔚来第 1 万座充换电站在武汉上线",
+      "eventDate": "2026-12-10",
+      "topics": [
+        "补能服务"
+      ],
+      "facts": "12 月 10 日，武汉仁和路公园蔚来换电站投运，蔚来公布全国充换电站总数达到 1 万座。蔚来统计其中有 4,346 座换电站、5,654 座充电站。",
+      "detailIntro": [
+        "12 月 10 日，武汉仁和路公园蔚来换电站投运，蔚来公布全国充换电站总数达到 1 万座。蔚来统计其中有 4,346 座换电站、5,654 座充电站。",
+        "品牌同期披露有 33,053 根充电桩，累计已提供超过 1.3 亿次换电。"
+      ],
+      "caseSummary": "",
+      "sources": [
+        {
+          "id": "nio",
+          "name": "每日经济新闻",
+          "url": "https://m.nbd.com.cn/articles/2026-12-10/4674595.html",
+          "publishedOn": "2026-12-10",
+          "label": "阅读站点分类与累计换电次数",
+          "supports": "站点分类与累计换电次数"
+        },
+        {
+          "id": "noff",
+          "name": "逐浪新闻",
+          "url": "https://www.sina.cn/news/detail/5374634312599014.html",
+          "publishedOn": "2026-12-10",
+          "label": "阅读仁和路公园站点投运",
+          "supports": "仁和路公园站点投运"
+        }
+      ],
+      "summarySources": [
+        "nio",
+        "noff"
+      ],
+      "sections": [
+        {
+          "title": "第 1 万座站点在哪里",
+          "paragraphs": [
+            "12 月 10 日武汉仁和路公园换电站投运。该站是此次总数突破 1 万座的节点，统计范围为蔚来在全国建设的充电站及换电站。"
+          ],
+          "sources": [
+            "noff"
+          ]
+        },
+        {
+          "title": "如何读站点、充电桩和换电次数",
+          "paragraphs": [
+            "4,346 座换电站与 5,654 座充电站相加得到 1 万座。33,053 根是充电桩的数量，超过 1.3 亿次指历史累计换电服务量。比较属地可用性时，应进一步查看具体路线站点、车型适配及实时排队状态。"
+          ],
+          "sources": [
+            "nio"
+          ]
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "中国市场｜蔚来充换电网络",
+            "conclusion": "各方使用蔚来公布的站点数据。每日经济新闻把两类站点和换电次数拆开，逐浪新闻定位武汉上线的具体站点。快科技补充高速站点和补能服务口径，盖世汽车写到合作建站。后者的换电站数比其他稿件多 1 座，正文采用与总数相符的 4,346 座。",
+            "entries": [
+              {
+                "author": "每日经济新闻",
+                "platform": "每日经济新闻",
+                "url": "https://m.nbd.com.cn/articles/2026-12-10/4674595.html",
+                "date": "2026-12-10",
+                "scope": "中国市场｜蔚来充换电网络",
+                "text": "列出累计 4,346 座换电站、5,654 座充电站和 33,053 根充电桩，并单列超过 1.3 亿次换电。"
+              },
+              {
+                "author": "逐浪新闻",
+                "platform": "新浪微博",
+                "url": "https://www.sina.cn/news/detail/5374634312599014.html",
+                "date": "2026-12-10",
+                "scope": "武汉仁和路公园换电站",
+                "text": "确认武汉仁和路公园换电站于 12 月 10 日投入运营，是蔚来充换电站达到 1 万座时上线的站点。"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "快科技",
+                "platform": "快科技",
+                "url": "https://news.mydrivers.com/1/1172/1172396.htm",
+                "date": "2026-12-10",
+                "scope": "中国市场｜蔚来充换电网络",
+                "text": "统计有 1,093 座高速换电站，并拆分累计充换电服务超过 2.38 亿次，其中换电超过 1.33 亿次、充电超过 1.05 亿次。"
+              },
+              {
+                "author": "盖世汽车",
+                "platform": "盖世汽车",
+                "url": "https://m.gasgoo.com/news/70480693.html",
+                "date": "2026-12-10",
+                "scope": "中国市场｜蔚来充换电网络",
+                "text": "补充 25 个省市、地区的 40 多家合作伙伴共建逾 900 座换电站，并将换电站写为 4,347 座，与其文中所列的 1 万座总数相差 1 座。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "蔚来 ET5T、ES6｜较早站点使用经历",
+            "conclusion": "三位车主分别举出附近站点的查找、排队时更换未充满电池和电池容量差异。案例发生在不同时间与站点。",
+            "entries": [
+              {
+                "author": "ahl_坏笑",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/thread/56556d4aaed32be1/110758893-1.html",
+                "date": "2026-12-09",
+                "scope": "蔚来 ET5T｜周末换电",
+                "text": "到站前原估有 1 人，接近时看到前面 2 辆车。车主称电量只剩 3%，最后直接换了电量 87% 的电池。"
+              },
+              {
+                "author": "上海车友4297485",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/threadowner/c8f5e77b15a5a90f/110970830-1.html",
+                "date": "2025-03-12",
+                "scope": "蔚来 ES6｜较早换电经验",
+                "text": "用车机或 App 找到距自己 2.3 公里的长清企业广场站，导航前往并同步取号，称这次可用换电券。"
+              },
+              {
+                "author": "Armstrong2015",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/thread/0e3ee57049b5a249/108884290-1.html",
+                "date": "2026-11-26",
+                "scope": "2022 款 ES6 运动版｜较早电池更换自述",
+                "text": "称买断的是 75 kWh 电池，后来多次换到 70 kWh 电池，并称遇到前方有 2 至 3 人时约等 20 分钟。"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "日报收录 3 条，详情距 6 条目标还差 3 条。查过汽车之家、微博及 YouTube，排除无法确认原作者、站点或具体用车场景的转述。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/nio-energy-10000-d10-1.jpg",
+          "url": "https://www2.autoimg.cn/chejiahaodfs/g34/M04/E7/54/750x0_autohomecar__ChxpV2saftKAVlwBAAsyynUudXI125.png",
+          "width": 1350,
+          "height": 757,
+          "alt": "蔚来武汉仁和路公园换电站合影",
+          "caption": "蔚来武汉仁和路公园换电站合影",
+          "credit": "蔚来能源／汽车之家车家号",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/nio-energy-10000-d10-2.jpg",
+          "url": "https://www2.autoimg.cn/chejiahaodfs/g34/M09/E7/54/750x0_autohomecar__ChxpV2saftyAQ08JAAsyDD-93Zc209.png",
+          "width": 1350,
+          "height": 757,
+          "alt": "蔚来武汉仁和路公园换电站与车辆",
+          "caption": "蔚来武汉仁和路公园换电站与车辆",
+          "credit": "蔚来能源／汽车之家车家号",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "xpeng-gx-40000-d10",
+      "brand": "小鹏汽车",
+      "category": "旗舰交付",
+      "title": "小鹏 GX 达成第 4 万辆交付，许晋诚在现场接车",
+      "eventDate": "2026-12-10",
+      "topics": [
+        "旗舰交付"
+      ],
+      "facts": "12 月 10 日，小鹏宣布全尺寸六座 SUV 小鹏 GX 达成第 4 万辆交付，何小鹏向帕西尼创始人许晋诚交车。该车型于 5 月 20 日上市，提供纯电和增程两种动力。",
+      "detailIntro": [
+        "12 月 10 日，小鹏宣布全尺寸六座 SUV 小鹏 GX 达成第 4 万辆交付，何小鹏向帕西尼创始人许晋诚交车。该车型于 5 月 20 日上市，提供纯电和增程两种动力。",
+        "盖世汽车梳理了从 7 月首个万辆生产节点到 10 月突破 3 万辆交付的过程，并回顾 11 月在中东和非洲市场开售的进展。"
+      ],
+      "caseSummary": "",
+      "sources": [
+        {
+          "id": "xp",
+          "name": "盖世汽车",
+          "url": "https://auto.gasgoo.com/news/202612/10I70480683C109.shtml",
+          "publishedOn": "2026-12-10",
+          "label": "阅读交付时间线与海外开售",
+          "supports": "交付时间线与海外开售"
+        },
+        {
+          "id": "xnew",
+          "name": "新出行",
+          "url": "https://www.xchuxing.com/article/181600",
+          "publishedOn": "2026-12-10",
+          "label": "阅读交车现场与旗舰定位",
+          "supports": "交车现场与旗舰定位"
+        },
+        {
+          "id": "xp2",
+          "name": "中讯社／太平洋汽车",
+          "url": "https://www.cnsonews.com.cn/auto-news/20261210/0c449a89ccff404b9dfa4eb1b82f0a0e.html",
+          "publishedOn": "2026-12-10",
+          "label": "阅读上市版本与价格口径",
+          "supports": "上市版本与价格口径"
+        }
+      ],
+      "summarySources": [
+        "xp",
+        "xnew",
+        "xp2"
+      ],
+      "sections": [
+        {
+          "title": "从上市到第 4 万辆交付",
+          "paragraphs": [
+            "5 月 20 日中国上市，7 月 1 日第 1 万辆整车下线。8 月 31 日累计交付 21,501 辆，10 月 22 日突破 3 万辆。12 月 10 日何小鹏完成第 4 万辆交付。"
+          ],
+          "sources": [
+            "xp",
+            "xnew"
+          ]
+        },
+        {
+          "title": "动力、定价与适用市场",
+          "paragraphs": [
+            "国内提供纯电和增程，两类动力均覆盖六座布局。盖世汽车列出的售价为 27.98 万至 35.98 万元，中讯社援引太平洋汽车回顾的上市限时价为 26.98 万至 34.98 万元。",
+            "11 月初 GX 在中东及非洲 11 国开售，开售前区域订单超过 4,000 辆。该数字是海外订单口径，国内 4 万辆为交付节点。"
+          ],
+          "sources": [
+            "xp",
+            "xp2"
+          ]
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "中国市场｜2026 款小鹏 GX｜第 4 万辆交付",
+            "conclusion": "多篇报道均引用小鹏披露的交付节点。盖世汽车整理历史进度，新出行着重记录旗舰定位，太平洋汽车的稿件补充上市的限时价格与车型配置。",
+            "entries": [
+              {
+                "author": "盖世汽车",
+                "platform": "盖世汽车",
+                "url": "https://auto.gasgoo.com/news/202612/10I70480683C109.shtml",
+                "date": "2026-12-10",
+                "scope": "中国市场｜2026 款小鹏 GX",
+                "text": "按 7 月第 1 万辆下线、8 月累计交付 21,501 辆和 10 月累计交付 3 万辆，梳理到第 4 万辆交付的过程。"
+              },
+              {
+                "author": "新出行",
+                "platform": "新出行",
+                "url": "https://www.xchuxing.com/article/181600",
+                "date": "2026-12-10",
+                "scope": "中国市场｜2026 款小鹏 GX",
+                "text": "把交付节点与大六座 SUV 的品牌定位联系起来，列举本次接车的许晋诚，并回顾包括卜新文和李小鹏在内的车主。"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "太平洋汽车",
+                "platform": "中讯社",
+                "url": "https://www.cnsonews.com.cn/auto-news/20261210/0c449a89ccff404b9dfa4eb1b82f0a0e.html",
+                "date": "2026-12-10",
+                "scope": "中国市场｜2026 款小鹏 GX",
+                "text": "回看 5 月上市时的八款车型及 26.98 万至 34.98 万元限时价，列出纯电和增程续航的不同口径。"
+              },
+              {
+                "author": "新车讯息网",
+                "platform": "新车讯息网",
+                "url": "https://www.ngdsb.com.cn/czix/202612/690832.html",
+                "date": "2026-12-10",
+                "scope": "中国市场｜2026 款小鹏 GX",
+                "text": "以六座旗舰用户为观察对象，建议按家庭停车和长途补能条件试驾后再选纯电或增程。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "中国市场｜2026 款小鹏 GX｜早期车主和当日交付讨论",
+            "conclusion": "增程车主的自述集中在验车与交付处理、三排坐满时的空间、地库停车和窄路通行。当天微博评论则把关注点放在交付速度和接车人。",
+            "entries": [
+              {
+                "author": "散发热",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/thread/9e6af27d18a0bbb1/116273909-1.html",
+                "date": "2026-09-27",
+                "scope": "中国市场｜2026 款小鹏 GX 增程 1585 四驱 UltraSE｜较早交付",
+                "text": "等车 28 天后，销售提前告知运输磕碰，提供换车或积分补偿。发帖者选择接受补偿，称收到 1 万积分及 500 元。"
+              },
+              {
+                "author": "吴忠车友5422518",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/threadowner/ac8f4976c68520a1/116007352-1.html",
+                "date": "2026-09-01",
+                "scope": "中国市场｜2026 款小鹏 GX 增程 1585 四驱 UltraSE｜9000 公里使用",
+                "text": "称六人出游往返约 700 公里，三排坐了两位约 1.75 米的乘客也没有觉得拥挤，但日常停车嫌车大。",
+                "quote": "除了大停车不方便其他各方面也还是挺满意的"
+              },
+              {
+                "author": "最深的蓝JZ",
+                "platform": "汽车之家论坛",
+                "url": "https://club.autohome.com.cn/bbs/thread/7f42e90b759bd18c/115600836-1.html",
+                "date": "2026-07-13",
+                "scope": "中国市场｜2026 款小鹏 GX 增程 1585 四驱 Max｜较早车主",
+                "text": "家里没有充电桩，选了增程 Max。等车约 3 周，日常接送孩子过有隔离墩的窄路时，觉得车身尺寸带来压力。"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "秃秃好好吃饭",
+                "platform": "新浪微博",
+                "url": "https://www.sina.cn/news/detail/5374614839495799.html",
+                "date": "2026-12-10",
+                "scope": "中国市场｜2026 款小鹏 GX｜当日微博评论",
+                "text": "发帖者对上市不到七个月即交付 4 万辆表示祝贺，并提到第 4 万辆由许晋诚接车。"
+              }
+            ],
+            "shortfall": "日报收录 3 条、详情收录 4 条，详情还差 2 条。查过汽车之家论坛、新出行和新浪微博，重复的官宣转述及无法定位的留言未计入。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/xpeng-gx-40000-d10-1.jpg",
+          "url": "https://s3.xchuxing.com/xchuxing/article/2026/12/10/ba6c9202612101508388675.png",
+          "width": 1350,
+          "height": 899,
+          "alt": "小鹏 GX 第 4 万辆交付现场",
+          "caption": "小鹏 GX 第 4 万辆交付现场",
+          "credit": "小鹏汽车／新出行",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/xpeng-gx-40000-d10-2.jpg",
+          "url": "https://s3.xchuxing.com/xchuxing/article/2026/12/10/8b755202612101513523162.jpeg",
+          "width": 1350,
+          "height": 753,
+          "alt": "小鹏 GX 第 4 万辆交付活动配图",
+          "caption": "小鹏 GX 第 4 万辆交付活动配图",
+          "credit": "小鹏汽车／新出行",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "maserati-strategy-d10",
+      "brand": "玛莎拉蒂 × 尊界",
+      "category": "跨国合作",
+      "title": "玛莎拉蒂公布电动车合作计划，明确中国与海外的品牌安排",
+      "eventDate": "2026-12-10",
+      "topics": [
+        "跨国合作"
+      ],
+      "facts": "12 月 10 日，Stellantis 在意大利摩德纳的玛莎拉蒂品牌日公布与鸿蒙智行、江淮汽车和引望的合作分工。中国大陆合作开发的纯电和增程车型计划采用尊界品牌。",
+      "detailIntro": [
+        "12 月 10 日，Stellantis 在意大利摩德纳的玛莎拉蒂品牌日公布与鸿蒙智行、江淮汽车和引望的合作分工。中国大陆合作开发的纯电和增程车型计划采用尊界品牌。",
+        "欧洲、北美等海外市场由玛莎拉蒂主导设计、性能及客户体验定义。大陆现有玛莎拉蒂车系与拟推出的 E 级混动版本继续沿用玛莎拉蒂品牌。"
+      ],
+      "caseSummary": "两地的车型命名、零售网络和售后主体应随新车型逐项说明。",
+      "sources": [
+        {
+          "id": "mas",
+          "name": "网通社",
+          "url": "https://auto.news18a.com/news/storys_322923.html",
+          "publishedOn": "2026-12-10",
+          "label": "阅读市场划分、技术分工与渠道计划",
+          "supports": "市场划分、技术分工与渠道计划"
+        },
+        {
+          "id": "mas2",
+          "name": "CnEVPost",
+          "url": "https://cnevpost.com/2026/12/10/stellantis-new-maserati-strategy-taps-maextro-brand-china/",
+          "publishedOn": "2026-12-10",
+          "label": "阅读中国与海外品牌策略",
+          "supports": "中国与海外品牌策略"
+        }
+      ],
+      "summarySources": [
+        "mas",
+        "mas2"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "玛莎拉蒂 × 尊界｜公开报道视角",
+            "conclusion": "12 月 10 日，Stellantis 在意大利摩德纳的玛莎拉蒂品牌日公布与鸿蒙智行、江淮汽车和引望的合作分工。中国大陆合作开发的纯电和增程车型计划采用尊界品牌。",
+            "entries": [
+              {
+                "author": "网通社",
+                "platform": "网通社",
+                "url": "https://auto.news18a.com/news/storys_322923.html",
+                "date": "2026-12-10",
+                "scope": "玛莎拉蒂 × 尊界｜跨国合作",
+                "text": "欧洲、北美等海外市场由玛莎拉蒂主导设计、性能及客户体验定义。大陆现有玛莎拉蒂车系与拟推出的 E 级混动版本继续沿用玛莎拉蒂品牌。"
+              },
+              {
+                "author": "CnEVPost",
+                "platform": "CnEVPost",
+                "url": "https://cnevpost.com/2026/12/10/stellantis-new-maserati-strategy-taps-maextro-brand-china/",
+                "date": "2026-12-10",
+                "scope": "玛莎拉蒂 × 尊界｜跨国合作",
+                "text": "报道结合两个地区的不同合作主体，补充市场安排和渠道条件。"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "本站已核验 2 家来源，距 4 家目标还差 2 家。同一公告的重复转载未重复计数。"
+          },
+          {
+            "kind": "users",
+            "focus": "玛莎拉蒂 × 尊界｜相关用户原帖",
+            "conclusion": "本次未收录能同时确认作者、日期与适用市场的用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "当前 0 条，距目标还差 4 条。相关媒体评论区的匿名表态和未经证实的二次转述未计入。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/maserati-strategy-d10-1.jpg",
+          "url": "https://cnevpost.com/wp-content/uploads/2026/12/2026121013582816.jpg",
+          "width": 1350,
+          "height": 759,
+          "alt": "玛莎拉蒂 Levante 资料图",
+          "caption": "玛莎拉蒂 Levante 资料图",
+          "credit": "玛莎拉蒂／CnEVPost",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "benz-cpo-d10",
+      "brand": "梅赛德斯-奔驰",
+      "category": "全球产品管理",
+      "title": "奔驰新设全球首席产品官，由大中华区负责人兼任",
+      "eventDate": "2026-12-10",
+      "topics": [
+        "全球产品管理"
+      ],
+      "facts": "奔驰集团 12 月 10 日宣布董事会由 8 席减至 7 席。自 2027 年 4 月 1 日起，大中华区业务负责人佟欧福将兼任全球首席产品官。",
+      "detailIntro": [
+        "奔驰集团 12 月 10 日宣布董事会由 8 席减至 7 席。自 2027 年 4 月 1 日起，大中华区业务负责人佟欧福将兼任全球首席产品官。",
+        "佟欧福将分别领导大中华区业务与设在德国的全球产品团队。全球产品负责人管理产品定义、产品组合和产品生命周期。"
+      ],
+      "caseSummary": "区域团队发布新车时，可同步解释哪些中国需求进入了全球产品决策及对应车型。",
+      "sources": [
+        {
+          "id": "benz",
+          "name": "盖世汽车",
+          "url": "https://auto.gasgoo.com/news/202612/10I70480696C109.shtml",
+          "publishedOn": "2026-12-10",
+          "label": "阅读董事会职能与生效时间",
+          "supports": "董事会职能与生效时间"
+        }
+      ],
+      "summarySources": [
+        "benz"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "梅赛德斯-奔驰｜公开报道视角",
+            "conclusion": "奔驰集团 12 月 10 日宣布董事会由 8 席减至 7 席。自 2027 年 4 月 1 日起，大中华区业务负责人佟欧福将兼任全球首席产品官。",
+            "entries": [
+              {
+                "author": "盖世汽车",
+                "platform": "盖世汽车",
+                "url": "https://auto.gasgoo.com/news/202612/10I70480696C109.shtml",
+                "date": "2026-12-10",
+                "scope": "梅赛德斯-奔驰｜全球产品管理",
+                "text": "佟欧福将分别领导大中华区业务与设在德国的全球产品团队。全球产品负责人管理产品定义、产品组合和产品生命周期。"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "本站已核验 1 家来源，距 4 家目标还差 3 家。同一公告的重复转载未重复计数。"
+          },
+          {
+            "kind": "users",
+            "focus": "梅赛德斯-奔驰｜相关用户原帖",
+            "conclusion": "本次未收录能同时确认作者、日期与适用市场的用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "当前 0 条，距目标还差 4 条。相关媒体评论区的匿名表态和未经证实的二次转述未计入。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/benz-cpo-d10-1.jpg",
+          "url": "https://imagecn.gasgoo.com/moblogo/News/UEditor/820-X/20261210/6393251629157764428127501_crawfromwx.png",
+          "width": 1350,
+          "height": 951,
+          "alt": "梅赛德斯-奔驰管理层资料图",
+          "caption": "梅赛德斯-奔驰管理层资料图",
+          "credit": "盖世汽车",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "byd-ti7-uk-d10",
+      "brand": "比亚迪",
+      "category": "英国上市",
+      "title": "比亚迪在英国推出七座 Ti 7 插混 SUV，售价 47,995 英镑",
+      "eventDate": "2026-12-10",
+      "topics": [
+        "英国上市"
+      ],
+      "facts": "CarNewsChina 12 月 10 日报道，比亚迪 Ti 7 在英国推出单一 Excellence AWD 七座版，价格为 47,995 英镑。",
+      "detailIntro": [
+        "CarNewsChina 12 月 10 日报道，比亚迪 Ti 7 在英国推出单一 Excellence AWD 七座版，价格为 47,995 英镑。",
+        "英国版采用 2＋3＋2 布局，车身比中国五座版长 147 毫米。媒体称英国车型标配四驱。"
+      ],
+      "caseSummary": "海外内容需要在标题、车型图和价格表标清座位与市场，方便经销商同口径回答本地问题。",
+      "sources": [
+        {
+          "id": "byd",
+          "name": "CarNewsChina",
+          "url": "https://carnewschina.com/2026/12/10/byd-ti-7-launched-in-the-uk-at-47995-gbp-following-the-ban-in-eu/",
+          "publishedOn": "2026-12-10",
+          "label": "阅读英国定价、座位及与中国版的差异",
+          "supports": "英国定价、座位及与中国版的差异"
+        }
+      ],
+      "summarySources": [
+        "byd"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "比亚迪｜公开报道视角",
+            "conclusion": "CarNewsChina 12 月 10 日报道，比亚迪 Ti 7 在英国推出单一 Excellence AWD 七座版，价格为 47,995 英镑。",
+            "entries": [
+              {
+                "author": "CarNewsChina",
+                "platform": "CarNewsChina",
+                "url": "https://carnewschina.com/2026/12/10/byd-ti-7-launched-in-the-uk-at-47995-gbp-following-the-ban-in-eu/",
+                "date": "2026-12-10",
+                "scope": "比亚迪｜英国上市",
+                "text": "英国版采用 2＋3＋2 布局，车身比中国五座版长 147 毫米。媒体称英国车型标配四驱。"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "本站已核验 1 家来源，距 4 家目标还差 3 家。同一公告的重复转载未重复计数。"
+          },
+          {
+            "kind": "users",
+            "focus": "比亚迪｜相关用户原帖",
+            "conclusion": "本次未收录能同时确认作者、日期与适用市场的用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "当前 0 条，距目标还差 4 条。相关媒体评论区的匿名表态和未经证实的二次转述未计入。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/byd-ti7-uk-d10-1.jpg",
+          "url": "https://carnewschina.com/wp-content/uploads/2026/12/byd_ti_7_uk-1500x844.jpg",
+          "width": 1350,
+          "height": 759,
+          "alt": "英国版比亚迪 Ti 7 发布图",
+          "caption": "英国版比亚迪 Ti 7 发布图",
+          "credit": "比亚迪／CarNewsChina",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "nio-et5t-aerocruise-d10",
+      "brand": "蔚来",
+      "category": "旅行车预热",
+      "title": "蔚来展示新 ET5T 巡风舱，12 月 19 日举行首秀",
+      "eventDate": "2026-12-10",
+      "topics": [
+        "旅行车预热"
+      ],
+      "facts": "蔚来 12 月 10 日公开新 ET5T 的 AeroCruise 巡风舱物料，首秀安排在 12 月 19 日武汉的 NIO Day。",
+      "detailIntro": [
+        "蔚来 12 月 10 日公开新 ET5T 的 AeroCruise 巡风舱物料，首秀安排在 12 月 19 日武汉的 NIO Day。",
+        "蔚来此前在财报媒体沟通中表示，新车将在 NIO Day 发布并开放预订，计划 2027 年 3 月开启试驾、4 月交付。"
+      ],
+      "caseSummary": "预热素材可以围绕座舱用途展开，并提供发布、试驾和交付的独立时间节点。",
+      "sources": [
+        {
+          "id": "et",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/039/673.htm",
+          "publishedOn": "2026-12-10",
+          "label": "阅读巡风舱预热及既定发布日程",
+          "supports": "巡风舱预热及既定发布日程"
+        }
+      ],
+      "summarySources": [
+        "et"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "蔚来｜公开报道视角",
+            "conclusion": "蔚来 12 月 10 日公开新 ET5T 的 AeroCruise 巡风舱物料，首秀安排在 12 月 19 日武汉的 NIO Day。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/039/673.htm",
+                "date": "2026-12-10",
+                "scope": "蔚来｜旅行车预热",
+                "text": "蔚来此前在财报媒体沟通中表示，新车将在 NIO Day 发布并开放预订，计划 2027 年 3 月开启试驾、4 月交付。"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "本站已核验 1 家来源，距 4 家目标还差 3 家。同一公告的重复转载未重复计数。"
+          },
+          {
+            "kind": "users",
+            "focus": "蔚来｜相关用户原帖",
+            "conclusion": "本次未收录能同时确认作者、日期与适用市场的用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "当前 0 条，距目标还差 4 条。相关媒体评论区的匿名表态和未经证实的二次转述未计入。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/nio-et5t-aerocruise-d10-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/e87a1cc6-ff84-4290-a5a6-455c197697e1.png",
+          "width": 1350,
+          "height": 1147,
+          "alt": "全新蔚来 ET5T 巡风舱预热物料",
+          "caption": "全新蔚来 ET5T 巡风舱预热物料",
+          "credit": "蔚来／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "im-ls9-2-d10",
+      "brand": "智己汽车",
+      "category": "旗舰预售",
+      "title": "智己 LS9 2.0 开启预售，公布 33.98 万元预售价",
+      "eventDate": "2026-12-10",
+      "topics": [
+        "旗舰预售"
+      ],
+      "facts": "上汽 12 月 10 日公布智己 LS9 2.0 预售价 33.98 万元，计划 12 月 17 日正式上市。",
+      "detailIntro": [
+        "上汽 12 月 10 日公布智己 LS9 2.0 预售价 33.98 万元，计划 12 月 17 日正式上市。",
+        "预售权益要求在 12 月 17 日 24 时前支付 2,000 元意向金。披露的升级项目包括二排座椅和电动踏板。"
+      ],
+      "caseSummary": "预售页可以直接做两栏价格与权益表，把付意向金的期限、适用对象和最终确认日放在一起。",
+      "sources": [
+        {
+          "id": "ls",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/040/132.htm",
+          "publishedOn": "2026-12-10",
+          "label": "阅读预售价格、意向金与升级项目",
+          "supports": "预售价格、意向金与升级项目"
+        }
+      ],
+      "summarySources": [
+        "ls"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "智己汽车｜公开报道视角",
+            "conclusion": "上汽 12 月 10 日公布智己 LS9 2.0 预售价 33.98 万元，计划 12 月 17 日正式上市。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/040/132.htm",
+                "date": "2026-12-10",
+                "scope": "智己汽车｜旗舰预售",
+                "text": "预售权益要求在 12 月 17 日 24 时前支付 2,000 元意向金。披露的升级项目包括二排座椅和电动踏板。"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "本站已核验 1 家来源，距 4 家目标还差 3 家。同一公告的重复转载未重复计数。"
+          },
+          {
+            "kind": "users",
+            "focus": "智己汽车｜相关用户原帖",
+            "conclusion": "本次未收录能同时确认作者、日期与适用市场的用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "当前 0 条，距目标还差 4 条。相关媒体评论区的匿名表态和未经证实的二次转述未计入。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/im-ls9-2-d10-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/6618eb60-5543-42a1-842a-1bffa623670e.png",
+          "width": 699,
+          "height": 1350,
+          "alt": "智己 LS9 2.0 预售资料",
+          "caption": "智己 LS9 2.0 预售资料",
+          "credit": "智己汽车／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "didi-voyaon-d10",
+      "brand": "滴滴自动驾驶",
+      "category": "品牌更新",
+      "title": "滴滴自动驾驶启用沃芽品牌，应用和车辆标识陆续更新",
+      "eventDate": "2026-12-10",
+      "topics": [
+        "品牌更新"
+      ],
+      "facts": "12 月 10 日，滴滴自动驾驶宣布启用沃芽（VOYAON）品牌。滴滴 App 服务入口和车辆标识将分批更新。",
+      "detailIntro": [
+        "12 月 10 日，滴滴自动驾驶宣布启用沃芽（VOYAON）品牌。滴滴 App 服务入口和车辆标识将分批更新。",
+        "目前的前装量产 Robotaxi R2 由滴滴与广汽埃安合作，用户可在北京和广州部分示范应用区体验无人载客测试。"
+      ],
+      "caseSummary": "服务品牌更新可用应用入口、接驾画面和车身图说明用户将在哪里看到新标识。",
+      "sources": [
+        {
+          "id": "didi",
+          "name": "盖世汽车",
+          "url": "https://auto.gasgoo.com/news/202612/10I70480682C601.shtml",
+          "publishedOn": "2026-12-10",
+          "label": "阅读品牌标识更新和示范区",
+          "supports": "品牌标识更新和示范区"
+        }
+      ],
+      "summarySources": [
+        "didi"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "滴滴自动驾驶｜公开报道视角",
+            "conclusion": "12 月 10 日，滴滴自动驾驶宣布启用沃芽（VOYAON）品牌。滴滴 App 服务入口和车辆标识将分批更新。",
+            "entries": [
+              {
+                "author": "盖世汽车",
+                "platform": "盖世汽车",
+                "url": "https://auto.gasgoo.com/news/202612/10I70480682C601.shtml",
+                "date": "2026-12-10",
+                "scope": "滴滴自动驾驶｜品牌更新",
+                "text": "目前的前装量产 Robotaxi R2 由滴滴与广汽埃安合作，用户可在北京和广州部分示范应用区体验无人载客测试。"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "本站已核验 1 家来源，距 4 家目标还差 3 家。同一公告的重复转载未重复计数。"
+          },
+          {
+            "kind": "users",
+            "focus": "滴滴自动驾驶｜相关用户原帖",
+            "conclusion": "本次未收录能同时确认作者、日期与适用市场的用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "当前 0 条，距目标还差 4 条。相关媒体评论区的匿名表态和未经证实的二次转述未计入。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/didi-voyaon-d10-1.jpg",
+          "url": "https://imagecn.gasgoo.com/moblogo/News/UEditor/image/20261210/6393251036549893631976139.jpg",
+          "width": 1350,
+          "height": 722,
+          "alt": "滴滴自动驾驶沃芽品牌资料",
+          "caption": "滴滴自动驾驶沃芽品牌资料",
+          "credit": "滴滴自动驾驶／盖世汽车",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "maextro-v-ota-d10",
+      "brand": "尊界",
+      "category": "软件交付",
+      "title": "尊界公布 V800、V680 十二月 OTA，加入驻车影音联动",
+      "eventDate": "2026-12-10",
+      "topics": [
+        "软件交付"
+      ],
+      "facts": "尊界 12 月 10 日公布 V800 与 V680 的 12 月 OTA，内容覆盖座椅、驻车影音及泊车相关功能。",
+      "detailIntro": [
+        "尊界 12 月 10 日公布 V800 与 V680 的 12 月 OTA，内容覆盖座椅、驻车影音及泊车相关功能。",
+        "5D 影院要求车辆处于 P 挡且采用主动悬架配置。更新可通过车机或鸿蒙智行 App 发起。"
+      ],
+      "caseSummary": "旗舰功能物料宜将车辆状态、硬件要求与演示画面同行标注。",
+      "sources": [
+        {
+          "id": "ota",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/039/720.htm",
+          "publishedOn": "2026-12-10",
+          "label": "阅读OTA 功能、车型与启用条件",
+          "supports": "OTA 功能、车型与启用条件"
+        }
+      ],
+      "summarySources": [
+        "ota"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "尊界｜公开报道视角",
+            "conclusion": "尊界 12 月 10 日公布 V800 与 V680 的 12 月 OTA，内容覆盖座椅、驻车影音及泊车相关功能。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/039/720.htm",
+                "date": "2026-12-10",
+                "scope": "尊界｜软件交付",
+                "text": "5D 影院要求车辆处于 P 挡且采用主动悬架配置。更新可通过车机或鸿蒙智行 App 发起。"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "本站已核验 1 家来源，距 4 家目标还差 3 家。同一公告的重复转载未重复计数。"
+          },
+          {
+            "kind": "users",
+            "focus": "尊界｜相关用户原帖",
+            "conclusion": "本次未收录能同时确认作者、日期与适用市场的用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "当前 0 条，距目标还差 4 条。相关媒体评论区的匿名表态和未经证实的二次转述未计入。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/maextro-v-ota-d10-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/c10c1030-4079-487c-938a-2bc1582837e7.png",
+          "width": 97,
+          "height": 1350,
+          "alt": "尊界 V800 与 V680 十二月 OTA 物料",
+          "caption": "尊界 V800 与 V680 十二月 OTA 物料",
+          "credit": "鸿蒙智行／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "renault-geely-distribution-d10",
+      "brand": "雷诺集团 × 吉利汽车",
+      "category": "海外分销",
+      "title": "雷诺与吉利新增阿根廷、韩国和巴西三地分销协议",
+      "eventDate": "2026-12-10",
+      "topics": [
+        "海外分销"
+      ],
+      "facts": "12 月 10 日，雷诺集团与吉利汽车集团公布新分销协议。雷诺阿根廷将分销吉利新能源车型，雷诺韩国将分销吉利品牌车辆。",
+      "detailIntro": [
+        "12 月 10 日，雷诺集团与吉利汽车集团公布新分销协议。雷诺阿根廷将分销吉利新能源车型，雷诺韩国将分销吉利品牌车辆。",
+        "在巴西，Renault Geely do Brasil 将为领克和极氪提供当地分销，安排仍须取得相关反垄断审批。"
+      ],
+      "caseSummary": "同一合作公告可按国家标注品牌、分销方和审批状态，避免把某一市场的渠道承诺套用到其他市场。",
+      "sources": [
+        {
+          "id": "ge",
+          "name": "雷诺集团",
+          "url": "https://media.renaultgroup.com/renault-group-and-geely-auto-group-expand-strategic-cooperation-through-new-distribution-agreements-in-argentina-south-korea-and-brazil/?lang=eng",
+          "publishedOn": "2026-12-10",
+          "label": "阅读三国分销协议与巴西审批条件",
+          "supports": "三国分销协议与巴西审批条件"
+        },
+        {
+          "id": "gereu",
+          "name": "路透社／UOL",
+          "url": "https://economia.uol.com.br/noticias/reuters/2026/12/10/renault-e-geely-ampliam-parceria-de-vendas-no-brasil-na-argentina-e-na-coreia-do-sul.amp.htm",
+          "publishedOn": "2026-12-10",
+          "label": "阅读市场范围与合作背景",
+          "supports": "市场范围与合作背景"
+        }
+      ],
+      "summarySources": [
+        "ge",
+        "gereu"
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "雷诺集团 × 吉利汽车｜公开报道视角",
+            "conclusion": "12 月 10 日，雷诺集团与吉利汽车集团公布新分销协议。雷诺阿根廷将分销吉利新能源车型，雷诺韩国将分销吉利品牌车辆。",
+            "entries": [
+              {
+                "author": "雷诺集团",
+                "platform": "雷诺集团",
+                "url": "https://media.renaultgroup.com/renault-group-and-geely-auto-group-expand-strategic-cooperation-through-new-distribution-agreements-in-argentina-south-korea-and-brazil/?lang=eng",
+                "date": "2026-12-10",
+                "scope": "雷诺集团 × 吉利汽车｜海外分销",
+                "text": "在巴西，Renault Geely do Brasil 将为领克和极氪提供当地分销，安排仍须取得相关反垄断审批。"
+              },
+              {
+                "author": "路透社／UOL",
+                "platform": "路透社／UOL",
+                "url": "https://economia.uol.com.br/noticias/reuters/2026/12/10/renault-e-geely-ampliam-parceria-de-vendas-no-brasil-na-argentina-e-na-coreia-do-sul.amp.htm",
+                "date": "2026-12-10",
+                "scope": "雷诺集团 × 吉利汽车｜海外分销",
+                "text": "报道结合两个地区的不同合作主体，补充市场安排和渠道条件。"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "本站已核验 2 家来源，距 4 家目标还差 2 家。同一公告的重复转载未重复计数。"
+          },
+          {
+            "kind": "users",
+            "focus": "雷诺集团 × 吉利汽车｜相关用户原帖",
+            "conclusion": "本次未收录能同时确认作者、日期与适用市场的用户原帖。",
+            "entries": [],
+            "detailEntries": [],
+            "shortfall": "当前 0 条，距目标还差 4 条。相关媒体评论区的匿名表态和未经证实的二次转述未计入。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/renault-geely-distribution-d10-1.jpg",
+          "url": "https://media.renaultgroup.com/wp-content/uploads/2026/12/42e36dd0f44b6de6d23266fd8884cafa.jpg",
+          "width": 1350,
+          "height": 864,
+          "alt": "雷诺集团与吉利汽车合作发布资料",
+          "caption": "雷诺集团与吉利汽车合作发布资料",
+          "credit": "雷诺集团",
+          "label": "查看原始配图"
+        }
+      ]
+    }
+  ],
+  "cross": [
+    {
+      "id": "xiaomi-18-launch-d10",
+      "brand": "小米 × 徕卡",
+      "category": "消费电子",
+      "title": "小米 18 标准版正式发布，公布 5,499 元起售价",
+      "eventDate": "2026-12-10",
+      "topics": [
+        "消费电子"
+      ],
+      "facts": "12 月 10 日晚，小米发布小米 18 标准版，两颗 2 亿像素摄像头分别覆盖主摄和潜望长焦。定价 5,499 元起，符合国补条件时到手价 4,999 元起。",
+      "detailIntro": [
+        "12 月 10 日晚，小米发布小米 18 标准版，两颗 2 亿像素摄像头分别覆盖主摄和潜望长焦。定价 5,499 元起，符合国补条件时到手价 4,999 元起。",
+        "面向希望单手操作同时保留旗舰影像的用户，发布会把 6.4 英寸机身、街拍镜头模拟和成像风格放在同一场演示中。"
+      ],
+      "caseSummary": "联合品牌发布可安排一个可重复操作，让参与者比较同一场景的实际结果，同时标明哪些版本能够完成同样的体验。",
+      "sources": [
+        {
+          "id": "mi",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/040/111.htm",
+          "publishedOn": "2026-12-10",
+          "label": "阅读发布会定价、影像与三种规格",
+          "supports": "发布会定价、影像与三种规格"
+        }
+      ],
+      "summarySources": [
+        "mi"
+      ],
+      "why": "联合品牌发布可安排一个可重复操作，让参与者比较同一场景的实际结果，同时标明哪些版本能够完成同样的体验。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "小米 × 徕卡｜公开报道视角",
+            "conclusion": "12 月 10 日晚，小米发布小米 18 标准版，两颗 2 亿像素摄像头分别覆盖主摄和潜望长焦。定价 5,499 元起，符合国补条件时到手价 4,999 元起。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/040/111.htm",
+                "date": "2026-12-10",
+                "scope": "小米 × 徕卡｜消费电子",
+                "text": "面向希望单手操作同时保留旗舰影像的用户，发布会把 6.4 英寸机身、街拍镜头模拟和成像风格放在同一场演示中。"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "小米 × 徕卡｜相关用户原帖",
+            "conclusion": "本次未收录能同时确认作者、日期与适用市场的用户原帖。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/xiaomi-18-launch-d10-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/88c380a8-fe69-4ee4-a8bb-c8af51d6e4e8.jpg",
+          "width": 1350,
+          "height": 1012,
+          "alt": "小米 18 发布会资料",
+          "caption": "小米 18 发布会资料",
+          "credit": "小米／IT之家",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/xiaomi-18-launch-d10-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/b9008d06-65ef-43f8-a099-3e1416fadcfa.jpg",
+          "width": 1350,
+          "height": 1012,
+          "alt": "小米 18 机身配色与发布会补贴信息",
+          "caption": "小米 18 机身配色与发布会补贴信息",
+          "credit": "小米／IT之家",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "nescafe-gold-getter-d10",
+      "brand": "雀巢咖啡 × grace & stella",
+      "category": "美妆与零售",
+      "title": "雀巢咖啡联合眼膜品牌推出节日套装，独家在 TikTok Shop 销售",
+      "eventDate": "2026-12-10",
+      "topics": [
+        "美妆与零售"
+      ],
+      "facts": "雀巢咖啡美国团队与 grace & stella 合作，将两款速溶浓缩咖啡和一盒眼膜组成 30 美元的节日礼盒。公告在美国东部时间 12 月 9 日 11:01 发布，对应北京时间 12 月 10 日 00:01。",
+      "detailIntro": [
+        "雀巢咖啡美国团队与 grace & stella 合作，将两款速溶浓缩咖啡和一盒眼膜组成 30 美元的节日礼盒。公告在美国东部时间 12 月 9 日 11:01 发布，对应北京时间 12 月 10 日 00:01。",
+        "礼盒以假日早晨梳妆和聚会准备为场景，在雀巢咖啡 TikTok Shop 独家上架，免邮且每人限购一份。"
+      ],
+      "caseSummary": "车企可用一次旅行准备任务把原厂用品与合作品牌用品组合展示，并把短视频、购买入口、库存条件放在同一渠道。",
+      "sources": [
+        {
+          "id": "cw",
+          "name": "雀巢咖啡／PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/nescafe-introduces-its-first-ever-beauty-collaboration-with-grace--stella-the-limited-edition-gold-getter-collection-302962221.html",
+          "publishedOn": "2026-12-09",
+          "label": "阅读两款咖啡、眼膜、定价和独家渠道",
+          "supports": "两款咖啡、眼膜、定价和独家渠道"
+        }
+      ],
+      "summarySources": [
+        "cw"
+      ],
+      "why": "车企可用一次旅行准备任务把原厂用品与合作品牌用品组合展示，并把短视频、购买入口、库存条件放在同一渠道。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "雀巢咖啡 × grace & stella｜公开报道视角",
+            "conclusion": "雀巢咖啡美国团队与 grace & stella 合作，将两款速溶浓缩咖啡和一盒眼膜组成 30 美元的节日礼盒。公告在美国东部时间 12 月 9 日 11:01 发布，对应北京时间 12 月 10 日 00:01。",
+            "entries": [
+              {
+                "author": "雀巢咖啡／PR Newswire",
+                "platform": "雀巢咖啡／PR Newswire",
+                "url": "https://www.prnewswire.com/news-releases/nescafe-introduces-its-first-ever-beauty-collaboration-with-grace--stella-the-limited-edition-gold-getter-collection-302962221.html",
+                "date": "2026-12-09",
+                "scope": "雀巢咖啡 × grace & stella｜美妆与零售",
+                "text": "礼盒以假日早晨梳妆和聚会准备为场景，在雀巢咖啡 TikTok Shop 独家上架，免邮且每人限购一份。"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "雀巢咖啡 × grace & stella｜相关用户原帖",
+            "conclusion": "本次未收录能同时确认作者、日期与适用市场的用户原帖。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/nescafe-gold-getter-d10-1.jpg",
+          "url": "https://mmx.prnewswire.com/media/MS2050973/NESCAF%C3%89-x-grace-and-stella-Gold-Getter-Collection.jpg?id=OA3123250&p=facebook",
+          "width": 1350,
+          "height": 901,
+          "alt": "Gold Getter 节日套装发布图",
+          "caption": "Gold Getter 节日套装发布图",
+          "credit": "雀巢咖啡／PR Newswire",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/nescafe-gold-getter-d10-2.jpg",
+          "url": "https://mmx.prnewswire.com/media/MS2050975/NESCAF%C3%89-grace-and-stella-Gold-Getter-Collection.jpg?id=OA3123252&p=facebook",
+          "width": 1350,
+          "height": 707,
+          "alt": "Gold Getter 节日套装场景图",
+          "caption": "Gold Getter 节日套装场景图",
+          "credit": "雀巢咖啡／PR Newswire",
+          "label": "查看原始配图"
+        }
+      ]
+    },
+    {
+      "id": "tnf-skims-on-sale-d10",
+      "brand": "The North Face × SKIMS",
+      "category": "运动户外",
+      "title": "The North Face 与 SKIMS 冬季联名开售，会员提前一小时购买",
+      "eventDate": "2026-12-10",
+      "topics": [
+        "运动户外"
+      ],
+      "facts": "美国东部时间 12 月 10 日 9 时，北京时间 22 时，The North Face 与 SKIMS 第三次冬季联名开放购买。SKIMS 会员可提前一小时。",
+      "detailIntro": [
+        "美国东部时间 12 月 10 日 9 时，北京时间 22 时，The North Face 与 SKIMS 第三次冬季联名开放购买。SKIMS 会员可提前一小时。",
+        "发售渠道包括两家官网、SKIMS 应用与指定零售点。系列为滑雪及雪后休闲提供可叠穿内层和外套，加入专属迷彩图案。"
+      ],
+      "caseSummary": "汽车品牌可以把越野或冰雪试驾的会员预约与公开预约分时开放，同时标清地区和可选体验项目。",
+      "sources": [
+        {
+          "id": "sk",
+          "name": "Diverzeent",
+          "url": "https://www.diverzeent.com/north-face-skims-winter-2026-drops-9-am-et-puffers-camo/",
+          "publishedOn": "2026-12-10",
+          "label": "阅读当日上线、会员窗口与销售渠道",
+          "supports": "当日上线、会员窗口与销售渠道"
+        }
+      ],
+      "summarySources": [
+        "sk"
+      ],
+      "why": "汽车品牌可以把越野或冰雪试驾的会员预约与公开预约分时开放，同时标清地区和可选体验项目。",
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "The North Face × SKIMS｜公开报道视角",
+            "conclusion": "美国东部时间 12 月 10 日 9 时，北京时间 22 时，The North Face 与 SKIMS 第三次冬季联名开放购买。SKIMS 会员可提前一小时。",
+            "entries": [
+              {
+                "author": "Diverzeent",
+                "platform": "Diverzeent",
+                "url": "https://www.diverzeent.com/north-face-skims-winter-2026-drops-9-am-et-puffers-camo/",
+                "date": "2026-12-10",
+                "scope": "The North Face × SKIMS｜运动户外",
+                "text": "发售渠道包括两家官网、SKIMS 应用与指定零售点。系列为滑雪及雪后休闲提供可叠穿内层和外套，加入专属迷彩图案。"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "The North Face × SKIMS｜相关用户原帖",
+            "conclusion": "本次未收录能同时确认作者、日期与适用市场的用户原帖。",
+            "entries": [],
+            "detailEntries": []
+          }
+        ]
+      },
+      "media": [
+        {
+          "image": "assets/media/tnf-skims-on-sale-d10-1.jpg",
+          "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2FThe-North-Face-SKIMS-Winter-2026-Collaboration-collection-Release-Info-3.jpg?w=1260&cbr=1&q=90&fit=max",
+          "width": 1350,
+          "height": 900,
+          "alt": "The North Face × SKIMS 联名冬装",
+          "caption": "The North Face × SKIMS 联名冬装",
+          "credit": "Jackie Nickerson／Hypebeast",
+          "label": "查看原始配图"
+        },
+        {
+          "image": "assets/media/tnf-skims-on-sale-d10-2.jpg",
+          "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2FThe-North-Face-SKIMS-Winter-2026-Collaboration-collection-Release-Info-4.jpg?w=1260&cbr=1&q=90&fit=max",
+          "width": 899,
+          "height": 1350,
+          "alt": "The North Face × SKIMS 冬季系列搭配",
+          "caption": "The North Face × SKIMS 冬季系列搭配",
+          "credit": "Jackie Nickerson／Hypebeast",
+          "label": "查看原始配图"
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "points": [
+      {
+        "title": "旗舰价值需要在交车之后被反复证实",
+        "text": "小鹏用第 4 万辆交付把六座旗舰交到具体车主手里，蔚来用 1 万座站点回应补能覆盖，尊界则把驻车影音加到已有车型。品牌可以把发布会物料延伸成车主手册，让读者按车型查看更新批次、使用条件和所在地可用服务。",
+        "cases": [
+          {
+            "id": "xpeng-gx-40000-d10",
+            "sources": [
+              "xp"
+            ]
+          },
+          {
+            "id": "nio-energy-10000-d10",
+            "sources": [
+              "nio"
+            ]
+          },
+          {
+            "id": "maextro-v-ota-d10",
+            "sources": [
+              "ota"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "全球品牌与属地产品需要两种信息颗粒度",
+        "text": "玛莎拉蒂在中国大陆和海外采用不同的品牌合作安排，比亚迪英国版 Ti 7 比中国车型多一排座椅，奔驰则把大中华区经验接入全球产品决策。全球新闻稿可用一张地区对照表单列名称、配置和渠道主体，再让当地团队补充可核验的售价和服务入口。",
+        "cases": [
+          {
+            "id": "maserati-strategy-d10",
+            "sources": [
+              "mas"
+            ]
+          },
+          {
+            "id": "benz-cpo-d10",
+            "sources": [
+              "benz"
+            ]
+          },
+          {
+            "id": "byd-ti7-uk-d10",
+            "sources": [
+              "byd"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "发布会后的购买路径也是传播内容",
+        "text": "小米用规格价格表承接影像演示，雀巢在同一个 TikTok Shop 完成假日礼盒触达与购买，The North Face 和 SKIMS 按会员与公众设置两段发售时间。车企可把发布当日、试驾开放和权益截止做成独立入口，并观察同一卖点从浏览到预约的转化。",
+        "cases": [
+          {
+            "id": "xiaomi-18-launch-d10",
+            "sources": [
+              "mi"
+            ]
+          },
+          {
+            "id": "nescafe-gold-getter-d10",
+            "sources": [
+              "cw"
+            ]
+          },
+          {
+            "id": "tnf-skims-on-sale-d10",
+            "sources": [
+              "sk"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
