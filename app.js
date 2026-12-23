@@ -21,7 +21,7 @@ const caseFragment = (id) => "#" + encodeURIComponent(caseAnchor(id));
 const casePositionKey = (date, id) => "case-scroll:" + date + ":" + id;
 
 async function loadJson(path) {
-  const response = await fetch(path);
+  const response = await fetch(path, { cache: "no-store" });
   if (!response.ok) throw new Error("Could not read " + path);
   return response.json();
 }
