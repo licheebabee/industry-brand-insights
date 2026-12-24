@@ -1,0 +1,2270 @@
+{
+  "date": "2026-12-23",
+  "feedbackReviewedOn": "2026-12-24",
+  "leadCount": 2,
+  "readMinutes": 6,
+  "news": [
+    {
+      "id": "xpeng-xos64-d23",
+      "brand": "小鹏汽车",
+      "category": "软件与交付",
+      "title": "小鹏 XOS 6.4.0 分批推送，人驾时也可按路况调节减速",
+      "facts": "12 月 23 日，小鹏启动 XOS 6.4.0 分批推送，覆盖搭载图灵芯片的车型。首批自适应减速功能涉及 G9L 和 MONA L05 的指定版本，驾驶员松开加速踏板时，系统可按前方路况调整能量回收力度。",
+      "eventDate": "2026-12-23",
+      "topics": [
+        "软件与交付"
+      ],
+      "sources": [
+        {
+          "id": "46272",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/272.htm",
+          "label": "阅读首批适用车型与 OTA 功能",
+          "supports": "首批适用车型与 OTA 功能",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "brand",
+          "name": "何小鹏",
+          "url": "https://weibo.com/2455476364/RxeRNfVV7",
+          "label": "阅读分批推送原公告",
+          "supports": "分批推送原公告",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m1",
+          "name": "汽车之家",
+          "url": "https://www.autohome.com.cn/news/202612/1319164.html?from=m&platform-key=pc",
+          "label": "阅读首批适配和功能分布",
+          "supports": "首批适配和功能分布",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m2",
+          "name": "中关村在线",
+          "url": "https://auto.zol.com.cn/1287/12878021.html",
+          "label": "阅读品牌节能数据及适用工况",
+          "supports": "品牌节能数据及适用工况",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m3",
+          "name": "什么值得买",
+          "url": "https://post.smzdm.com/p/avgv3xlp/",
+          "label": "阅读跟车与固定能量回收体验",
+          "supports": "跟车与固定能量回收体验",
+          "publishedOn": "2026-12-23"
+        }
+      ],
+      "summarySources": [
+        "46272",
+        "m1"
+      ],
+      "detailIntro": [
+        "12 月 23 日，小鹏启动 XOS 6.4.0 分批推送，覆盖搭载图灵芯片的车型。首批自适应减速功能涉及 G9L 和 MONA L05 的指定版本，驾驶员松开加速踏板时，系统可按前方路况调整能量回收力度。",
+        "本次同时升级 VLA 2.0 的起步、变道和路线跟随，并优化园区地库通行。小鹏此前给出的拥堵路况制动踏板介入减少 95%、城市通勤续航提升 12.4%，是品牌发布口径。"
+      ],
+      "caseSummary": "车主反馈涉及双 Orin 蒸馏版、2024 款 P7+ 等不同车辆，评估升级效果时应先核对软件版本与硬件适用范围。",
+      "media": [
+        {
+          "image": "assets/media/d23-46272-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/6921f1c2-7949-412e-abd0-853da2a92c63.png",
+          "width": 536,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "小鹏发布 XOS 6.4.0 更新",
+          "alt": "小鹏发布 XOS 6.4.0 更新",
+          "credit": "小鹏／IT之家"
+        },
+        {
+          "image": "assets/media/d23-46272-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/c3d44796-ef55-4441-b1c2-dad3a3921fa3.png",
+          "width": 750,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "小鹏 XOS 6.4.0 功能物料",
+          "alt": "小鹏 XOS 6.4.0 功能物料",
+          "credit": "小鹏／IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "中国｜图灵芯片车型与 XOS 6.4.0",
+            "conclusion": "各报道所引适配信息均来自小鹏。汽车之家拆解车型适用范围，中关村在线提到品牌测试口径，什么值得买解释松踏板后的使用场景。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/272.htm",
+                "text": "引用何小鹏宣布分批推送，重点解释人工驾驶时按路况调节回收力度及园区地库通行。",
+                "scope": "中国｜图灵芯片车型与 XOS 6.4.0",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "汽车之家",
+                "platform": "汽车之家",
+                "url": "https://www.autohome.com.cn/news/202612/1319164.html?from=m&platform-key=pc",
+                "text": "按车型列出功能适配，G9L 与 MONA L05 Ultra、Ultra SE 首发自适应减速，其他图灵车型逐步覆盖。",
+                "scope": "中国｜图灵芯片车型与 XOS 6.4.0",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "中关村在线",
+                "platform": "中关村在线",
+                "url": "https://auto.zol.com.cn/1287/12878021.html",
+                "text": "从城市通勤节能切入，引用品牌所称续航提升 12.4% 和拥堵路况制动踏板介入减少 95%。",
+                "scope": "中国｜图灵芯片车型与 XOS 6.4.0",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "什么值得买",
+                "platform": "什么值得买",
+                "url": "https://post.smzdm.com/p/avgv3xlp/",
+                "text": "将新功能放到城市跟车场景，指出松开加速踏板后可调整回收力度，减少车辆拖拽感与踏板切换是产品想解决的问题。",
+                "scope": "中国｜图灵芯片车型与 XOS 6.4.0",
+                "date": "2026-12-23"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "中国｜图灵芯片车型与 XOS 6.4.0",
+            "conclusion": "同一评论区同时讨论 6.4 的车型覆盖、窄巷通行和升级体验。双 Orin 蒸馏版及旧款 P7+ 的自述需按各自硬件理解。",
+            "entries": [
+              {
+                "author": "匿名人土",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77764233&sn=42f606a2071c582c&appver=900",
+                "text": "“双O升级了蒸馏版，感觉没感觉……”",
+                "scope": "中国｜图灵芯片车型与 XOS 6.4.0｜自述双 Orin 车型升级蒸馏版",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "互坑有无",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77767382&sn=42f606a2071c582c&appver=900",
+                "text": "认为升级后 VLA 表现好了一些，系统流畅度仍有改进空间。",
+                "scope": "中国｜图灵芯片车型与 XOS 6.4.0｜自述 2024 款 P7+ 升级，硬件版本未注明",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "二锅头",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77764278&sn=42f606a2071c582c&appver=900",
+                "text": "询问北京二环以内狭窄胡同能否通过，关心园区和地库之外的窄路表现。",
+                "scope": "中国｜图灵芯片车型与 XOS 6.4.0｜普通留言，北京胡同场景",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "我真帅",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77766327&sn=42f606a2071c582c&appver=900",
+                "text": "认为辅助驾驶动作偏激进，因此平时不太敢使用。",
+                "scope": "中国｜图灵芯片车型与 XOS 6.4.0｜自述已经升级，车型未注明",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "卩丶簡簡單單",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77764430&sn=42f606a2071c582c&appver=900",
+                "text": "询问 M02 何时可升级到 6 系统。",
+                "scope": "中国｜图灵芯片车型与 XOS 6.4.0｜普通留言，M02",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "魂散",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77764500&sn=42f606a2071c582c&appver=900",
+                "text": "提到生成素材要花 99 积分，动作和姿势的可选范围仍少。",
+                "scope": "中国｜图灵芯片车型与 XOS 6.4.0｜普通留言，6.4 座舱功能",
+                "date": "2026-12-23"
+              }
+            ]
+          }
+        ]
+      },
+      "sections": [
+        {
+          "title": "首批车型与推送节奏",
+          "paragraphs": [
+            "12 月 23 日，小鹏启动 XOS 6.4.0 分批推送，覆盖搭载图灵芯片的车型。首批自适应减速功能涉及 G9L 和 MONA L05 的指定版本，驾驶员松开加速踏板时，系统可按前方路况调整能量回收力度。",
+            "后续批次与不同芯片版本存在差异。小鹏此前说明，其他图灵车型将逐步覆盖，双 Orin-X Max 仍按适配进度推送。"
+          ],
+          "sources": [
+            "46272",
+            "brand",
+            "m1"
+          ]
+        },
+        {
+          "title": "人工驾驶减速与辅助驾驶更新",
+          "paragraphs": [
+            "本次同时升级 VLA 2.0 的起步、变道和路线跟随，并优化园区地库通行。小鹏此前给出的拥堵路况制动踏板介入减少 95%、城市通勤续航提升 12.4%，是品牌发布口径。",
+            "具体车型对导航灯组显示、盲区提醒、泊车和地库通行的适配各有范围，车主可在更新说明中核对。"
+          ],
+          "sources": [
+            "46272",
+            "m1",
+            "m2",
+            "m3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeekr-001-batman-d23",
+      "brand": "极氪",
+      "category": "联名与选装",
+      "title": "2027 款极氪 001 公布蝙蝠侠套装，全系车型可选",
+      "facts": "12 月 23 日，极氪公开 2027 款 001 蝙蝠侠限量套装的整车外观，称该套装面向全系开放。品牌宣布 12 月 24 日开启预售、展车到店，2027 年 1 月 8 日上市并开始交付。",
+      "eventDate": "2026-12-23",
+      "topics": [
+        "联名与选装"
+      ],
+      "sources": [
+        {
+          "id": "46300",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/300.htm",
+          "label": "阅读整车公开与全系可选",
+          "supports": "整车公开与全系可选",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m1",
+          "name": "汽车之家",
+          "url": "https://www.autohome.com.cn/news/202612/1319177.html?from=m&platform-key=pc",
+          "label": "阅读车身、内饰和座舱定制",
+          "supports": "车身、内饰和座舱定制",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m2",
+          "name": "易车",
+          "url": "https://www.bitauto.com/news/1003115684524.html",
+          "label": "阅读全系可选与发售节奏",
+          "supports": "全系可选与发售节奏",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m3",
+          "name": "什么值得买",
+          "url": "https://post.smzdm.com/p/a82w4x57/",
+          "label": "阅读套装价格及拆选仍待披露",
+          "supports": "套装价格及拆选仍待披露",
+          "publishedOn": "2026-12-23"
+        }
+      ],
+      "summarySources": [
+        "46300",
+        "m1"
+      ],
+      "detailIntro": [
+        "12 月 23 日，极氪公开 2027 款 001 蝙蝠侠限量套装的整车外观，称该套装面向全系开放。品牌宣布 12 月 24 日开启预售、展车到店，2027 年 1 月 8 日上市并开始交付。",
+        "品牌物料展示黑黄配色，以及门板图案、迎宾灯、仪表背景和 EVA 语音助手等主题设计。12 月 23 日公开材料尚未给出套装单独定价、限量台数或零件拆选规则。"
+      ],
+      "caseSummary": "联名传播覆盖外观和车机。预售阶段需要让消费者能查清可配车型、选装金额、配额和交付安排。",
+      "media": [
+        {
+          "image": "assets/media/d23-46300-1.jpg",
+          "url": "https://www2.autoimg.cn/chejiahaodfs/g36/M0B/2A/88/620x0_1_autohomecar__pIYBAGsrexiAaXACAAGNcGuwdX4710.jpg",
+          "width": 1000,
+          "height": 613,
+          "label": "查看原始配图",
+          "caption": "极氪 001 蝙蝠侠套装两款车色",
+          "alt": "极氪 001 蝙蝠侠套装两款车色",
+          "credit": "极氪／汽车之家"
+        },
+        {
+          "image": "assets/media/d23-46300-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/9b82a29f-6c24-4ecc-9394-875fa319d816.jpg",
+          "width": 750,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "极氪 001 联名套装预告海报",
+          "alt": "极氪 001 联名套装预告海报",
+          "credit": "极氪／IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "中国｜2027 款极氪 001 联名套装",
+            "conclusion": "各报道共同引用极氪官宣。汽车之家梳理设计，易车关注全系选装和两段节奏，什么值得买指出尚未披露的计价与限量信息。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/300.htm",
+                "text": "根据极氪物料核对预售与交付日期，并回顾工信部申报中的车身和悬架尺寸。",
+                "scope": "中国｜2027 款极氪 001 联名套装",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "汽车之家",
+                "platform": "汽车之家",
+                "url": "https://www.autohome.com.cn/news/202612/1319177.html?from=m&platform-key=pc",
+                "text": "从外观和使用界面梳理黑黄对比色、蝙蝠主题内饰及车机动画，展示定制覆盖的不同接触点。",
+                "scope": "中国｜2027 款极氪 001 联名套装",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "易车",
+                "platform": "易车",
+                "url": "https://www.bitauto.com/news/1003115684524.html",
+                "text": "以全系开放为重点梳理选配范围，列出预售、到店和正式上市交付两个阶段。",
+                "scope": "中国｜2027 款极氪 001 联名套装",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "什么值得买",
+                "platform": "什么值得买",
+                "url": "https://post.smzdm.com/p/a82w4x57/",
+                "text": "指出已公布的是整套选装，单独计价、限量数与单项拆选规则仍未公布。",
+                "scope": "中国｜2027 款极氪 001 联名套装",
+                "date": "2026-12-23"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "中国｜2027 款极氪 001 联名套装",
+            "conclusion": "留言集中在灯组、蝙蝠标志与车型定位。有人喜欢外观细节，也有人质疑贴图与原作车身的关联，另有人关注车牌颜色和用车条件。",
+            "entries": [
+              {
+                "author": "9Chen",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77765274&sn=f7855a8e41ac1849&appver=900",
+                "text": "认为灯组像眼睛，是这台车辨识度最高的部分，也最容易造成审美分歧。",
+                "scope": "中国｜2027 款极氪 001 联名套装｜普通留言，外观评价",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "MilesWang",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77764371&sn=f7855a8e41ac1849&appver=900",
+                "text": "“给007gt更合适吧”，认为 001 的车型格调与蝙蝠侠主题匹配度一般。",
+                "scope": "中国｜2027 款极氪 001 联名套装｜普通留言，车系定位",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "woodyqiu",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77764593&sn=f7855a8e41ac1849&appver=900",
+                "text": "认为加图案仍不足以呈现蝙蝠战车，指出车身形状与影视中的车辆差别大。",
+                "scope": "中国｜2027 款极氪 001 联名套装｜普通留言，外观评价",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "临渊笔记",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77764624&sn=f7855a8e41ac1849&appver=900",
+                "text": "关注隐藏式门把手的操作方式，也希望明确辅助驾驶免费体验期。",
+                "scope": "中国｜2027 款极氪 001 联名套装｜普通留言，2027 款使用条件",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "sq_chaos",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77764362&sn=f7855a8e41ac1849&appver=900",
+                "text": "更喜欢诺兰版蝙蝠侠三部曲中的标志。",
+                "scope": "中国｜2027 款极氪 001 联名套装｜普通留言，标识偏好",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "软媒新友2687144",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77764555&sn=f7855a8e41ac1849&appver=900",
+                "text": "喜欢套装外观，同时指出绿色车牌会改变黑黄涂装的整体观感。",
+                "scope": "中国｜2027 款极氪 001 联名套装｜普通留言，车牌与涂装",
+                "date": "2026-12-23"
+              }
+            ]
+          }
+        ]
+      },
+      "sections": [
+        {
+          "title": "先公布外观，再开放预售",
+          "paragraphs": [
+            "12 月 23 日，极氪公开 2027 款 001 蝙蝠侠限量套装的整车外观，称该套装面向全系开放。品牌宣布 12 月 24 日开启预售、展车到店，2027 年 1 月 8 日上市并开始交付。",
+            "工信部此前申报中已出现黑黄配色。套装展示极夜黑和哑光岩灰两款外观车色。品牌把外观公开和预售安排在连续两天，随后将上市与交付放在同一天。"
+          ],
+          "sources": [
+            "46300",
+            "m1",
+            "m2"
+          ]
+        },
+        {
+          "title": "联名套装覆盖的配置",
+          "paragraphs": [
+            "品牌物料展示黑黄配色，以及门板图案、迎宾灯、仪表背景和 EVA 语音助手等主题设计。12 月 23 日公开材料尚未给出套装单独定价、限量台数或零件拆选规则。",
+            "部分留言在意灯组与标志是否符合各自熟悉的影视版本，也有人提到车牌颜色会影响整车观感。"
+          ],
+          "sources": [
+            "46300",
+            "m1",
+            "m3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "byd-ti7-rotterdam-d23",
+      "brand": "比亚迪／方程豹",
+      "category": "海外与知识产权",
+      "title": "鹿特丹法院驳回捷豹路虎紧急请求，钛 7 欧盟临时限制仍有效",
+      "facts": "鹿特丹地区法院 12 月 22 日作出临时程序裁定，次日公开裁定全文。捷豹路虎要求基于著作权与不正当模仿追加禁令等请求，法院认为缺乏紧迫性。",
+      "eventDate": "2026-12-22",
+      "topics": [
+        "海外与知识产权"
+      ],
+      "sources": [
+        {
+          "id": "46463",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/463.htm",
+          "label": "阅读裁定公示与欧盟销售限制",
+          "supports": "裁定公示与欧盟销售限制",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "court",
+          "name": "荷兰司法机构",
+          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-rotterdam/nieuws/2026/12/geen-spoedeisend-belang-bij-vorderingen-van-jlr-tegen-byd",
+          "label": "阅读鹿特丹法院裁定及理由",
+          "supports": "鹿特丹法院裁定及理由",
+          "publishedOn": "2026-12-22"
+        },
+        {
+          "id": "m1",
+          "name": "财新",
+          "url": "https://companies.caixin.com/m/2026-12-23/102518381.html",
+          "label": "阅读鹿特丹紧急申请与既有禁令",
+          "supports": "鹿特丹紧急申请与既有禁令",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m2",
+          "name": "paultan.org",
+          "url": "https://paultan.org/2026/12/23/jlr-loses-dutch-copyright-case-byd-ti7-eu-ban-stays/",
+          "label": "阅读宣传图片和多地诉讼",
+          "supports": "宣传图片和多地诉讼",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m3",
+          "name": "Electrifying",
+          "url": "https://www.electrifying.com/blog/article/jlr-byd-copyright-case-defender-ti7-netherlands",
+          "label": "阅读禁令效果与费用",
+          "supports": "禁令效果与费用",
+          "publishedOn": "2026-12-23"
+        }
+      ],
+      "summarySources": [
+        "46463",
+        "court"
+      ],
+      "detailIntro": [
+        "鹿特丹地区法院 12 月 22 日作出临时程序裁定，次日公开裁定全文。捷豹路虎要求基于著作权与不正当模仿追加禁令等请求，法院认为缺乏紧迫性。",
+        "海牙法院 11 月基于欧盟注册外观设计作出的临时禁令继续有效。鹿特丹法院指出，现有禁令已提供类似保护，也未见钛 7 即将投入欧盟市场的证据。"
+      ],
+      "caseSummary": "这次裁定处理的是紧急救济条件。车型在欧盟销售仍受海牙命令约束，英国和澳大利亚的进展各依当地程序。",
+      "media": [
+        {
+          "image": "assets/media/d23-46463-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/8210deaa-673b-4c3a-99b0-b296fc209d43.png",
+          "width": 1000,
+          "height": 739,
+          "label": "查看原始配图",
+          "caption": "钛 7 与捷豹路虎设计争议报道配图",
+          "alt": "钛 7 与捷豹路虎设计争议报道配图",
+          "credit": "IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "荷兰与欧盟｜钛 7 紧急救济程序",
+            "conclusion": "多家报道围绕同一份法院裁定，分别解释欧盟禁令、宣传图片和诉讼费用。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/463.htm",
+                "text": "梳理鹿特丹裁定与海牙此前发出临时禁令的关系。",
+                "scope": "荷兰与欧盟｜钛 7 紧急救济程序",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "财新",
+                "platform": "财新",
+                "url": "https://companies.caixin.com/m/2026-12-23/102518381.html",
+                "text": "梳理鹿特丹驳回请求后，海牙外观设计禁令仍有效的程序关系。",
+                "scope": "荷兰与欧盟｜钛 7 紧急救济程序",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "paultan.org",
+                "platform": "paultan.org",
+                "url": "https://paultan.org/2026/12/23/jlr-loses-dutch-copyright-case-byd-ti7-eu-ban-stays/",
+                "text": "指出裁定也涉及欧洲宣传图片，并交代英国和澳大利亚另有争议进展。",
+                "scope": "荷兰与欧盟｜钛 7 紧急救济程序",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "Electrifying",
+                "platform": "Electrifying",
+                "url": "https://www.electrifying.com/blog/article/jlr-byd-copyright-case-defender-ti7-netherlands",
+                "text": "把诉讼结果放在欧洲销售限制中观察，补充捷豹路虎承担逾 2.8 万欧元诉讼费用。",
+                "scope": "荷兰与欧盟｜钛 7 紧急救济程序",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "荷兰与欧盟｜钛 7 紧急救济程序",
+            "conclusion": "留言关注钛 7 的侧面设计、海外版本及欧洲上市时间。样本为公开报道下的讨论者。",
+            "entries": [
+              {
+                "author": "iReallyhatework",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77766478&sn=2a6681ec2741e868&appver=900",
+                "text": "建议出海产品进一步拉开外观差异，减少设计争议。",
+                "scope": "荷兰与欧盟｜钛 7 紧急救济程序｜普通留言，原创性",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "软媒新友2112420",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77766539&sn=2a6681ec2741e868&appver=900",
+                "text": "觉得钛 7 的侧面与卫士接近，并提到多款国产大型 SUV 从远处看也有类似侧面轮廓。",
+                "scope": "荷兰与欧盟｜钛 7 紧急救济程序｜普通留言，外观对比",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "MolyLabs",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77766564&sn=2a6681ec2741e868&appver=900",
+                "text": "“外国的钛7跟国内的是一个东西吗？”关心海外版与中国市场版本的差异。",
+                "scope": "荷兰与欧盟｜钛 7 紧急救济程序｜普通留言，版本差异",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "一个安安静静的帅家伙",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77766441&sn=2a6681ec2741e868&appver=900",
+                "text": "认为诉讼会影响车型进入欧洲的时间，关注的是市场窗口。",
+                "scope": "荷兰与欧盟｜钛 7 紧急救济程序｜普通留言，诉讼影响",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "porsche-718-used-d23",
+      "brand": "保时捷",
+      "category": "价格沟通",
+      "title": "保时捷回应二手 718 低价传闻，强调车况与成交价口径",
+      "facts": "12 月 23 日，保时捷回应中国市场个别二手 718 低报价报道，称报道未交代车辆状况，引用的是个别经销商报价。",
+      "eventDate": "2026-12-23",
+      "topics": [
+        "价格沟通"
+      ],
+      "sources": [
+        {
+          "id": "46367",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/367.htm",
+          "label": "阅读二手车报价与品牌回应",
+          "supports": "二手车报价与品牌回应",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m1",
+          "name": "新浪科技",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfcppf7465826.shtml",
+          "label": "阅读车况、报价与成交的区别",
+          "supports": "车况、报价与成交的区别",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m2",
+          "name": "什么值得买",
+          "url": "https://post.smzdm.com/p/a4q6zekx/",
+          "label": "阅读拆解经销商口述和数据限度",
+          "supports": "拆解经销商口述和数据限度",
+          "publishedOn": "2026-12-23"
+        }
+      ],
+      "summarySources": [
+        "46367",
+        "m1"
+      ],
+      "detailIntro": [
+        "12 月 23 日，保时捷回应中国市场个别二手 718 低报价报道，称报道未交代车辆状况，引用的是个别经销商报价。",
+        "相关报道分别提到车商称二手 718 可从 20 多万元起，以及另一台具体型号和车况未公开的保时捷报价约 20 万。两处报价来自不同车辆情境。"
+      ],
+      "caseSummary": "对外引用二手车价格时，应同时列出车型年款、里程及车损记录，并注明是挂牌、收购还是成交口径。",
+      "media": [
+        {
+          "image": "assets/media/d23-46367-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/5a67d13a-1dc8-4538-8dbd-faf0f4373923.jpg",
+          "width": 1000,
+          "height": 423,
+          "label": "查看原始配图",
+          "caption": "保时捷二手车价格回应报道配图",
+          "alt": "保时捷二手车价格回应报道配图",
+          "credit": "IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "中国｜二手保时捷报价",
+            "conclusion": "列出车商试探性报价，转述品牌对车况未知、报价未经成交核验的回应。 报道引述品牌回应，指出低价材料未披露车况，个别报价无法代表同一车型的实际成交水平。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/367.htm",
+                "text": "列出车商试探性报价，转述品牌对车况未知、报价未经成交核验的回应。",
+                "scope": "中国｜二手保时捷报价",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "新浪科技",
+                "platform": "新浪财经",
+                "url": "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfcppf7465826.shtml",
+                "text": "报道引述品牌回应，指出低价材料未披露车况，个别报价无法代表同一车型的实际成交水平。",
+                "scope": "中国｜二手保时捷报价",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "什么值得买",
+                "platform": "什么值得买",
+                "url": "https://post.smzdm.com/p/a4q6zekx/",
+                "text": "把当初落地价、收车价和拟销售价格拆开，指出里程和车况信息缺失，无法用一个案例计算车型保值率。",
+                "scope": "中国｜二手保时捷报价",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "详情仍缺 1 家媒体。IT之家：列出车商试探性报价，转述品牌对车况未知、报价未经成交核验的回应。；新浪科技：报道引述品牌回应，指出低价材料未披露车况，个别报价无法代表同一车型的实际成交水平。；什么值得买：把当初落地价、收车价和拟销售价格拆开，指出里程和车况信息缺失，无法用一个案例计算车型保值率。；澎湃号媒体原文：与新浪科技及 IT 之家引用同一车企回应，未再计入。",
+            "searchLog": [
+              {
+                "channel": "IT之家",
+                "query": "https://www.ithome.com/1/046/367.htm",
+                "result": "列出车商试探性报价，转述品牌对车况未知、报价未经成交核验的回应。"
+              },
+              {
+                "channel": "新浪科技",
+                "query": "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfcppf7465826.shtml",
+                "result": "报道引述品牌回应，指出低价材料未披露车况，个别报价无法代表同一车型的实际成交水平。"
+              },
+              {
+                "channel": "什么值得买",
+                "query": "https://post.smzdm.com/p/a4q6zekx/",
+                "result": "把当初落地价、收车价和拟销售价格拆开，指出里程和车况信息缺失，无法用一个案例计算车型保值率。"
+              },
+              {
+                "channel": "澎湃号媒体原文",
+                "query": "十几万拿下新款二手车？保时捷回应",
+                "result": "与新浪科技及 IT 之家引用同一车企回应，未再计入。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "中国｜二手保时捷报价",
+            "conclusion": "讨论集中在 2016 年款值不值、保险保养费用，以及门店回收价和挂牌价之间的差异。",
+            "entries": [
+              {
+                "author": "Zluminum",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77765568&sn=c6e3b22d980a37a7&appver=900",
+                "text": "认为 2016 年款 718 已较旧，20 多万元的价格吸引力有限。",
+                "scope": "中国｜二手保时捷报价｜普通留言，年款与要价",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "hickey",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77765893&sn=c6e3b22d980a37a7&appver=900",
+                "text": "询问保险、保养一年需要多少钱，以及轻微磕碰的维修成本。",
+                "scope": "中国｜二手保时捷报价｜潜在购车讨论",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "赵子龙的龙",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77765620&sn=c6e3b22d980a37a7&appver=900",
+                "text": "称亲友 2023 年购入的 718 行驶约两万公里、自述未出险，门店回收报价 30 万元。",
+                "scope": "中国｜二手保时捷报价｜转述亲友的 2023 年购车经历",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "Brony_Li",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77766780&sn=c6e3b22d980a37a7&appver=900",
+                "text": "假设预算为 24 万元，表示会把小米 SU7 与二手 718 放在一起比较。",
+                "scope": "中国｜二手保时捷报价｜普通留言，购车比较",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "nio-folding-wheel-d23",
+      "brand": "蔚来",
+      "category": "产品沟通",
+      "title": "李斌以折叠方向盘为例，要求增配先说明使用场景",
+      "facts": "NIO Day 2026 后的媒体沟通中，蔚来李斌谈及折叠方向盘。12 月 23 日公开的报道显示，他认可线控转向的价值，并质疑折叠功能的实际使用频率与成本。",
+      "eventDate": "2026-12-21",
+      "topics": [
+        "产品沟通"
+      ],
+      "sources": [
+        {
+          "id": "46389",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/389.htm",
+          "label": "阅读媒体沟通会与方向盘观点",
+          "supports": "媒体沟通会与方向盘观点",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m1",
+          "name": "电车界",
+          "url": "https://tech.ifeng.com/c/8z5mbxabaKg",
+          "label": "阅读新增功能的取舍及回应",
+          "supports": "新增功能的取舍及回应",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m2",
+          "name": "ITBear",
+          "url": "https://m.itbear.com.cn/html/2026-12/1640515.html",
+          "label": "阅读线控转向与低频功能之分",
+          "supports": "线控转向与低频功能之分",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m3",
+          "name": "新京报贝壳财经",
+          "url": "https://www.bjnews.com.cn/detail/1797855111169816.html",
+          "label": "阅读此前采访中的创新取舍",
+          "supports": "此前采访中的创新取舍",
+          "publishedOn": "2026-12-21"
+        }
+      ],
+      "summarySources": [
+        "46389",
+        "m1"
+      ],
+      "detailIntro": [
+        "NIO Day 2026 后的媒体沟通中，蔚来李斌谈及折叠方向盘。12 月 23 日公开的报道显示，他认可线控转向的价值，并质疑折叠功能的实际使用频率与成本。",
+        "李斌要求团队回答每增加一项功能，用户会失去什么。秦力洪在沟通中将这一讨论解释为对蔚来自身产品决策的反思。"
+      ],
+      "caseSummary": "车上等候休息是用户留言提出的具体场景。品牌可用场景频率、乘坐空间变化和硬件成本来解释配置选择。",
+      "media": [
+        {
+          "image": "assets/media/d23-46389-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/5bf80e58-f76b-4ccf-8b6a-8f17b2a3b722.jpg",
+          "width": 750,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "蔚来 NIO Day 后媒体沟通报道配图",
+          "alt": "蔚来 NIO Day 后媒体沟通报道配图",
+          "credit": "IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "中国｜车内设计与折叠方向盘",
+            "conclusion": "转述李斌对日常用不到的展示功能的批评，以及对这项设计讨论的限定。 记录秦力洪将讨论界定为内部反思，并补充李斌用减重成本说明每项增配都应评估消费者得到与失去的价值。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/389.htm",
+                "text": "转述李斌对日常用不到的展示功能的批评，以及对这项设计讨论的限定。",
+                "scope": "中国｜车内设计与折叠方向盘",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "电车界",
+                "platform": "凤凰网",
+                "url": "https://tech.ifeng.com/c/8z5mbxabaKg",
+                "text": "记录秦力洪将讨论界定为内部反思，并补充李斌用减重成本说明每项增配都应评估消费者得到与失去的价值。",
+                "scope": "中国｜车内设计与折叠方向盘",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "ITBear",
+                "platform": "ITBear",
+                "url": "https://m.itbear.com.cn/html/2026-12/1640515.html",
+                "text": "以低频用途、重量和成本为切入点，梳理李斌对线控转向和折叠结构的不同产品评价。",
+                "scope": "中国｜车内设计与折叠方向盘",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "新京报贝壳财经",
+                "platform": "新京报贝壳财经",
+                "url": "https://www.bjnews.com.cn/detail/1797855111169816.html",
+                "text": "此前专访中，李斌将创新与日常用户需求、服务体验和经营效率联系起来，可用于理解本次回应的产品逻辑。",
+                "scope": "中国｜车内设计与折叠方向盘",
+                "date": "2026-12-21"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "中国｜车内设计与折叠方向盘",
+            "conclusion": "等人或驻车休息时的腿部空间被举作可能用途，另一部分留言关注低频功能的硬件成本。",
+            "entries": [
+              {
+                "author": "分蛋糕的艺术",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77765708&sn=77ee34a8abefca8d&appver=900",
+                "text": "留言者称自己正坐在车里等人，希望收起方向盘后能放平座椅伸腿休息。",
+                "scope": "中国｜车内设计与折叠方向盘｜普通留言，车内等候",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "大土土咩",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77765577&sn=77ee34a8abefca8d&appver=900",
+                "text": "担心折叠机构的新增成本最终由消费者承担。",
+                "scope": "中国｜车内设计与折叠方向盘｜普通留言，增配成本",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "朱丶工作室",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77765543&sn=77ee34a8abefca8d&appver=900",
+                "text": "提出折叠方向盘可以在停车休息时让出空间。",
+                "scope": "中国｜车内设计与折叠方向盘｜普通留言，驻车休息",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "软媒新友2112420",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77765612&sn=77ee34a8abefca8d&appver=900",
+                "text": "以钓鱼、切菜等展示场景追问车企如何判断发布会里的演示是否具有日常用途。",
+                "scope": "中国｜车内设计与折叠方向盘｜普通留言，展示方式",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "toyota-hybrid-recalls-d23",
+      "brand": "丰田",
+      "category": "美国与召回",
+      "title": "美国监管披露丰田两项混动召回，合计涉及 146,819 辆",
+      "facts": "12 月 23 日，路透社根据美国国家公路交通安全管理局披露报道，丰田在美国两项召回涉及坦途混动及红杉混动车型，共 146,819 辆。丰田此前已于 12 月 15 日宣布两项召回。",
+      "eventDate": "2026-12-23",
+      "topics": [
+        "美国与召回"
+      ],
+      "sources": [
+        {
+          "id": "46398",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/398.htm",
+          "label": "阅读美国召回规模与两种故障",
+          "supports": "美国召回规模与两种故障",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "toyota",
+          "name": "丰田美国",
+          "url": "https://pressroom.toyota.com/toyota-recalls-certain-toyota-tundra-hybrid-and-sequoia-vehicles/",
+          "label": "阅读两项召回的车主处理安排",
+          "supports": "两项召回的车主处理安排",
+          "publishedOn": "2026-12-15"
+        },
+        {
+          "id": "m1",
+          "name": "路透社",
+          "url": "https://www.streetinsider.com/Reuters/Toyota%2Brecalls%2Bover%2B146%2C000%2Bhybrid%2Bvehicles%2Bin%2BUS%2Bover%2Bpossible%2Bengine%2Bstall%2C%C2%A0NHTSA%2Bsays/27508669.html",
+          "label": "阅读美国监管批次与修复",
+          "supports": "美国监管批次与修复",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m2",
+          "name": "快科技",
+          "url": "https://tech.ifeng.com/c/8z5nhz25ooe",
+          "label": "阅读区分前序非混动召回",
+          "supports": "区分前序非混动召回",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m3",
+          "name": "什么值得买",
+          "url": "https://post.smzdm.com/p/ae6o7q8z/",
+          "label": "阅读区分涉及数量与故障数量",
+          "supports": "区分涉及数量与故障数量",
+          "publishedOn": "2026-12-23"
+        }
+      ],
+      "summarySources": [
+        "46398",
+        "m1"
+      ],
+      "detailIntro": [
+        "12 月 23 日，路透社根据美国国家公路交通安全管理局披露报道，丰田在美国两项召回涉及坦途混动及红杉混动车型，共 146,819 辆。丰田此前已于 12 月 15 日宣布两项召回。",
+        "其中 122,407 辆涉及发动机制造残屑与主轴承，报道时修复方案仍在制定。另有 24,412 辆涉及可能出现裂纹的凸轮轴，经销商将免费检查并按需更换。"
+      ],
+      "caseSummary": "两项召回的车辆批次、零部件及处理安排各有范围，车辆是否涉及应以美国召回查询与车主通知为准。",
+      "media": [
+        {
+          "image": "assets/media/d23-46398-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/68d03b98-9fcb-45d5-8c52-94c2a9e4514d.png",
+          "width": 1000,
+          "height": 666,
+          "label": "查看原始配图",
+          "caption": "丰田美国混动召回报道配图",
+          "alt": "丰田美国混动召回报道配图",
+          "credit": "IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "美国｜坦途与红杉混动",
+            "conclusion": "路透社及 IT 之家根据同一监管披露拆分两批车辆，快科技对照前序非混动召回，什么值得买区分召回车辆数与实际故障数。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/398.htm",
+                "text": "列明受影响车型、V35A 主轴承失效风险及第二批凸轮轴可能出现裂纹。",
+                "scope": "美国｜坦途与红杉混动",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "路透社",
+                "platform": "StreetInsider",
+                "url": "https://www.streetinsider.com/Reuters/Toyota%2Brecalls%2Bover%2B146%2C000%2Bhybrid%2Bvehicles%2Bin%2BUS%2Bover%2Bpossible%2Bengine%2Bstall%2C%C2%A0NHTSA%2Bsays/27508669.html",
+                "text": "根据 NHTSA 披露给出两批确切数量，第一批修复方案仍在制定，第二批免费检查并按需更换凸轮轴。",
+                "scope": "美国｜坦途与红杉混动",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "快科技",
+                "platform": "凤凰网",
+                "url": "https://tech.ifeng.com/c/8z5nhz25ooe",
+                "text": "对照前序非混动 V35A 召回与此次混动批次，提醒前序处理方案不能直接套用到仍待方案的混动车。",
+                "scope": "美国｜坦途与红杉混动",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "什么值得买",
+                "platform": "什么值得买",
+                "url": "https://post.smzdm.com/p/ae6o7q8z/",
+                "text": "将 146,819 辆明确为两批召回范围内的车辆数，并指出报道未公布实际熄火或事故统计。",
+                "scope": "美国｜坦途与红杉混动",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "美国｜坦途与红杉混动",
+            "conclusion": "留言关心熄火、缺陷发现流程，以及混动与燃油车型范围。所列样本属于中国媒体评论区讨论。",
+            "entries": [
+              {
+                "author": "很多人都说我真诚",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77766073&sn=cf79bea7fdb5fa1a&appver=900",
+                "text": "对行驶中发动机熄火这一风险表示关切。",
+                "scope": "美国｜坦途与红杉混动｜普通留言，行驶熄火",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "软媒新友2712222",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77766971&sn=cf79bea7fdb5fa1a&appver=900",
+                "text": "追问缺陷是厂商自行发现还是由其他渠道发现，并讨论主动公布召回对品牌声誉的影响。",
+                "scope": "美国｜坦途与红杉混动｜普通留言，缺陷发现与披露",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "Missaway",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77767507&sn=cf79bea7fdb5fa1a&appver=900",
+                "text": "提到此前以为混动 V35A 不在问题范围内，看到新通告后关注两类动力涉及的批次。",
+                "scope": "美国｜坦途与红杉混动｜普通留言，混动与燃油版",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "兜里有音响",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77765981&sn=cf79bea7fdb5fa1a&appver=900",
+                "text": "以自己遇到的摩托车熄火经历举例，关注厂商对熄火问题的承认及处理。",
+                "scope": "美国｜坦途与红杉混动｜普通留言，自述其他车辆经历",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "aito-e-trademark-response-d23",
+      "brand": "赛力斯／问界",
+      "category": "品牌与商标",
+      "title": "赛力斯回应 E 系列商标，为名称储备",
+      "facts": "12 月 23 日，赛力斯回应问界 E7、E8、E9 商标，称属于储备注册。公开记录显示，E9 已进入初审公告，E8 与 E7 等待实质审查。",
+      "eventDate": "2026-12-23",
+      "topics": [
+        "品牌与商标"
+      ],
+      "sources": [
+        {
+          "id": "46573",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/573.htm",
+          "label": "阅读储备注册及商标审查进度",
+          "supports": "储备注册及商标审查进度",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m1",
+          "name": "财闻",
+          "url": "https://finance.eastmoney.com/a/202612233962546745.html",
+          "label": "阅读企业回应与商标审批状态",
+          "supports": "企业回应与商标审批状态",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m2",
+          "name": "CNMO",
+          "url": "https://www.sina.cn/news/detail/5379416326930697.html",
+          "label": "阅读申请号码与历史业务表态",
+          "supports": "申请号码与历史业务表态",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m3",
+          "name": "车质网",
+          "url": "https://www.12365auto.com/news/20261223/581506.shtml",
+          "label": "阅读商标品类和阶段",
+          "supports": "商标品类和阶段",
+          "publishedOn": "2026-12-23"
+        }
+      ],
+      "summarySources": [
+        "46573",
+        "m1"
+      ],
+      "detailIntro": [
+        "12 月 23 日，赛力斯回应问界 E7、E8、E9 商标，称属于储备注册。公开记录显示，E9 已进入初审公告，E8 与 E7 等待实质审查。",
+        "三枚商标申请日期为 9 月 28 日，均属第 12 类。赛力斯 9 月曾公开谈及择机进入轿车、MPV 等市场，本次回应未披露对应车型或上市安排。"
+      ],
+      "caseSummary": "对外沟通应分别列明商标进度、产品准入及上市节点，便于读者准确理解当前进度。",
+      "media": [
+        {
+          "image": "assets/media/d23-46573-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/de6c198b-f94c-4556-b1f3-57a32abc4c1d.jpg",
+          "width": 1000,
+          "height": 398,
+          "label": "查看原始配图",
+          "caption": "赛力斯问界 E 系列商标记录",
+          "alt": "赛力斯问界 E 系列商标记录",
+          "credit": "IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "中国｜问界 E7、E8、E9 商标",
+            "conclusion": "报道 E9 与 E8、E7 的不同进度，同时引述专家对产品线延伸的看法。 直接引述赛力斯答复，确认是储备注册，并记录 E9 初审与 E8、E7 待实审的差异。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/573.htm",
+                "text": "报道 E9 与 E8、E7 的不同进度，同时引述专家对产品线延伸的看法。",
+                "scope": "中国｜问界 E7、E8、E9 商标",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "财闻",
+                "platform": "东方财富",
+                "url": "https://finance.eastmoney.com/a/202612233962546745.html",
+                "text": "直接引述赛力斯答复，确认是储备注册，并记录 E9 初审与 E8、E7 待实审的差异。",
+                "scope": "中国｜问界 E7、E8、E9 商标",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "CNMO",
+                "platform": "新浪新闻",
+                "url": "https://www.sina.cn/news/detail/5379416326930697.html",
+                "text": "补充申请号、初审期号与 9 月车企管理层关于轿车和 MPV 的原话背景。",
+                "scope": "中国｜问界 E7、E8、E9 商标",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "车质网",
+                "platform": "车质网",
+                "url": "https://www.12365auto.com/news/20261223/581506.shtml",
+                "text": "从第 12 类运载工具的申请范围解读商标动作，保留了各申请当前状态。",
+                "scope": "中国｜问界 E7、E8、E9 商标",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "中国｜问界 E7、E8、E9 商标",
+            "conclusion": "读者把 E 系列与潜在轿车关联，并询问同一生态里的品牌分工。商标所对应的车型仍未公开。",
+            "entries": [
+              {
+                "author": "软媒用户1413656",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77767465&sn=7dd2c65cfde9976f&appver=900",
+                "text": "把 E 系列理解为潜在轿车命名。",
+                "scope": "中国｜问界 E7、E8、E9 商标｜普通留言，车型猜测",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "软媒新友2634591",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77767520&sn=7dd2c65cfde9976f&appver=900",
+                "text": "举享界 S9 和智界 S7，询问问界潜在轿车在同一生态内怎样定位。",
+                "scope": "中国｜问界 E7、E8、E9 商标｜普通留言，品牌产品分工",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "老死不相思",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77767598&sn=7dd2c65cfde9976f&appver=900",
+                "text": "把申请看作品牌名称储备，同时用另一个赛力斯相关品牌仍推 SUV 举例，讨论是否会真的拓展新车身类型。",
+                "scope": "中国｜问界 E7、E8、E9 商标｜普通留言，商标与车型区别",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "一袋米抗几楼",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77767617&sn=7dd2c65cfde9976f&appver=900",
+                "text": "以采购华为系统为由，追问产品自主与供应商合作如何同时成立。",
+                "scope": "中国｜问界 E7、E8、E9 商标｜普通留言，合作方式",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "honda-gm-projects-d23",
+      "brand": "本田／通用汽车",
+      "category": "北美与合作",
+      "title": "本田结束与通用汽车现有项目，Prologue 计划月底停产",
+      "facts": "12 月 23 日，本田方面表示，与通用汽车现有合作项目将结束。由通用平台支持、在墨西哥生产的本田纯电 SUV Prologue 计划于 12 月底停产，联合燃料电池生产项目也将结束。",
+      "eventDate": "2026-12-23",
+      "topics": [
+        "北美与合作"
+      ],
+      "sources": [
+        {
+          "id": "46352",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/352.htm",
+          "label": "阅读两类合作项目结束",
+          "supports": "两类合作项目结束",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m1",
+          "name": "汽车之家",
+          "url": "https://www.autohome.com.cn/news/202612/1319179.html?from=m&platform-key=pc",
+          "label": "阅读历史车型与双方分工",
+          "supports": "历史车型与双方分工",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m2",
+          "name": "法新社",
+          "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/honda-gm-partnership-ends/",
+          "label": "阅读本田发言人确认现有项目",
+          "supports": "本田发言人确认现有项目",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m3",
+          "name": "新浪财经",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcifh0784957.shtml",
+          "label": "阅读交付表现及车主服务",
+          "supports": "交付表现及车主服务",
+          "publishedOn": "2026-12-23"
+        }
+      ],
+      "summarySources": [
+        "46352",
+        "m1"
+      ],
+      "detailIntro": [
+        "12 月 23 日，本田方面表示，与通用汽车现有合作项目将结束。由通用平台支持、在墨西哥生产的本田纯电 SUV Prologue 计划于 12 月底停产，联合燃料电池生产项目也将结束。",
+        "双方合作可追溯至 1999 年的发动机供应。媒体引述本田称现有 Prologue 库存预计可售至 2027 年，已购用户继续通过本田经销商获取零配件、维修保养和质保服务。"
+      ],
+      "caseSummary": "合作退出对外沟通需明确生产结束日、库存销售和车主服务入口，让已购用户能判断后续保障。",
+      "media": [
+        {
+          "image": "assets/media/d23-46352-1.jpg",
+          "url": "https://car3.autoimg.cn/cardfs/product/g24/M05/AC/45/autohomecar__Chxky2UXeh2AWFkBAE5PBq6OWfQ720.jpg",
+          "width": 1000,
+          "height": 750,
+          "label": "查看原始配图",
+          "caption": "本田 Prologue 资料图",
+          "alt": "本田 Prologue 资料图",
+          "credit": "汽车之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "北美｜本田 Prologue 与合作退出",
+            "conclusion": "列出 Prologue 和燃料电池两个现有项目的停产决定。 回顾 2020 年联合开发，通用提供整车平台、奥特能电池和生产，本田负责造型与车型调校。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/352.htm",
+                "text": "列出 Prologue 和燃料电池两个现有项目的停产决定。",
+                "scope": "北美｜本田 Prologue 与合作退出",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "汽车之家",
+                "platform": "汽车之家",
+                "url": "https://www.autohome.com.cn/news/202612/1319179.html?from=m&platform-key=pc",
+                "text": "回顾 2020 年联合开发，通用提供整车平台、奥特能电池和生产，本田负责造型与车型调校。",
+                "scope": "北美｜本田 Prologue 与合作退出",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "法新社",
+                "platform": "The Japan Times",
+                "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/honda-gm-partnership-ends/",
+                "text": "采访确认 Prologue 与燃料电池项目会结束，双方历史合作始于发动机供应。",
+                "scope": "北美｜本田 Prologue 与合作退出",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "新浪财经",
+                "platform": "新浪财经",
+                "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcifh0784957.shtml",
+                "text": "梳理北美交付及停产安排，补充现有库存与经销商售后服务，侧重用户持有阶段。",
+                "scope": "北美｜本田 Prologue 与合作退出",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "北美｜本田 Prologue 与合作退出",
+            "conclusion": "公开留言从电动化竞争与跨国合作讨论项目调整。北美车主的售后与保值反馈仍待补充。",
+            "entries": [
+              {
+                "author": "简单介绍一下",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77764914&sn=532bffe98166d7c5&appver=900",
+                "text": "将合作退出放到电动化竞争背景下，认为传统厂商面临调整压力。",
+                "scope": "北美｜本田 Prologue 与合作退出｜普通留言，产业竞争",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "头号扯淡专家",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77764947&sn=532bffe98166d7c5&appver=900",
+                "text": "将合作结束解读为跨国汽车企业调整美国合作布局。",
+                "scope": "北美｜本田 Prologue 与合作退出｜普通留言，合作关系",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "详情仍缺 2 条用户反馈。IT之家评论区：查到讨论合作调整的留言。仅有感叹、缺少具体观点的留言未采录。；Reddit / r/HondaPrologue：找到 Prologue 租赁和后续换车讨论，原帖直开未取得可核验的具体评论链接，未计入。；Prologue Forums：公开索引未找到可直达此次停产决定的具体用车反馈。",
+            "searchLog": [
+              {
+                "channel": "IT之家评论区",
+                "query": "1046352 本田与通用终止现有项目",
+                "result": "查到讨论合作调整的留言。仅有感叹、缺少具体观点的留言未采录。"
+              },
+              {
+                "channel": "Reddit / r/HondaPrologue",
+                "query": "December 2026 Prologue production end GM",
+                "result": "找到 Prologue 租赁和后续换车讨论，原帖直开未取得可核验的具体评论链接，未计入。"
+              },
+              {
+                "channel": "Prologue Forums",
+                "query": "December 2026 Prologue production discontinued",
+                "result": "公开索引未找到可直达此次停产决定的具体用车反馈。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "waymo-cpuc-minors-d23",
+      "brand": "Waymo",
+      "category": "美国与监管",
+      "title": "加州监管机构工作人员拟就未成年人乘车向 Waymo 罚款",
+      "facts": "美国当地时间 12 月 22 日，加州公用事业委员会执法部门提出 250 万美元罚款方案。所列 387 项涉嫌违规中，355 项涉及未成年人开设账户预订，32 项涉及无成人陪同乘车。",
+      "eventDate": "2026-12-22",
+      "topics": [
+        "美国与监管"
+      ],
+      "sources": [
+        {
+          "id": "46179",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/179.htm",
+          "label": "阅读拟处罚金额及调查区间",
+          "supports": "拟处罚金额及调查区间",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "cpuc",
+          "name": "加州公用事业委员会",
+          "url": "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-staff-issue-proposal-penalizing-waymo-millions-for-violations",
+          "label": "阅读处罚提案、账户违规与听证程序",
+          "supports": "处罚提案、账户违规与听证程序",
+          "publishedOn": "2026-12-22"
+        },
+        {
+          "id": "m1",
+          "name": "路透社",
+          "url": "https://www.investing.com/news/stock-market-news/california-proposes-25-million-penalty-on-waymo-over-transporting-minors-5101945",
+          "label": "阅读调查样本和合规要求",
+          "supports": "调查样本和合规要求",
+          "publishedOn": "2026-12-22"
+        },
+        {
+          "id": "m2",
+          "name": "洛杉矶时报",
+          "url": "https://www.latimes.com/business/story/2026-12-23/waymo-could-face-2-5-million-penalty-for-transporting-minors",
+          "label": "阅读Waymo 反对提案并说明家庭需求",
+          "supports": "Waymo 反对提案并说明家庭需求",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m3",
+          "name": "KQED",
+          "url": "https://www.kqed.org/news/12115616/waymo-to-fight-2-5-million-fine-for-allegedly-transporting-unaccompanied-minors",
+          "label": "阅读运营方听证计划与年龄识别",
+          "supports": "运营方听证计划与年龄识别",
+          "publishedOn": "2026-12-23"
+        }
+      ],
+      "summarySources": [
+        "46179",
+        "cpuc"
+      ],
+      "detailIntro": [
+        "美国当地时间 12 月 22 日，加州公用事业委员会执法部门提出 250 万美元罚款方案。所列 387 项涉嫌违规中，355 项涉及未成年人开设账户预订，32 项涉及无成人陪同乘车。",
+        "委员会仍需处理该方案，Waymo 表示有异议并将申请听证。现行加州规则要求成年人才可预订，无成年人陪同的未满 18 岁乘客不得搭乘无人驾驶客运服务。"
+      ],
+      "caseSummary": "账户注册和实际上车是两个验证环节。方案还要求运营方提出识别与纠正措施，若获通过，则须提交实施认证及后续合规报告。",
+      "media": [
+        {
+          "image": "assets/media/d23-46179-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/11/594096dd-80d5-4e7d-b8ea-b5adb551b666.jpg",
+          "width": 1000,
+          "height": 561,
+          "label": "查看原始配图",
+          "caption": "Waymo 无人驾驶车辆报道配图",
+          "alt": "Waymo 无人驾驶车辆报道配图",
+          "credit": "IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "美国加州｜无人驾驶客运",
+            "conclusion": "路透社分拆监管所指的两类违规，洛杉矶时报与 KQED 都补充了 Waymo 对拟罚款的异议及执行规则讨论。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/179.htm",
+                "text": "报道监管部门拟处罚 250 万美元，以现行加州乘车规则交代调查背景。",
+                "scope": "美国加州｜无人驾驶客运",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "路透社",
+                "platform": "Investing.com",
+                "url": "https://www.investing.com/news/stock-market-news/california-proposes-25-million-penalty-on-waymo-over-transporting-minors-5101945",
+                "text": "将 387 项拆为开户预订与实际乘车两种违规情形，并说明认证与年度报告要求。",
+                "scope": "美国加州｜无人驾驶客运",
+                "date": "2026-12-22"
+              },
+              {
+                "author": "洛杉矶时报",
+                "platform": "洛杉矶时报",
+                "url": "https://www.latimes.com/business/story/2026-12-23/waymo-could-face-2-5-million-penalty-for-transporting-minors",
+                "text": "报道 Waymo 对罚款方案的异议，以及该企业对当地家庭出行选择的说法。",
+                "scope": "美国加州｜无人驾驶客运",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "KQED",
+                "platform": "KQED",
+                "url": "https://www.kqed.org/news/12115616/waymo-to-fight-2-5-million-fine-for-allegedly-transporting-unaccompanied-minors",
+                "text": "引述公司会申请听证，列出开户年龄识别与车内检测等执行方式，以及谁对儿童行程负责等后续规则议题。",
+                "scope": "美国加州｜无人驾驶客运",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "美国加州｜无人驾驶客运",
+            "conclusion": "公开留言质疑拟罚款的金额，也有人将其用于比较监管力度。样本来自报道评论区。",
+            "entries": [
+              {
+                "author": "9527报到",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77762674&sn=60ce911a091118de&appver=900",
+                "text": "质疑 250 万美元的拟罚款金额与违规情形是否相称。",
+                "scope": "美国加州｜无人驾驶客运｜普通留言，处罚金额",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "SolarisKing",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77762632&sn=60ce911a091118de&appver=900",
+                "text": "以该方案为例，讨论不同地区对运营违规的执法力度。",
+                "scope": "美国加州｜无人驾驶客运｜普通留言，监管比较",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "详情仍缺 2 条用户反馈。IT之家评论区：保留罚款尺度讨论。将话题转向其他品牌的争论未采录。；Reddit / r/LAMetro：找到本地规则和网约车比较讨论，但原帖直开未能核验可引用的独立回复。；YouTube：未获得附日期及直达位置的可核验乘客留言。",
+            "searchLog": [
+              {
+                "channel": "IT之家评论区",
+                "query": "1046179 Waymo 拟罚款与未成年人乘车",
+                "result": "保留罚款尺度讨论。将话题转向其他品牌的争论未采录。"
+              },
+              {
+                "channel": "Reddit / r/LAMetro",
+                "query": "Waymo could face $2.5 million penalty for transporting minors",
+                "result": "找到本地规则和网约车比较讨论，但原帖直开未能核验可引用的独立回复。"
+              },
+              {
+                "channel": "YouTube",
+                "query": "Waymo California minors 2026 December 2.5 million",
+                "result": "未获得附日期及直达位置的可核验乘客留言。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "saic-audi-harmony-app-d23",
+      "brand": "上汽奥迪",
+      "category": "数字服务",
+      "title": "上汽奥迪 App 在华为应用市场开启鸿蒙公测",
+      "facts": "12 月 23 日，上汽大众开发的上汽奥迪 App 在华为应用市场应用尝鲜专区上架，公测版本号 1.0.0，包体 216.9MB。",
+      "eventDate": "2026-12-23",
+      "topics": [
+        "数字服务"
+      ],
+      "sources": [
+        {
+          "id": "46598",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/598.htm",
+          "label": "阅读鸿蒙公测上架与包体",
+          "supports": "鸿蒙公测上架与包体",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m1",
+          "name": "车质网",
+          "url": "https://www.12365auto.com/news/20261224/581589.shtml",
+          "label": "阅读五项模块与购物售后入口",
+          "supports": "五项模块与购物售后入口",
+          "publishedOn": "2026-12-24"
+        }
+      ],
+      "summarySources": [
+        "46598",
+        "m1"
+      ],
+      "detailIntro": [
+        "12 月 23 日，上汽大众开发的上汽奥迪 App 在华为应用市场应用尝鲜专区上架，公测版本号 1.0.0，包体 216.9MB。",
+        "公测说明列出发现、社区、爱车、商城和我的五个模块。爱车模块现提供车辆展示和新车推荐，车联、售后及出行服务表述为后续规划。"
+      ],
+      "caseSummary": "车企公布 App 适配时，可以逐项标注当前可用、测试开放和未来计划，尤其应明确远程控车和售后服务的适用车型。",
+      "media": [
+        {
+          "image": "assets/media/d23-46598-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/dac316fd-8de3-4d9a-a511-4afe57b4048b.jpg",
+          "width": 615,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "上汽奥迪 App 鸿蒙公测配图",
+          "alt": "上汽奥迪 App 鸿蒙公测配图",
+          "credit": "IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "中国｜上汽奥迪 App 鸿蒙公测",
+            "conclusion": "根据应用市场列出 1.0.0 版本、216.9MB 包体和当前使用模块，补充其他车企适配情况。 结合上架信息列出五个模块，具体说明商城、订单、客服和意见反馈入口。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/598.htm",
+                "text": "根据应用市场列出 1.0.0 版本、216.9MB 包体和当前使用模块，补充其他车企适配情况。",
+                "scope": "中国｜上汽奥迪 App 鸿蒙公测",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "车质网",
+                "platform": "车质网",
+                "url": "https://www.12365auto.com/news/20261224/581589.shtml",
+                "text": "结合上架信息列出五个模块，具体说明商城、订单、客服和意见反馈入口。",
+                "scope": "中国｜上汽奥迪 App 鸿蒙公测",
+                "date": "2026-12-24",
+                "timing": "补刊补录"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "详情仍缺 2 家媒体。IT之家：根据应用市场列出 1.0.0 版本、216.9MB 包体和当前使用模块，补充其他车企适配情况。；车质网：结合上架信息列出五个模块，具体说明商城、订单、客服和意见反馈入口。；ITBear：次日两条稿件均围绕同一上架页面，缺少额外测试或车企独家采访。；IT时代网：找到同题线索，页面未能核验正文，未计入。",
+            "searchLog": [
+              {
+                "channel": "IT之家",
+                "query": "https://www.ithome.com/1/046/598.htm",
+                "result": "根据应用市场列出 1.0.0 版本、216.9MB 包体和当前使用模块，补充其他车企适配情况。"
+              },
+              {
+                "channel": "车质网",
+                "query": "https://www.12365auto.com/news/20261224/581589.shtml",
+                "result": "结合上架信息列出五个模块，具体说明商城、订单、客服和意见反馈入口。"
+              },
+              {
+                "channel": "ITBear",
+                "query": "上汽奥迪鸿蒙版App开启公测 覆盖发现社区爱车商城模块",
+                "result": "次日两条稿件均围绕同一上架页面，缺少额外测试或车企独家采访。"
+              },
+              {
+                "channel": "IT时代网",
+                "query": "上汽奥迪App鸿蒙版上线华为应用市场 64536",
+                "result": "找到同题线索，页面未能核验正文，未计入。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "中国｜上汽奥迪 App 鸿蒙公测",
+            "conclusion": "讨论者关注公测是否服务既有四环车型，以及燃油车驻车联网的耗电。自述小电瓶问题的留言未明确车辆品牌。",
+            "entries": [
+              {
+                "author": "清川文和",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77768192&sn=d3bdf6b48a59a56d&appver=900",
+                "text": "看到应用图标后，询问上汽奥迪的四环车型与 AUDI 车型是否同样纳入服务。",
+                "scope": "中国｜上汽奥迪 App 鸿蒙公测｜普通留言，适用车系",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "NathanJon",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77769822&sn=d3bdf6b48a59a56d&appver=900",
+                "text": "提出上汽奥迪此前售出的四环车型仍需要应用和服务支持。",
+                "scope": "中国｜上汽奥迪 App 鸿蒙公测｜普通留言，既有车主支持",
+                "date": "2026-12-24",
+                "timing": "补刊补录"
+              },
+              {
+                "author": "想用啥名用啥",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77770291&sn=d3bdf6b48a59a56d&appver=900",
+                "text": "称曾用 App 查看燃油车状态，随后发现小电瓶亏电，担心驻车联网耗电。",
+                "scope": "中国｜上汽奥迪 App 鸿蒙公测｜自述使用手机远程查车，品牌车型未注明",
+                "date": "2026-12-24",
+                "timing": "补刊补录"
+              },
+              {
+                "author": "易团俊",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77768198&sn=d3bdf6b48a59a56d&appver=900",
+                "text": "讨论燃油车 12V 供电能否支持更多驻车联网与监控功能。",
+                "scope": "中国｜上汽奥迪 App 鸿蒙公测｜普通留言，驻车供电",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      }
+    }
+  ],
+  "cross": [
+    {
+      "id": "tcl-c12m-d23",
+      "brand": "TCL",
+      "category": "高端家电",
+      "title": "TCL 在京东销售 C12M，按屏幕尺寸公布价格与背光规格",
+      "facts": "12 月 23 日，TCL C12M SQD-Mini LED 旗舰典藏版在京东开售。65、75、85 和 98 英寸价格分别为 14,999、19,999、25,999 和 31,999 元。",
+      "eventDate": "2026-12-23",
+      "topics": [
+        "高端家电"
+      ],
+      "sources": [
+        {
+          "id": "46561",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/561.htm",
+          "label": "阅读四档定价及标称参数",
+          "supports": "四档定价及标称参数",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m1",
+          "name": "Gizmochina",
+          "url": "https://www.gizmochina.com/2026/12/23/tcl-c12m-sqd-mini-led-tv-launched-specs-price/",
+          "label": "阅读不同尺寸的亮度上限",
+          "supports": "不同尺寸的亮度上限",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m2",
+          "name": "Mezha",
+          "url": "https://mezha.net/ch/news/mezha-e22aa576efb2a20493dbc3f7_tcl-launches-c12m-sqd-mini-led/",
+          "label": "阅读屏幕、安装与连接场景",
+          "supports": "屏幕、安装与连接场景",
+          "publishedOn": "2026-12-24"
+        }
+      ],
+      "summarySources": [
+        "46561",
+        "m1"
+      ],
+      "detailIntro": [
+        "12 月 23 日，TCL C12M SQD-Mini LED 旗舰典藏版在京东开售。65、75、85 和 98 英寸价格分别为 14,999、19,999、25,999 和 31,999 元。",
+        "品牌参数中，65 英寸标称 2,040 分区及 5,500 尼特，98 英寸标称 4,680 分区及 6,500 尼特。115 英寸版本另定于 CES 2027 首发。"
+      ],
+      "caseSummary": "四档售价对应不同背光参数，能让消费者沿同一张表对比。",
+      "media": [
+        {
+          "image": "assets/media/d23-46561-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/c294ea03-e548-411d-bbbe-84c4fed0893d.jpg",
+          "width": 549,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "TCL C12M 发售物料",
+          "alt": "TCL C12M 发售物料",
+          "credit": "TCL／IT之家"
+        },
+        {
+          "image": "assets/media/d23-46561-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/2228006d-4fc2-48bf-bf16-db8a4a3120f0.jpg",
+          "width": 1000,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "TCL C12M 产品介绍",
+          "alt": "TCL C12M 产品介绍",
+          "credit": "TCL／IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "中国｜TCL C12M 发售",
+            "conclusion": "按尺寸列出阈值不同的分区与峰值亮度，并说明与 BANG & OLUFSEN 的音响调校合作。 把标称 6,500 尼特限定在 75 到 98 英寸段，补充同日高亮液晶电视上新的市场背景。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/561.htm",
+                "text": "按尺寸列出阈值不同的分区与峰值亮度，并说明与 BANG & OLUFSEN 的音响调校合作。",
+                "scope": "中国｜TCL C12M 发售",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "Gizmochina",
+                "platform": "Gizmochina",
+                "url": "https://www.gizmochina.com/2026/12/23/tcl-c12m-sqd-mini-led-tv-launched-specs-price/",
+                "text": "把标称 6,500 尼特限定在 75 到 98 英寸段，补充同日高亮液晶电视上新的市场背景。",
+                "scope": "中国｜TCL C12M 发售",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "Mezha",
+                "platform": "Mezha",
+                "url": "https://mezha.net/ch/news/mezha-e22aa576efb2a20493dbc3f7_tcl-launches-c12m-sqd-mini-led/",
+                "text": "从蓝光激发量子点原理、35 毫米机身、隐藏走线与 HDMI 接口解释这款电视的家庭布置及游戏使用方式。",
+                "scope": "中国｜TCL C12M 发售",
+                "date": "2026-12-24",
+                "timing": "补刊补录"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "详情仍缺 1 家媒体。IT之家：按尺寸列出阈值不同的分区与峰值亮度，并说明与 BANG & OLUFSEN 的音响调校合作。；Gizmochina：把标称 6,500 尼特限定在 75 到 98 英寸段，补充同日高亮液晶电视上新的市场背景。；Mezha：从蓝光激发量子点原理、35 毫米机身、隐藏走线与 HDMI 接口解释这款电视的家庭布置及游戏使用方式。；京东：从报道内商品卡对照 14,999 元及 31,999 元，商品卡为销售资料。",
+            "searchLog": [
+              {
+                "channel": "IT之家",
+                "query": "https://www.ithome.com/1/046/561.htm",
+                "result": "按尺寸列出阈值不同的分区与峰值亮度，并说明与 BANG & OLUFSEN 的音响调校合作。"
+              },
+              {
+                "channel": "Gizmochina",
+                "query": "https://www.gizmochina.com/2026/12/23/tcl-c12m-sqd-mini-led-tv-launched-specs-price/",
+                "result": "把标称 6,500 尼特限定在 75 到 98 英寸段，补充同日高亮液晶电视上新的市场背景。"
+              },
+              {
+                "channel": "Mezha",
+                "query": "https://mezha.net/ch/news/mezha-e22aa576efb2a20493dbc3f7_tcl-launches-c12m-sqd-mini-led/",
+                "result": "从蓝光激发量子点原理、35 毫米机身、隐藏走线与 HDMI 接口解释这款电视的家庭布置及游戏使用方式。"
+              },
+              {
+                "channel": "京东",
+                "query": "TCL C12M 京东 65英寸 98英寸",
+                "result": "从报道内商品卡对照 14,999 元及 31,999 元，商品卡为销售资料。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "中国｜TCL C12M 发售",
+            "conclusion": "留言关心线上线下价格、4GB 内存、不同背光技术的差异，以及 98 英寸产品选购。",
+            "entries": [
+              {
+                "author": "_element_",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77767120&sn=8f34849dd2dce947&appver=900",
+                "text": "问 C 系列线下折扣和线上标价是否仍有明显差距。",
+                "scope": "中国｜TCL C12M 发售｜普通留言，渠道与报价",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "TMRnoMEM",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77767175&sn=8f34849dd2dce947&appver=900",
+                "text": "质疑万元级电视为何仅配 4GB 内存。",
+                "scope": "中国｜TCL C12M 发售｜普通留言，硬件规格",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "苏婷",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77767383&sn=8f34849dd2dce947&appver=900",
+                "text": "对比 SQD-Mini LED 和 RGB-Mini LED 两种方案，询问实际效果哪种更好。",
+                "scope": "中国｜TCL C12M 发售｜普通留言，技术选购",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "确实整得好",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77767786&sn=8f34849dd2dce947&appver=900",
+                "text": "表示近期想买 98 英寸电视，询问有哪些机型可以比较。",
+                "scope": "中国｜TCL C12M 发售｜普通留言，明确购机意向",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      },
+      "why": "汽车品牌可把同系列的屏幕、扬声器与座舱体验按版本列出，标示测试条件并提供一致的门店体验项目。"
+    },
+    {
+      "id": "huawei-freeclip2-gold-d23",
+      "brand": "华为",
+      "category": "消费电子",
+      "title": "华为将晨曦金加入 FreeClip 2 典藏版，1499 元预售",
+      "facts": "12 月 23 日，华为开启 FreeClip 2 典藏版晨曦金预售，价格 1,499 元。新品沿用耳夹形态，品牌用淡金色和有光泽的耳机盒突出处于典藏系列。",
+      "eventDate": "2026-12-23",
+      "topics": [
+        "消费电子"
+      ],
+      "sources": [
+        {
+          "id": "46078",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/078.htm",
+          "label": "阅读晨曦金预售价格和物料",
+          "supports": "晨曦金预售价格和物料",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "huawei",
+          "name": "华为",
+          "url": "https://consumer.huawei.com/cn/headphones/freeclip2-diancangban/",
+          "label": "阅读典藏版功能与适用设备",
+          "supports": "典藏版功能与适用设备",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m1",
+          "name": "什么值得买",
+          "url": "https://post.smzdm.com/p/aggole4w/",
+          "label": "阅读比较华为同价位两种耳机",
+          "supports": "比较华为同价位两种耳机",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m2",
+          "name": "What Hi-Fi?",
+          "url": "https://www.whathifi.com/headphones/wireless-earbuds/huawei-freeclip-2",
+          "label": "阅读英国普通版实测背景",
+          "supports": "英国普通版实测背景",
+          "publishedOn": "2026-01-21"
+        }
+      ],
+      "summarySources": [
+        "46078",
+        "m1"
+      ],
+      "detailIntro": [
+        "12 月 23 日，华为开启 FreeClip 2 典藏版晨曦金预售，价格 1,499 元。新品沿用耳夹形态，品牌用淡金色和有光泽的耳机盒突出处于典藏系列。",
+        "官方产品页强调佩戴、耳机 AI 键及兼容条件。公开留言同时提到此前颜色的日常佩戴感、充电盒开合与耐刮体验。"
+      ],
+      "caseSummary": "外观更新能够生成独立传播节点。把配色变化、功能范围以及原有版本明确列出来，有助于降低用户的比较成本。",
+      "media": [
+        {
+          "image": "assets/media/d23-46078-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/f283bc9d-6f68-4f87-acf0-1f104b0492b2.png",
+          "width": 355,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "FreeClip 2 典藏版晨曦金预售物料",
+          "alt": "FreeClip 2 典藏版晨曦金预售物料",
+          "credit": "华为／IT之家"
+        },
+        {
+          "image": "assets/media/d23-46078-2.jpg",
+          "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freeclip2-diancangban/assets/imgs/huawei-freeclip-2-diancangban-color-space-silver-1.webp",
+          "width": 1000,
+          "height": 798,
+          "label": "查看原始配图",
+          "caption": "FreeClip 2 典藏版太空银（既有配色）",
+          "alt": "FreeClip 2 典藏版太空银（既有配色）",
+          "credit": "华为官网"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "中国｜华为 FreeClip 2 典藏版",
+            "conclusion": "记载晨曦金 1,499 元预售，配有耳机及充电盒外观物料。 从开放耳夹与入耳降噪两种使用需求切入，指出当天有不同形态的 1,499 元耳机新品。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/078.htm",
+                "text": "记载晨曦金 1,499 元预售，配有耳机及充电盒外观物料。",
+                "scope": "中国｜华为 FreeClip 2 典藏版",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "什么值得买",
+                "platform": "什么值得买",
+                "url": "https://post.smzdm.com/p/aggole4w/",
+                "text": "从开放耳夹与入耳降噪两种使用需求切入，指出当天有不同形态的 1,499 元耳机新品。",
+                "scope": "中国｜华为 FreeClip 2 典藏版",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "What Hi-Fi?",
+                "platform": "What Hi-Fi?",
+                "url": "https://www.whathifi.com/headphones/wireless-earbuds/huawei-freeclip-2",
+                "text": "较早测评的是英国标准版，拆解声学球、耳后组件和连接桥，并讨论新一代声学与佩戴改进。",
+                "scope": "中国｜华为 FreeClip 2 典藏版",
+                "date": "2026-01-21"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "详情仍缺 1 家媒体。IT之家：记载晨曦金 1,499 元预售，配有耳机及充电盒外观物料。；什么值得买：从开放耳夹与入耳降噪两种使用需求切入，指出当天有不同形态的 1,499 元耳机新品。；What Hi-Fi?：较早测评的是英国标准版，拆解声学球、耳后组件和连接桥，并讨论新一代声学与佩戴改进。；华为官网：核对 AI 键、佩戴及适配说明，官网产品页为品牌资料。",
+            "searchLog": [
+              {
+                "channel": "IT之家",
+                "query": "https://www.ithome.com/1/046/078.htm",
+                "result": "记载晨曦金 1,499 元预售，配有耳机及充电盒外观物料。"
+              },
+              {
+                "channel": "什么值得买",
+                "query": "https://post.smzdm.com/p/aggole4w/",
+                "result": "从开放耳夹与入耳降噪两种使用需求切入，指出当天有不同形态的 1,499 元耳机新品。"
+              },
+              {
+                "channel": "What Hi-Fi?",
+                "query": "https://www.whathifi.com/headphones/wireless-earbuds/huawei-freeclip-2",
+                "result": "较早测评的是英国标准版，拆解声学球、耳后组件和连接桥，并讨论新一代声学与佩戴改进。"
+              },
+              {
+                "channel": "华为官网",
+                "query": "FreeClip 2 典藏版",
+                "result": "核对 AI 键、佩戴及适配说明，官网产品页为品牌资料。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "中国｜华为 FreeClip 2 典藏版",
+            "conclusion": "已用前序配色的留言称佩戴轻，同时指出开盒费力、盒身怕刮和部分配色缺货。",
+            "entries": [
+              {
+                "author": "朗拿度",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77761249&sn=caa4e0caf1651a8d&appver=900",
+                "text": "称双 11 花 700 多元购入第二代，耳夹佩戴感接近无感。",
+                "scope": "中国｜华为 FreeClip 2 典藏版｜自述 FreeClip 2 旧款，具体配色未注明",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "robinya",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77761014&sn=caa4e0caf1651a8d&appver=900",
+                "text": "“这个盒子很难打开，一代的也很难打开”，认为外观设计没有解决开盒手感。",
+                "scope": "中国｜华为 FreeClip 2 典藏版｜自述对比两代充电盒",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "巴赫罗素",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77761979&sn=caa4e0caf1651a8d&appver=900",
+                "text": "认为典藏版盒子偏大，表面容易刮花。",
+                "scope": "中国｜华为 FreeClip 2 典藏版｜普通留言，典藏版充电盒",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "罗技键盘侠",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77761007&sn=caa4e0caf1651a8d&appver=900",
+                "text": "想从典藏银换成拼色配色，查看时发现官网无货。",
+                "scope": "中国｜华为 FreeClip 2 典藏版｜自述持有典藏银",
+                "date": "2026-12-23"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      },
+      "why": "车企可将限定色与常规色放在同一价格和权益表，并在门店展示不同光线下的实车色样及材质养护方法。"
+    },
+    {
+      "id": "mi-water-ion-dryer-2-d23",
+      "brand": "小米／米家",
+      "category": "消费电子",
+      "title": "米家吹风机 2 以 269 元预售，突出轻量和儿童模式",
+      "facts": "12 月 23 日晚，小米推出米家高速水离子吹风机 2，小米有品预售到手价 269 元，预售下单赠气垫梳。",
+      "eventDate": "2026-12-23",
+      "topics": [
+        "消费电子"
+      ],
+      "sources": [
+        {
+          "id": "46599",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/599.htm",
+          "label": "阅读米家新品参数及预售赠品",
+          "supports": "米家新品参数及预售赠品",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "shop",
+          "name": "小米有品",
+          "url": "https://www.xiaomiyoupin.com/detail?gid=186213",
+          "label": "阅读预售价与适用参数",
+          "supports": "预售价与适用参数",
+          "publishedOn": "2026-12-23"
+        },
+        {
+          "id": "m1",
+          "name": "ITBear",
+          "url": "https://www.itbear.com.cn/html/2026-12/1640966.html",
+          "label": "阅读机身、儿童档和预售权益",
+          "supports": "机身、儿童档和预售权益",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m2",
+          "name": "Gizmochina",
+          "url": "https://www.gizmochina.com/2026/12/24/xiaomis-second-gen-water-ion-hair-dryer-costs-less-but-has-more-features/",
+          "label": "阅读前代与新品定位",
+          "supports": "前代与新品定位",
+          "publishedOn": "2026-12-24"
+        }
+      ],
+      "summarySources": [
+        "46599",
+        "m1"
+      ],
+      "detailIntro": [
+        "12 月 23 日晚，小米推出米家高速水离子吹风机 2，小米有品预售到手价 269 元，预售下单赠气垫梳。",
+        "商品介绍标称机身 370 克、最高风速 65 米每秒，提供 40℃ 恒温儿童模式。产品还宣称提供三重离子护发。"
+      ],
+      "caseSummary": "产品页将轻便、家庭照护和理发场景对应到可识别的重量与温度，用户反馈仍需区分前代体验与新款实测。",
+      "media": [
+        {
+          "image": "assets/media/d23-46599-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/58beb25c-a77e-4cac-a7c7-793a5a9777ea.jpg",
+          "width": 660,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "米家高速水离子吹风机 2 预售物料",
+          "alt": "米家高速水离子吹风机 2 预售物料",
+          "credit": "小米／IT之家"
+        },
+        {
+          "image": "assets/media/d23-46599-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/16257386-0a55-4314-bd3d-a316fc8d3dc1.jpg",
+          "width": 701,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "米家高速水离子吹风机 2 产品介绍",
+          "alt": "米家高速水离子吹风机 2 产品介绍",
+          "credit": "小米／IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "中国｜米家吹风机 2 预售",
+            "conclusion": "根据小米有品说明列出预售到手价、气垫梳、风速与儿童档。 围绕 370 克重量与 40℃ 儿童档梳理场景，列出 269 元预售价格和赠气垫梳条件。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/599.htm",
+                "text": "根据小米有品说明列出预售到手价、气垫梳、风速与儿童档。",
+                "scope": "中国｜米家吹风机 2 预售",
+                "date": "2026-12-23"
+              },
+              {
+                "author": "ITBear",
+                "platform": "ITBear",
+                "url": "https://www.itbear.com.cn/html/2026-12/1640966.html",
+                "text": "围绕 370 克重量与 40℃ 儿童档梳理场景，列出 269 元预售价格和赠气垫梳条件。",
+                "scope": "中国｜米家吹风机 2 预售",
+                "date": "2026-12-24",
+                "timing": "补刊补录"
+              },
+              {
+                "author": "Gizmochina",
+                "platform": "Gizmochina",
+                "url": "https://www.gizmochina.com/2026/12/24/xiaomis-second-gen-water-ion-hair-dryer-costs-less-but-has-more-features/",
+                "text": "将新品价格与前一代放在一起比较，着重说明二代增加的儿童模式。",
+                "scope": "中国｜米家吹风机 2 预售",
+                "date": "2026-12-24",
+                "timing": "补刊补录"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "详情仍缺 1 家媒体。IT之家：根据小米有品说明列出预售到手价、气垫梳、风速与儿童档。；ITBear：围绕 370 克重量与 40℃ 儿童档梳理场景，列出 269 元预售价格和赠气垫梳条件。；Gizmochina：将新品价格与前一代放在一起比较，着重说明二代增加的儿童模式。",
+            "searchLog": [
+              {
+                "channel": "IT之家",
+                "query": "https://www.ithome.com/1/046/599.htm",
+                "result": "根据小米有品说明列出预售到手价、气垫梳、风速与儿童档。"
+              },
+              {
+                "channel": "ITBear",
+                "query": "https://www.itbear.com.cn/html/2026-12/1640966.html",
+                "result": "围绕 370 克重量与 40℃ 儿童档梳理场景，列出 269 元预售价格和赠气垫梳条件。"
+              },
+              {
+                "channel": "Gizmochina",
+                "query": "https://www.gizmochina.com/2026/12/24/xiaomis-second-gen-water-ion-hair-dryer-costs-less-but-has-more-features/",
+                "result": "将新品价格与前一代放在一起比较，着重说明二代增加的儿童模式。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "中国｜米家吹风机 2 预售",
+            "conclusion": "前序机型用户关心离子功能是否可感知、温度显示和后盖清洁，也有读者比较百元档的价差。",
+            "entries": [
+              {
+                "author": "withnomore",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77768603&sn=89e5f0219597eec4&appver=900",
+                "text": "仍在使用第一代，评价总体不错，但表示自己感受不出水离子带来的区别。",
+                "scope": "中国｜米家吹风机 2 预售｜自述旧款一代",
+                "date": "2026-12-24",
+                "timing": "补刊补录"
+              },
+              {
+                "author": "你没有被邀请",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77768764&sn=89e5f0219597eec4&appver=900",
+                "text": "正在用背部带温度显示的水离子 Pro，认为好用但价格偏高。",
+                "scope": "中国｜米家吹风机 2 预售｜自述前序 Pro 版",
+                "date": "2026-12-24",
+                "timing": "补刊补录"
+              },
+              {
+                "author": "Eli_idealism",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77768896&sn=89e5f0219597eec4&appver=900",
+                "text": "比较百元档普通高速吹风机与水离子型号，追问新增功能是否值得多花约百元。",
+                "scope": "中国｜米家吹风机 2 预售｜普通留言，型号比价",
+                "date": "2026-12-24",
+                "timing": "补刊补录"
+              },
+              {
+                "author": "软媒新友1999444",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77771552&sn=89e5f0219597eec4&appver=900",
+                "text": "推荐第一代日常使用体验，并提醒长期使用可取下尾盖清理灰尘。",
+                "scope": "中国｜米家吹风机 2 预售｜自述使用旧款一代",
+                "date": "2026-12-24",
+                "timing": "补刊补录"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      },
+      "why": "汽车品牌可在亲子场景中展示可重复体验的温控与操作流程，并标明测试条件和适用版本。"
+    }
+  ],
+  "reading": {
+    "points": [
+      {
+        "title": "将版本边界写进功能说明",
+        "text": "小鹏在同一轮升级中按芯片和车型分批覆盖。上汽奥迪则将鸿蒙 App 的已开通模块与车联规划分别说明。车企可按车型、硬件和批次发布一张固定链接的功能表，让门店、App 和客服同时引用。",
+        "cases": [
+          {
+            "id": "xpeng-xos64-d23",
+            "sources": [
+              "46272",
+              "m1"
+            ]
+          },
+          {
+            "id": "saic-audi-harmony-app-d23",
+            "sources": [
+              "46598",
+              "m1"
+            ]
+          },
+          {
+            "id": "aito-e-trademark-response-d23",
+            "sources": [
+              "46573",
+              "m1"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "让限定款的配置和价格可直接比较",
+        "text": "极氪把蝙蝠侠主题布置到车辆和座舱；华为用新配色开启独立预售；TCL 以尺寸表展示不同档位的售价与规格。汽车联名传播可用一张表交代标配、套装、配额、实物展示和交付节点。",
+        "cases": [
+          {
+            "id": "zeekr-001-batman-d23",
+            "sources": [
+              "46300",
+              "m1"
+            ]
+          },
+          {
+            "id": "tcl-c12m-d23",
+            "sources": [
+              "46561",
+              "m1"
+            ]
+          },
+          {
+            "id": "huawei-freeclip2-gold-d23",
+            "sources": [
+              "46078",
+              "m1"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "经营变化发生后，先讲清受影响对象",
+        "text": "鹿特丹与海牙的裁定效力需要分开说明，丰田两批召回的处置方案不同，本田 Prologue 停产也牵涉库存和售后服务。品牌应按地域、批次和生效时间更新公告，并把可执行的查询入口放在正文。",
+        "cases": [
+          {
+            "id": "byd-ti7-rotterdam-d23",
+            "sources": [
+              "46463",
+              "court"
+            ]
+          },
+          {
+            "id": "toyota-hybrid-recalls-d23",
+            "sources": [
+              "46398",
+              "m1"
+            ]
+          },
+          {
+            "id": "honda-gm-projects-d23",
+            "sources": [
+              "46352",
+              "m1"
+            ]
+          },
+          {
+            "id": "waymo-cpuc-minors-d23",
+            "sources": [
+              "46179",
+              "cpuc"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
