@@ -1,0 +1,2155 @@
+{
+  "date": "2026-12-24",
+  "feedbackReviewedOn": "2026-12-25",
+  "leadCount": 2,
+  "readMinutes": 6,
+  "news": [
+    {
+      "id": "zeekr-order-d24",
+      "brand": "极氪",
+      "category": "产品预售",
+      "title": "新款极氪 001 开放预订，2,000 元意向金可抵 7,000 元尾款",
+      "facts": "12 月 24 日，极氪在中国开启 2027 款 001 预售，提供三个版本。全系标配 95 千瓦时电池，可选 103 千瓦时麒麟电池。预售期间支付 2,000 元意向金可抵 7,000 元尾款。",
+      "eventDate": "2026-12-24",
+      "topics": [
+        "产品预售"
+      ],
+      "sources": [
+        {
+          "id": "46950",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/950.htm",
+          "label": "阅读意向金与标准电池",
+          "supports": "意向金与标准电池",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m1",
+          "name": "易车",
+          "url": "https://news.yiche.com/xinchexiaoxi/20261224/11115699767.html",
+          "label": "阅读抵扣适用窗口",
+          "supports": "抵扣适用窗口",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m2",
+          "name": "汽车之家",
+          "url": "https://www.autohome.com.cn/news/202612/1319185.html",
+          "label": "阅读续航上限与版本差别",
+          "supports": "续航上限与版本差别",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m3",
+          "name": "快科技",
+          "url": "https://news.mydrivers.com/1/1175/1175730.htm",
+          "label": "阅读车型尺寸与平台",
+          "supports": "车型尺寸与平台",
+          "publishedOn": "2026-12-24"
+        }
+      ],
+      "summarySources": [
+        "46950",
+        "m1"
+      ],
+      "detailIntro": [
+        "12 月 24 日，极氪在中国开启 2027 款 001 预售，提供三个版本。全系标配 95 千瓦时电池，可选 103 千瓦时麒麟电池。预售期间支付 2,000 元意向金可抵 7,000 元尾款。",
+        "极氪计划于 2027 年 1 月 8 日上市并启动交付。截至 12 月 24 日，正式车价尚未公布。按抵扣规则计算，抵扣额与已付意向金相差 5,000 元，购车人仍需核对所选版本和选装费用。"
+      ],
+      "caseSummary": "购车人最想比较的是预算相同能选到哪些配置。公布价格时，门店可以把电池、驱动方式和悬架的搭配列在同一张表里。",
+      "media": [
+        {
+          "image": "assets/media/d24-46950-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/f41358d9-9a47-449a-ad82-2596c3816674.jpg",
+          "width": 750,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "极氪 001 预售及交付日期",
+          "alt": "极氪 001 预售及交付日期",
+          "credit": "极氪／IT之家"
+        },
+        {
+          "image": "assets/media/d24-46950-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/b1962ed5-2840-4a4a-9445-e761e4b52056.jpg",
+          "width": 750,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "极氪 001 尾款抵扣规则",
+          "alt": "极氪 001 尾款抵扣规则",
+          "credit": "极氪／IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "极氪｜中国市场 2027 款 001 预售",
+            "conclusion": "四家依据同一轮官方预售物料。易车核对权益时段，汽车之家列出两款电池的最高续航，快科技补充车身尺寸。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/950.htm",
+                "text": "列出 95 千瓦时标配、103 千瓦时选装，以及四驱专属悬架方案。",
+                "scope": "极氪｜中国市场 2027 款 001 预售",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "易车",
+                "platform": "易车",
+                "url": "https://news.yiche.com/xinchexiaoxi/20261224/11115699767.html",
+                "text": "从 12 月 24 日到正式上市开启定购前可参与意向金抵扣，上市后即开始交付。",
+                "scope": "极氪｜中国市场 2027 款 001 预售",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "汽车之家",
+                "platform": "汽车之家",
+                "url": "https://www.autohome.com.cn/news/202612/1319185.html",
+                "text": "按配置表给出 95 和 103 千瓦时电池的 CLTC 最长续航分别为 760、810 公里，同时标注预售阶段尚无正式车价。",
+                "scope": "极氪｜中国市场 2027 款 001 预售",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "快科技",
+                "platform": "快科技",
+                "url": "https://news.mydrivers.com/1/1175/1175730.htm",
+                "text": "指出此次预售延续猎装造型，车身长 4,977 毫米、轴距 3,005 毫米，全系 900V。",
+                "scope": "极氪｜中国市场 2027 款 001 预售",
+                "date": "2026-12-24"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "极氪｜中国市场 2027 款 001 预售",
+            "conclusion": "读者想比较驱动形式和电池容量怎样影响价格。既有用户提到卡扣异响和车机导航，另有留言要求给出高功率充电的维持时间。",
+            "entries": [
+              {
+                "author": "赵墨雲同学",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77774349&sn=450309c1df8297b8&appver=900",
+                "text": "问同价位的大电池单电机与小电池双电机，换成新版本划分后是否会拉开售价。",
+                "scope": "极氪｜中国市场 2027 款 001 预售｜选购讨论 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "iamjustKen",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77775328&sn=450309c1df8297b8&appver=900",
+                "text": "认为比起峰值倍率，更想知道高功率能持续多久，才能估计一次停站节省几分钟。",
+                "scope": "极氪｜中国市场 2027 款 001 预售｜补能讨论 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "派大星偷蜂蜜",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77774766&sn=450309c1df8297b8&appver=900",
+                "text": "称开了近两年半，异响来自卡扣松动，门店重新固定后消失，考试当天还提供了取送车和充电服务。",
+                "scope": "极氪｜中国市场 2027 款 001 预售｜既有 001 车主自述 · 公开留言",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "小智好",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77774178&sn=450309c1df8297b8&appver=900",
+                "text": "追问新款电池由哪家供应商提供。",
+                "scope": "极氪｜中国市场 2027 款 001 预售｜电池选购 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "NeuralNebula",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77774206&sn=450309c1df8297b8&appver=900",
+                "text": "想将 001 与蔚来 ET5T 放在一起比较。",
+                "scope": "极氪｜中国市场 2027 款 001 预售｜同类车选购 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "MilesWang",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77774846&sn=450309c1df8297b8&appver=900",
+                "text": "说自己的 001 只有开启导航时仪表或抬头显示才会显示红绿灯读秒，想确认是否遗漏了某项设置。",
+                "scope": "中国｜既有 001 车型使用讨论，年款未注明",
+                "date": "2026-12-24"
+              }
+            ]
+          }
+        ]
+      },
+      "sections": [
+        {
+          "title": "12 月 24 日开放预售，明年 1 月 8 日开始交付",
+          "paragraphs": [
+            "12 月 24 日，极氪在中国开启 2027 款 001 预售，提供三个版本。全系标配 95 千瓦时电池，可选 103 千瓦时麒麟电池。预售期间支付 2,000 元意向金可抵 7,000 元尾款。",
+            "极氪计划于 2027 年 1 月 8 日上市并启动交付。截至 12 月 24 日，正式车价尚未公布。按抵扣规则计算，抵扣额与已付意向金相差 5,000 元，购车人仍需核对所选版本和选装费用。"
+          ],
+          "sources": [
+            "46950",
+            "m1",
+            "m3"
+          ]
+        },
+        {
+          "title": "电池可以选装，四驱另有底盘配置",
+          "paragraphs": [
+            "三个版本均采用 900V 高压平台。四驱版增加双腔空气悬架，另有可选的高性能避震套件，电池容量和驱动形式需分开确认。",
+            "95 千瓦时和 103 千瓦时车型的 CLTC 最长续航分别为 760 和 810 公里。两个数字对应各自的最优配置，选车时还要确认电机和轮圈规格。"
+          ],
+          "sources": [
+            "46950",
+            "m1",
+            "m2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calb-subscription-d24",
+      "brand": "小米集团与中创新航",
+      "category": "供应链合作",
+      "title": "小米子公司拟出资 7.79 亿港元认购中创新航新股，净筹资额约 85% 投向厦门",
+      "facts": "中创新航 12 月 24 日披露，小米集团全资子公司拟以每股 10.55 港元认购 7,384.59 万股新 H 股。若交易按公告条件完成，小米系两家机构合计持股将从约 1.78% 增至约 5.71%。",
+      "eventDate": "2026-12-23",
+      "topics": [
+        "供应链合作"
+      ],
+      "sources": [
+        {
+          "id": "46797",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/797.htm",
+          "label": "阅读双供应商的分工",
+          "supports": "双供应商的分工",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "doc",
+          "name": "中创新航",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400014_c.pdf",
+          "label": "阅读协议条件、扩股比例和所得款项用途",
+          "supports": "协议条件、扩股比例和所得款项用途",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m1",
+          "name": "京报网",
+          "url": "https://news.bjd.com.cn/2026/12/24/12079701.shtml",
+          "label": "阅读合并持股与增资背景",
+          "supports": "合并持股与增资背景",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m2",
+          "name": "阿思达克财经",
+          "url": "https://secure.aastocks.com/sc/mobile/News.aspx?NewsID=NOW.1560968&NewsSource=HK6&NewsType=",
+          "label": "阅读发行比例与认购价",
+          "supports": "发行比例与认购价",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m3",
+          "name": "财联社",
+          "url": "https://www.cls.cn/detail/2571076",
+          "label": "阅读厦门项目和营运资金",
+          "supports": "厦门项目和营运资金",
+          "publishedOn": "2026-12-24"
+        }
+      ],
+      "summarySources": [
+        "46797",
+        "m1",
+        "doc"
+      ],
+      "detailIntro": [
+        "中创新航 12 月 24 日披露，小米集团全资子公司拟以每股 10.55 港元认购 7,384.59 万股新 H 股。若交易按公告条件完成，小米系两家机构合计持股将从约 1.78% 增至约 5.71%。",
+        "双方于 12 月 23 日签约。此次拟发行的新股占扩股后股本约 4%，公司计划把约 85% 的募集净额用于厦门电池与电源系统项目，其余补充营运资金和一般公司用途。"
+      ],
+      "caseSummary": "认购协议把资金用途和股权关系写得很清楚。消费者还希望知道具体车型由谁供货，以及同一商品名下的电池承担哪些相同的质保责任。",
+      "media": [
+        {
+          "image": "assets/media/d24-46797-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/01ae9fb9-8dcd-4230-8019-d1b011676f80.png",
+          "width": 666,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "中创新航公告与认购条款",
+          "alt": "中创新航公告与认购条款",
+          "credit": "中创新航／IT之家"
+        },
+        {
+          "image": "assets/media/d24-46797-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/b4e700ca-46b1-4f27-aea9-dce85985fb13.png",
+          "width": 1000,
+          "height": 675,
+          "label": "查看原始配图",
+          "caption": "中创新航认购前后持股表",
+          "alt": "中创新航认购前后持股表",
+          "credit": "中创新航／IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "小米集团与中创新航｜中国动力电池｜拟增持中创新航",
+            "conclusion": "各家依据同一份公司公告。京报网把小米系原有持股和新股合并，阿思达克财经核对收市价，财联社关注生产项目拿到多少净资金。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/797.htm",
+                "text": "回顾 9 月的电池开发安排，小米负责定义产品与电池包设计，参与电芯设计，负责全流程品控。",
+                "scope": "小米集团与中创新航｜中国动力电池｜拟增持中创新航",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "京报网",
+                "platform": "京报网",
+                "url": "https://news.bjd.com.cn/2026/12/24/12079701.shtml",
+                "text": "将现有股东及认购方合并，测算小米系持股从约 1.78% 升至约 5.71%，并对照对另一电池伙伴的投资。",
+                "scope": "小米集团与中创新航｜中国动力电池｜拟增持中创新航",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "阿思达克财经",
+                "platform": "阿思达克财经",
+                "url": "https://secure.aastocks.com/sc/mobile/News.aspx?NewsID=NOW.1560968&NewsSource=HK6&NewsType=",
+                "text": "列出扩股后新增股份约占 4%，定价与签约日收市价一致，并区分募资总额和净额。",
+                "scope": "小米集团与中创新航｜中国动力电池｜拟增持中创新航",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "财联社",
+                "platform": "财联社",
+                "url": "https://www.cls.cn/detail/2571076",
+                "text": "简讯用约 7,380 万股表达规模，列出电池、电源系统生产项目以及余款的营运用途。",
+                "scope": "小米集团与中创新航｜中国动力电池｜拟增持中创新航",
+                "date": "2026-12-24"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "小米集团与中创新航｜中国动力电池｜拟增持中创新航",
+            "conclusion": "有人关心供货中断风险，也有人担心统一的电池名称掩盖生产方。留言中的供应商预测仅代表个人推断。",
+            "entries": [
+              {
+                "author": "vipkelele",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77772864&sn=658fadb12da8383f&appver=900",
+                "text": "认为新增伙伴可以分散供应风险，仍可能继续采购宁德时代电池。",
+                "scope": "小米集团与中创新航｜中国动力电池｜拟增持中创新航｜供应链讨论 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "晚风叙旧",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77772477&sn=658fadb12da8383f&appver=900",
+                "text": "担心以后只宣传电池商品名，买车人难以判断供货厂商。",
+                "scope": "小米集团与中创新航｜中国动力电池｜拟增持中创新航｜商品名讨论 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "渗透专家",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77772288&sn=658fadb12da8383f&appver=900",
+                "text": "询问还有哪些车企持股达到同一披露标准，特别提到欣旺达。",
+                "scope": "小米集团与中创新航｜中国动力电池｜拟增持中创新航｜股权讨论 · 公开留言",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": [
+              {
+                "author": "软媒新友2463747",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77772416&sn=658fadb12da8383f&appver=900",
+                "text": "从小米投资两家供应商的动作推测后续车型可能同时采购两家的电池。",
+                "scope": "小米集团与中创新航｜中国动力电池｜拟增持中创新航｜普通评论 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "全村最靓的仔",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77776704&sn=658fadb12da8383f&appver=900",
+                "text": "以手机定制电池命名举例，把车企与电池企业的合作理解为联合定制。",
+                "scope": "小米集团与中创新航｜中国动力电池｜拟增持中创新航｜联合开发讨论 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "软媒新友2139218",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77772641&sn=658fadb12da8383f&appver=900",
+                "text": "留言提到两家自己熟悉的电池企业，表示买车时只考虑这两家。",
+                "scope": "小米集团与中创新航｜中国动力电池｜拟增持中创新航｜个人偏好 · 公开留言",
+                "date": "2026-12-24"
+              }
+            ]
+          }
+        ]
+      },
+      "sections": [
+        {
+          "title": "每股 10.55 港元，交割仍有条件",
+          "paragraphs": [
+            "中创新航 12 月 24 日披露，小米集团全资子公司拟以每股 10.55 港元认购 7,384.59 万股新 H 股。若交易按公告条件完成，小米系两家机构合计持股将从约 1.78% 增至约 5.71%。",
+            "认购价与签约日收盘价一致。新增股份约占扩股后股本的 4%，加上原有持股才是 5.71%。交割取决于协议约定条件的满足或获豁免情况。"
+          ],
+          "sources": [
+            "doc",
+            "m1",
+            "m2",
+            "m3"
+          ]
+        },
+        {
+          "title": "厦门项目与电池合作分工",
+          "paragraphs": [
+            "双方于 12 月 23 日签约。此次拟发行的新股占扩股后股本约 4%，公司计划把约 85% 的募集净额用于厦门电池与电源系统项目，其余补充营运资金和一般公司用途。",
+            "小米主导电池包设计、参与电芯设计并负责质量管理。共同开发协议与本次股份认购分别回答谁来开发和谁来出资。文件未列出各家电池厂的车型配额。"
+          ],
+          "sources": [
+            "doc",
+            "46797",
+            "m2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nio-sos-d24",
+      "brand": "蔚来",
+      "category": "存量车服务",
+      "title": "2G 退网影响部分老车救援通话，蔚来公布两套修复时间表",
+      "facts": "蔚来 12 月 24 日公告，中国市场部分 2020 年 9 月 19 日及之前生产、搭载 Aspen 或 Alder 的车辆，在已停用 2G 的地区仍能上报求救信号，却无法直接接通车内语音。Aspen 已推送 3.8.1，Alder 计划在 2027 年第三季度免费升级。",
+      "eventDate": "2026-12-24",
+      "topics": [
+        "存量车服务"
+      ],
+      "sources": [
+        {
+          "id": "47067",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/047/067.htm",
+          "label": "阅读车辆批次及后台联络",
+          "supports": "车辆批次及后台联络",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m1",
+          "name": "快科技",
+          "url": "https://news.mydrivers.com/1/1175/1175868.htm",
+          "label": "阅读2G 退网与车内通话",
+          "supports": "2G 退网与车内通话",
+          "publishedOn": "2026-12-24"
+        }
+      ],
+      "summarySources": [
+        "47067",
+        "m1"
+      ],
+      "detailIntro": [
+        "蔚来 12 月 24 日公告，中国市场部分 2020 年 9 月 19 日及之前生产、搭载 Aspen 或 Alder 的车辆，在已停用 2G 的地区仍能上报求救信号，却无法直接接通车内语音。Aspen 已推送 3.8.1，Alder 计划在 2027 年第三季度免费升级。",
+        "同步换装 5G 模块的车辆不受影响。升级前如无法接通车内语音，蔚来先拨主用车人电话，再拨紧急联系人电话，仍无法联系就去车主群内留言。受影响车主可以核对 App 通知，确认紧急联系人号码有效。"
+      ],
+      "caseSummary": "同一辆车可能仍能上网，却无法通过原通道语音求助。门店可对照车架号核查系统版本和升级进度，并当面演示如何更新联系人。",
+      "media": [
+        {
+          "image": "assets/media/d24-47067-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/d72e7807-8445-41a7-a027-94dc06ab2952.jpg",
+          "width": 223,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "蔚来救援呼叫公告",
+          "alt": "蔚来救援呼叫公告",
+          "credit": "蔚来／IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "蔚来｜中国早期车辆救援呼叫",
+            "conclusion": "报道均来自蔚来 App 同一公告。IT之家列明应急流程，快科技解释网络切换时的语音中断。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/047/067.htm",
+                "text": "摘出后台接到求救信号后，在语音不通时依次联系两位联系人并在群里留言的流程。",
+                "scope": "蔚来｜中国早期车辆救援呼叫",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "快科技",
+                "platform": "快科技",
+                "url": "https://news.mydrivers.com/1/1175/1175868.htm",
+                "text": "指出车辆仍可向后台上报，但已退网地区无法直接语音沟通，免费更新分系统处理。",
+                "scope": "蔚来｜中国早期车辆救援呼叫",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "还缺 2 家媒体。已查IT之家、快科技。发现者网：同一公告的系统范围与回拨规则重复，合并计数。",
+            "searchLog": [
+              {
+                "channel": "IT之家",
+                "query": "https://www.ithome.com/1/047/067.htm",
+                "result": "已计入。还原主用车人、紧急联系人、专属群三步联络顺序。"
+              },
+              {
+                "channel": "快科技",
+                "query": "https://news.mydrivers.com/1/1175/1175868.htm",
+                "result": "指出车辆仍可向后台上报，但已退网地区无法直接语音沟通，免费更新分系统处理。"
+              },
+              {
+                "channel": "发现者网",
+                "query": "蔚来 2G 退网 赤杨 救援呼叫",
+                "result": "同一公告的系统范围与回拨规则重复，合并计数。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "蔚来｜中国早期车辆救援呼叫",
+            "conclusion": "读者追问为什么求救信号可以送达却不能通话，也担心将来 4G 网络变化会影响更新的车辆。",
+            "entries": [
+              {
+                "author": "水评座",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77775411&sn=edc82b0aa57c2b59&appver=900",
+                "text": "把信号上报和车内语音分开解释，指出后台能收到求救后仍要打手机才能了解情况。",
+                "scope": "蔚来｜中国早期车辆救援呼叫｜求助流程讨论 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "JohnGo",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77775692&sn=edc82b0aa57c2b59&appver=900",
+                "text": "担心今天还用 4G 的车辆，未来也会遇到网络更替后的服务问题。",
+                "scope": "蔚来｜中国早期车辆救援呼叫｜长期使用讨论 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "不错，很好",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77775647&sn=edc82b0aa57c2b59&appver=900",
+                "text": "推测早期采用 2G 与当时的信号覆盖范围有关。",
+                "scope": "蔚来｜中国早期车辆救援呼叫｜早期车辆讨论 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "赋流云",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77775607&sn=edc82b0aa57c2b59&appver=900",
+                "text": "追问为什么 2020 年生产的车辆仍需依赖 2G。",
+                "scope": "蔚来｜中国早期车辆救援呼叫｜硬件疑问 · 公开留言",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "toyota-nov-d24",
+      "brand": "丰田",
+      "category": "全球经营",
+      "title": "丰田披露 11 月全球销量，计入大发后同比下降 7.8%",
+      "facts": "丰田 12 月 24 日公布 11 月产销数据。计入大发后，全球销量 890,849 辆，同比减少 7.8%。同期合计产量 932,408 辆，同比减少 0.2%。",
+      "eventDate": "2026-12-24",
+      "topics": [
+        "全球经营"
+      ],
+      "sources": [
+        {
+          "id": "46815",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/815.htm",
+          "label": "阅读集团月报与区域背景",
+          "supports": "集团月报与区域背景",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "doc",
+          "name": "丰田汽车",
+          "url": "https://global.toyota/en/company/profile/production-sales-figures/202611.html",
+          "label": "阅读11 月产销与出口原表",
+          "supports": "11 月产销与出口原表",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m2",
+          "name": "MT Newswires",
+          "url": "https://citiadr.factsetdigitalsolutions.com/news/story.idms?ID_NEWS=1171215751&TAB=Quote&cusip=892331307",
+          "label": "阅读计入大发后的降幅",
+          "supports": "计入大发后的降幅",
+          "publishedOn": "2026-12-24"
+        }
+      ],
+      "summarySources": [
+        "46815",
+        "doc",
+        "m2"
+      ],
+      "detailIntro": [
+        "丰田 12 月 24 日公布 11 月产销数据。计入大发后，全球销量 890,849 辆，同比减少 7.8%。同期合计产量 932,408 辆，同比减少 0.2%。",
+        "单看丰田及雷克萨斯，全球销量为 832,301 辆，同比下降 7.6%。两种口径相差 58,548 辆，不能直接拿集团数与单品牌数字排名。"
+      ],
+      "caseSummary": "当月产量降幅小于销量降幅。要判断是否需要调整终端促销，还需把各地在途车辆和经销商库存纳入比较。",
+      "media": [
+        {
+          "image": "assets/media/d24-46815-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/9/b5deb92e-1caf-4dfb-9e0c-20e6399bfbc8.png",
+          "width": 1000,
+          "height": 732,
+          "label": "查看原始配图",
+          "caption": "丰田汽车资料图",
+          "alt": "丰田汽车资料图",
+          "credit": "IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "丰田｜丰田全球 11 月产销",
+            "conclusion": "两家报道引用丰田月度数据，另用丰田官网核查品牌和集团的范围。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/815.htm",
+                "text": "引用 11 月集团产销，并将中国市场变化放到上海雷克萨斯工厂规划中观察。",
+                "scope": "丰田｜丰田全球 11 月产销",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "MT Newswires",
+                "platform": "MT Newswires",
+                "url": "https://citiadr.factsetdigitalsolutions.com/news/story.idms?ID_NEWS=1171215751&TAB=Quote&cusip=892331307",
+                "text": "披露丰田与大发合计销量同比下跌 7.8%，提醒读者留意合并范围。",
+                "scope": "丰田｜丰田全球 11 月产销",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "还缺 2 家媒体。核对 IT之家、MT Newswires 及丰田官网。日本时报页面连接超时，其他转载相同财报的简讯合并。",
+            "searchLog": [
+              {
+                "channel": "IT之家",
+                "query": "https://www.ithome.com/1/046/815.htm",
+                "result": "已计入。引用 11 月集团产销，并将中国市场变化放到上海雷克萨斯工厂规划中观察。"
+              },
+              {
+                "channel": "彭博社",
+                "query": "https://www.japantimes.co.jp/business/2026/12/24/toyota-sales-fall-tenth-month/",
+                "result": "日本时报页面读取超时，未计入。"
+              },
+              {
+                "channel": "MT Newswires",
+                "query": "https://citiadr.factsetdigitalsolutions.com/news/story.idms?ID_NEWS=1171215751&TAB=Quote&cusip=892331307",
+                "result": "披露丰田与大发合计销量同比下跌 7.8%，提醒读者留意合并范围。"
+              },
+              {
+                "channel": "丰田官网",
+                "query": "https://global.toyota/en/company/profile/production-sales-figures/202611.html",
+                "result": "核对统计月份及合并范围，品牌月报另列为直接出处。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "丰田｜丰田全球 11 月产销",
+            "conclusion": "有读者在意全年排名，也有人要求区分中国和其他区域的增减幅度。",
+            "entries": [
+              {
+                "author": "IT万人迷",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77773236&sn=c25fb1472a3980bb&appver=900",
+                "text": "猜测中国市场下滑对全球销量的拖累更大，希望分区域看数字。",
+                "scope": "丰田｜丰田全球 11 月产销｜地区比较 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "软媒用户797056",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77773276&sn=c25fb1472a3980bb&appver=900",
+                "text": "提醒统计时还要关注中国以外市场的下跌情况。",
+                "scope": "丰田｜丰田全球 11 月产销｜地区比较 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "软媒用户1550036",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77775285&sn=c25fb1472a3980bb&appver=900",
+                "text": "认为内饰、隔音、动力与智能化表现相对价格缺少吸引力。",
+                "scope": "丰田｜丰田全球 11 月产销｜购车评价 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "石上种花",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77773214&sn=c25fb1472a3980bb&appver=900",
+                "text": "关注单月下滑是否影响丰田全年全球销量排名。",
+                "scope": "丰田｜丰田全球 11 月产销｜市场排名讨论 · 公开留言",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "honda-output-d24",
+      "brand": "本田",
+      "category": "海外生产",
+      "title": "本田 11 月北美产量同比增 161.6%，中国下降 56.2%",
+      "facts": "本田 12 月 24 日公布，11 月全球汽车产量为 272,716 辆，同比增长 24.6%。北美生产 140,324 辆，中国生产 29,940 辆。",
+      "eventDate": "2026-12-24",
+      "topics": [
+        "海外生产"
+      ],
+      "sources": [
+        {
+          "id": "46895",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/895.htm",
+          "label": "阅读中国与北美同比变化",
+          "supports": "中国与北美同比变化",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "doc",
+          "name": "本田汽车",
+          "url": "https://global.honda/en/newsroom/news/2026/c261224eng.html",
+          "label": "阅读分地区生产与日本市场销量",
+          "supports": "分地区生产与日本市场销量",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m1",
+          "name": "Newsquawk",
+          "url": "https://www.newsquawk.com/headlines/honda-7267-jt-reports-november-global-production-2727k-246-yy",
+          "label": "阅读海外产量恢复增长",
+          "supports": "海外产量恢复增长",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m2",
+          "name": "财联社",
+          "url": "https://api3.cls.cn/share/article/2571508?app=&os=androids&sv=860",
+          "label": "阅读中国和全球增速对照",
+          "supports": "中国和全球增速对照",
+          "publishedOn": "2026-12-24"
+        }
+      ],
+      "summarySources": [
+        "46895",
+        "m1",
+        "doc"
+      ],
+      "detailIntro": [
+        "本田 12 月 24 日公布，11 月全球汽车产量为 272,716 辆，同比增长 24.6%。北美生产 140,324 辆，中国生产 29,940 辆。",
+        "日本国内生产 59,291 辆，海外生产 213,425 辆。美国工厂由上年同期的 33,186 辆增至 84,856 辆，计入北美小计。"
+      ],
+      "caseSummary": "全球增幅受到北美低基数影响。中国市场需要另看当地生产和终端零售，单月工厂产量不能直接当作车主购车数。",
+      "media": [
+        {
+          "image": "assets/media/d24-46895-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/150c2c65-f6e3-4b41-95b4-3afd09c93837.jpg",
+          "width": 1000,
+          "height": 671,
+          "label": "查看原始配图",
+          "caption": "本田产量报道资料图",
+          "alt": "本田产量报道资料图",
+          "credit": "IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "本田｜本田日本、北美与中国工厂",
+            "conclusion": "报道均以本田产销快报为基础。Newsquawk 关注北美复产，财联社比较中国产量与全球增幅。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/895.htm",
+                "text": "列出中国生产 29,940 辆及去年同期 68,284 辆，便于核算下降幅度。",
+                "scope": "本田｜本田日本、北美与中国工厂",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "Newsquawk",
+                "platform": "Newsquawk",
+                "url": "https://www.newsquawk.com/headlines/honda-7267-jt-reports-november-global-production-2727k-246-yy",
+                "text": "提到日本以外工厂 11 个月来首次增产，其中美国由 33,186 辆增至 84,856 辆。",
+                "scope": "本田｜本田日本、北美与中国工厂",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "财联社",
+                "platform": "财联社",
+                "url": "https://api3.cls.cn/share/article/2571508?app=&os=androids&sv=860",
+                "text": "将全球增长 24.6% 和中国下滑 56.2% 并列，提示不同地区的产量表现相反。",
+                "scope": "本田｜本田日本、北美与中国工厂",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "详情还缺 1 家媒体。IT之家、Newsquawk、财联社已计入。其他同源转刊已合并。",
+            "searchLog": [
+              {
+                "channel": "IT之家",
+                "query": "https://www.ithome.com/1/046/895.htm",
+                "result": "已计入。列出中国生产 29,940 辆及去年同期 68,284 辆，便于核算下降幅度。"
+              },
+              {
+                "channel": "Newsquawk",
+                "query": "https://www.newsquawk.com/headlines/honda-7267-jt-reports-november-global-production-2727k-246-yy",
+                "result": "提到日本以外工厂 11 个月来首次增产，其中美国由 33,186 辆增至 84,856 辆。"
+              },
+              {
+                "channel": "财联社",
+                "query": "https://api3.cls.cn/share/article/2571508?app=&os=androids&sv=860",
+                "result": "将全球增长 24.6% 和中国下滑 56.2% 并列，提示不同地区的产量表现相反。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "本田｜本田日本、北美与中国工厂",
+            "conclusion": "留言把在华车型能见度、配置与使用成本拿来比较。街头观察和生产统计采用不同口径。",
+            "entries": [
+              {
+                "author": "Brony_Li",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77773674&sn=0a511910a75ef57a&appver=900",
+                "text": "乘网约车时发现过去高配才有的全景环视等装备已更常见，觉得低电费也降低了购买合资燃油车的意愿。",
+                "scope": "本田｜本田日本、北美与中国工厂｜网约车乘客自述 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "KeiDiI",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77773704&sn=0a511910a75ef57a&appver=900",
+                "text": "认为美国油价上涨时节油车型更有吸引力，还提到当地纯电竞争格局的影响。",
+                "scope": "本田｜本田日本、北美与中国工厂｜北美市场讨论 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "Jack_2257135",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77774562&sn=0a511910a75ef57a&appver=900",
+                "text": "说自己在路上主要看到雅阁和 CR-V，偶尔能见到奥德赛，对本田仍有近三万辆的月度生产规模感到意外。",
+                "scope": "本田｜本田日本、北美与中国工厂｜街头观察 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "特约评论员",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77774264&sn=0a511910a75ef57a&appver=900",
+                "text": "将过去中国市场高峰月销量与现在的全球产量比较，两者统计范围不同。",
+                "scope": "本田｜本田日本、北美与中国工厂｜统计讨论 · 公开留言",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "byd-t5-sf-d24",
+      "brand": "比亚迪商用车",
+      "category": "企业客户",
+      "title": "比亚迪在深圳向顺丰交付闪充轻卡 T5",
+      "facts": "比亚迪商用车 12 月 24 日宣布在深圳向顺丰交付一批闪充轻卡 T5。该车搭载轻卡专属第二代刀片电池，按厂方披露，电量从 10% 充至 70% 用时 8 分钟，充至 97% 用时 15 分钟。",
+      "eventDate": "2026-12-24",
+      "topics": [
+        "企业客户"
+      ],
+      "sources": [
+        {
+          "id": "47066",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/047/066.htm",
+          "label": "阅读顺丰交车和补能条件",
+          "supports": "顺丰交车和补能条件",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m1",
+          "name": "网通社",
+          "url": "https://auto.news18a.com/news/storys_326901.html",
+          "label": "阅读冷启动电量与质保",
+          "supports": "冷启动电量与质保",
+          "publishedOn": "2026-12-24"
+        }
+      ],
+      "summarySources": [
+        "47066",
+        "m1"
+      ],
+      "detailIntro": [
+        "比亚迪商用车 12 月 24 日宣布在深圳向顺丰交付一批闪充轻卡 T5。该车搭载轻卡专属第二代刀片电池，按厂方披露，电量从 10% 充至 70% 用时 8 分钟，充至 97% 用时 15 分钟。",
+        "厂方给出的零下 20℃ 数据为从 20% 充到 97% 用时 18 分钟。低温与常温测试起始电量不同，不能直接据此判断同一区间慢了几分钟。"
+      ],
+      "caseSummary": "为城配客户做试运营时，可以按线路记录进站、等待、补电和驶离的总时间，同时标清车高和场站限制。",
+      "media": [
+        {
+          "image": "assets/media/d24-47066-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/701e8af8-c4ea-4a8a-b428-e8ec0910e5d2.png",
+          "width": 1000,
+          "height": 962,
+          "label": "查看原始配图",
+          "caption": "比亚迪轻卡交车现场与厂家说明",
+          "alt": "比亚迪轻卡交车现场与厂家说明",
+          "credit": "比亚迪商用车／IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "比亚迪商用车｜中国深圳｜T5 交付顺丰",
+            "conclusion": "两篇均据比亚迪交付信息，网通社补充低温区间与商用车质保。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/047/066.htm",
+                "text": "列出轻卡与乘用车可共用充电桩，以及快递、冷链等目标场景。",
+                "scope": "比亚迪商用车｜中国深圳｜T5 交付顺丰",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "网通社",
+                "platform": "网通社",
+                "url": "https://auto.news18a.com/news/storys_326901.html",
+                "text": "说明低温从 20% 起充，另列三电 10 年或 80 万公里和整车 3 年或 10 万公里的质保口径。",
+                "scope": "比亚迪商用车｜中国深圳｜T5 交付顺丰",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "还缺 2 家媒体。已查IT之家、网通社。新浪财经：核对转载来源为 IT 之家，剔除重复稿。",
+            "searchLog": [
+              {
+                "channel": "IT之家",
+                "query": "https://www.ithome.com/1/047/066.htm",
+                "result": "已计入。列出轻卡与乘用车可共用充电桩，以及快递、冷链等目标场景。"
+              },
+              {
+                "channel": "网通社",
+                "query": "https://auto.news18a.com/news/storys_326901.html",
+                "result": "说明低温从 20% 起充，另列三电 10 年或 80 万公里和整车 3 年或 10 万公里的质保口径。"
+              },
+              {
+                "channel": "新浪财经",
+                "query": "比亚迪 T5 顺丰 10% 97% 充电",
+                "result": "核对转载来源为 IT 之家，剔除重复稿。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "比亚迪商用车｜中国深圳｜T5 交付顺丰",
+            "conclusion": "用户直接提到高速限高杆、车位和补电费用。评论来自读者，尚不能据此推算顺丰车队实际运行数据。",
+            "entries": [
+              {
+                "author": "OG爆米花",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77776098&sn=395dbfd030c15755&appver=900",
+                "text": "指出货车可能占用多个乘用车充电位，自己在高速见过充电区入口有限高杆。",
+                "scope": "比亚迪商用车｜中国深圳｜T5 交付顺丰｜高速补能观察 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "决明z",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77775392&sn=395dbfd030c15755&appver=900",
+                "text": "询问轻卡能否享受一年免费闪充。",
+                "scope": "比亚迪商用车｜中国深圳｜T5 交付顺丰｜运营成本咨询 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "半截冰棍",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77776031&sn=395dbfd030c15755&appver=900",
+                "text": "认为短途配送对单次续航的要求相对低。",
+                "scope": "比亚迪商用车｜中国深圳｜T5 交付顺丰｜城市配送讨论 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "VVVlll",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77775587&sn=395dbfd030c15755&appver=900",
+                "text": "追问轻卡电池容量，担心沿用乘用车电量难以满足货运里程。",
+                "scope": "比亚迪商用车｜中国深圳｜T5 交付顺丰｜货运续航讨论 · 公开留言",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "arcfox-beijing-d24",
+      "brand": "极狐",
+      "category": "北京保险试点",
+      "title": "极狐披露北京专属车险覆盖车型，阿尔法 S6 指定 L3 版入围",
+      "facts": "极狐 12 月 24 日公布北京智能网联新能源汽车专属保险适用范围。全新阿尔法 S5 和全新阿尔法 T5 对应 L2，阿尔法 S6 的 L3 版本对应有条件自动驾驶。",
+      "eventDate": "2026-12-24",
+      "topics": [
+        "北京保险试点"
+      ],
+      "sources": [
+        {
+          "id": "47177",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/047/177.htm",
+          "label": "阅读试点车型和地区",
+          "supports": "试点车型和地区",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m1",
+          "name": "快科技",
+          "url": "https://news.mydrivers.com/1/1175/1175918.htm",
+          "label": "阅读保险责任与驾驶责任",
+          "supports": "保险责任与驾驶责任",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m2",
+          "name": "第一电动网",
+          "url": "https://d1ev.com/newsflash/320223",
+          "label": "阅读泊车与选购附加险",
+          "supports": "泊车与选购附加险",
+          "publishedOn": "2026-12-24"
+        }
+      ],
+      "summarySources": [
+        "47177",
+        "m1"
+      ],
+      "detailIntro": [
+        "极狐 12 月 24 日公布北京智能网联新能源汽车专属保险适用范围。全新阿尔法 S5 和全新阿尔法 T5 对应 L2，阿尔法 S6 的 L3 版本对应有条件自动驾驶。",
+        "本轮北京试点按车辆版本与自动化等级区分。投保资格、车辆实际获准运行的路段和责任认定分别受保险条款与当地规定约束。"
+      ],
+      "caseSummary": "顾客询问事故赔付时，门店应先查版本和使用场景，再提供条款、报案入口与所需证据，避免把保险资格讲成驾驶权限。",
+      "media": [
+        {
+          "image": "assets/media/d24-47177-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/3d57a1bf-8d56-4b05-b8cc-07a30a1d0c5a.png",
+          "width": 562,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "极狐专属保险准入海报",
+          "alt": "极狐专属保险准入海报",
+          "credit": "极狐／IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "极狐｜北京｜极狐指定版本专属车险",
+            "conclusion": "三家依据极狐声明。快科技提醒驾驶责任，第一电动网补充自动泊车和付费升级的投保条件。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/047/177.htm",
+                "text": "列明三款本次准入的车辆，区分 L2 与 L3 版。",
+                "scope": "极狐｜北京｜极狐指定版本专属车险",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "快科技",
+                "platform": "快科技",
+                "url": "https://news.mydrivers.com/1/1175/1175918.htm",
+                "text": "强调辅助驾驶启动后仍需驾驶员承担相应责任，北京准入车型需按实际版本核对。",
+                "scope": "极狐｜北京｜极狐指定版本专属车险",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "第一电动网",
+                "platform": "第一电动网",
+                "url": "https://d1ev.com/newsflash/320223",
+                "text": "介绍车外遥控泊车等保障场景，以及付费升级软硬件涉及的附加险。",
+                "scope": "极狐｜北京｜极狐指定版本专属车险",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "详情还缺 1 家媒体。IT之家、快科技、第一电动网已计入。其他同源转刊已合并。",
+            "searchLog": [
+              {
+                "channel": "IT之家",
+                "query": "https://www.ithome.com/1/047/177.htm",
+                "result": "已计入。列明三款本次准入的车辆，区分 L2 与 L3 版。"
+              },
+              {
+                "channel": "快科技",
+                "query": "https://news.mydrivers.com/1/1175/1175918.htm",
+                "result": "强调辅助驾驶启动后仍需驾驶员承担相应责任，北京准入车型需按实际版本核对。"
+              },
+              {
+                "channel": "第一电动网",
+                "query": "https://d1ev.com/newsflash/320223",
+                "result": "介绍车外遥控泊车等保障场景，以及付费升级软硬件涉及的附加险。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "极狐｜北京｜极狐指定版本专属车险",
+            "conclusion": "有人询问原有赠险是否保留，也有用户提到主要在高速公路和快速路上使用辅助驾驶。",
+            "entries": [
+              {
+                "author": "老死不相思",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77776176&sn=cf78aaa8864b064a&appver=900",
+                "text": "“现在有了专属车险，那以前送的智驾险还送吗”？",
+                "scope": "极狐｜北京｜极狐指定版本专属车险｜投保讨论 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "不服跑个分",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77776698&sn=cf78aaa8864b064a&appver=900",
+                "text": "主要在高速和快速路开启，偶尔走国道使用，在市区基本不开。",
+                "scope": "极狐｜北京｜极狐指定版本专属车险｜辅助驾驶使用者自述，车型未注明 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "一剑忘川",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77776821&sn=cf78aaa8864b064a&appver=900",
+                "text": "认为个人日常用途用 L2 辅助驾驶已经足够。",
+                "scope": "极狐｜北京｜极狐指定版本专属车险｜选购讨论 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "VVVlll",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77777606&sn=cf78aaa8864b064a&appver=900",
+                "text": "质疑实际能在哪些条件下实现 L3。",
+                "scope": "极狐｜北京｜极狐指定版本专属车险｜能力边界讨论 · 公开留言",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "tank-gf-d24",
+      "brand": "长城汽车",
+      "category": "品牌序列",
+      "title": "长城发布 GF 坦克 700，开放意向登记",
+      "facts": "12 月 24 日，坦克在中国内地展示高端性能序列 GF 首款车型坦克 700，开放意向登记。新车采用六座布局、3.0T V6 发动机与双电机，正式售价尚未公布。",
+      "eventDate": "2026-12-24",
+      "topics": [
+        "品牌序列"
+      ],
+      "sources": [
+        {
+          "id": "47195",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/047/195.htm",
+          "label": "阅读首秀与后续安排",
+          "supports": "首秀与后续安排",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m1",
+          "name": "汽车之家",
+          "url": "https://www.autohome.com.cn/news/202612/1319191.html",
+          "label": "阅读六座布局和尺寸",
+          "supports": "六座布局和尺寸",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m2",
+          "name": "快科技",
+          "url": "https://news.mydrivers.com/1/1175/1175891.htm",
+          "label": "阅读新序列与动力",
+          "supports": "新序列与动力",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m3",
+          "name": "凤凰网汽车",
+          "url": "https://auto.ifeng.com/c/8z7yXMJXzK1",
+          "label": "阅读外观专属设计",
+          "supports": "外观专属设计",
+          "publishedOn": "2026-12-24"
+        }
+      ],
+      "summarySources": [
+        "47195",
+        "m1"
+      ],
+      "detailIntro": [
+        "12 月 24 日，坦克在中国内地展示高端性能序列 GF 首款车型坦克 700，开放意向登记。新车采用六座布局、3.0T V6 发动机与双电机，正式售价尚未公布。",
+        "新车长 5,445 毫米，轴距 3,150 毫米。灯组可机械旋转开合，座舱采用六座布局。官方尚未公布正式售价和交付时间。"
+      ],
+      "caseSummary": "把性能序列和赛事计划放到同一场首秀中，品牌仍需说明量产车具体采用哪些赛车技术，哪些属于造型呼应。",
+      "media": [
+        {
+          "image": "assets/media/d24-47195-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/f0da6888-13f1-429d-a2da-3777770ec0ff.png",
+          "width": 1000,
+          "height": 752,
+          "label": "查看原始配图",
+          "caption": "GF 坦克 700 展示车",
+          "alt": "GF 坦克 700 展示车",
+          "credit": "IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "长城汽车｜中国内地｜GF 坦克 700",
+            "conclusion": "三家依据同一场线上首发。快科技聚焦车身，汽车之家解释新系列定位，凤凰网展示细节。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/047/195.htm",
+                "text": "列出线上留资、六座布局与 GT3 赛车亮相计划。",
+                "scope": "长城汽车｜中国内地｜GF 坦克 700",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "汽车之家",
+                "platform": "汽车之家",
+                "url": "https://www.autohome.com.cn/news/202612/1319191.html",
+                "text": "结合申报信息，核对轴距 3,150 毫米、车身较坦克 700 增长 340 毫米。",
+                "scope": "长城汽车｜中国内地｜GF 坦克 700",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "快科技",
+                "platform": "快科技",
+                "url": "https://news.mydrivers.com/1/1175/1175891.htm",
+                "text": "强调 3.0T V6 插混系统，标题使用开订，正文仅确认首秀，本文按厂方留资入口表述。",
+                "scope": "长城汽车｜中国内地｜GF 坦克 700",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "凤凰网汽车",
+                "platform": "凤凰网汽车",
+                "url": "https://auto.ifeng.com/c/8z7yXMJXzK1",
+                "text": "展示机械灯组、金色轮圈和独立标识，提及线上首发开启意向登记。",
+                "scope": "长城汽车｜中国内地｜GF 坦克 700",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": []
+          },
+          {
+            "kind": "users",
+            "focus": "长城汽车｜中国内地｜GF 坦克 700",
+            "conclusion": "有人喜欢硬朗的线条，也有人问车身是否过大、灯组为何需要开合。",
+            "entries": [
+              {
+                "author": "奤哥",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77776944&sn=db3c028ebbec0809&appver=900",
+                "text": "想知道可开合大灯具体有什么用途。",
+                "scope": "长城汽车｜中国内地｜GF 坦克 700｜外观功能 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "划船从不用桨",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77776990&sn=db3c028ebbec0809&appver=900",
+                "text": "喜欢车身硬朗的直线造型。",
+                "scope": "长城汽车｜中国内地｜GF 坦克 700｜设计偏好 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "很宅很怕生",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77776826&sn=db3c028ebbec0809&appver=900",
+                "text": "觉得车身体量过大。",
+                "scope": "长城汽车｜中国内地｜GF 坦克 700｜尺寸评价 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "脾气好不暴躁",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77776954&sn=db3c028ebbec0809&appver=900",
+                "text": "追问 GF 架构代表什么，想了解新序列的技术差异。",
+                "scope": "长城汽车｜中国内地｜GF 坦克 700｜技术咨询 · 公开留言",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "li-l6-mirror-d24",
+      "brand": "理想汽车",
+      "category": "售后选装",
+      "title": "新一代理想 L6 开放原厂流媒体后视镜后装，限时 2,999 元",
+      "facts": "12 月 24 日，理想公布新一代 L6 原厂流媒体后视镜后装方案，限未配备该功能的新一代 L6。官方价 3,499 元，限时上新价 2,999 元。",
+      "eventDate": "2026-12-24",
+      "topics": [
+        "售后选装"
+      ],
+      "sources": [
+        {
+          "id": "47224",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/047/224.htm",
+          "label": "阅读施工项目和限时价",
+          "supports": "施工项目和限时价",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m1",
+          "name": "车质网",
+          "url": "https://m.12365auto.com/parts/20261224/581627.shtml",
+          "label": "阅读前装与后装选择",
+          "supports": "前装与后装选择",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m2",
+          "name": "快科技",
+          "url": "https://auto.stockstar.com/IG2026122400016318.shtml",
+          "label": "阅读视野遮挡与镜头规格",
+          "supports": "视野遮挡与镜头规格",
+          "publishedOn": "2026-12-24"
+        }
+      ],
+      "summarySources": [
+        "47224",
+        "m1"
+      ],
+      "detailIntro": [
+        "12 月 24 日，理想公布新一代 L6 原厂流媒体后视镜后装方案，限未配备该功能的新一代 L6。官方价 3,499 元，限时上新价 2,999 元。",
+        "套件采用 120° 视角摄像头，可以切换普通镜面和流媒体画面。原车已留好孔位，安装时仍要拆装内后视镜、扰流板、B 柱饰板和抬头显示盖板。"
+      ],
+      "caseSummary": "门店可在后排娱乐屏展开、夜间与雨天三种场景演示视野差异，并向车主列出施工部位和售后责任。",
+      "media": [
+        {
+          "image": "assets/media/d24-47224-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/95b39484-dffe-45be-b449-a4f9461c187e.png",
+          "width": 610,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "理想汽车后装套件说明",
+          "alt": "理想汽车后装套件说明",
+          "credit": "理想汽车／IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "理想汽车｜中国｜新一代理想 L6 后装",
+            "conclusion": "均根据产品经理披露。车质网关注原选装包，快科技解释摄像头视角和后排遮挡。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/047/224.htm",
+                "text": "区分 3,499 元常规价格与限时 2,999 元，列出安装需要拆装的部件。",
+                "scope": "理想汽车｜中国｜新一代理想 L6 后装",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "车质网",
+                "platform": "车质网",
+                "url": "https://m.12365auto.com/parts/20261224/581627.shtml",
+                "text": "指出此前后视镜随万元后排娱乐套装选购，此次未选装车辆可单独加装。",
+                "scope": "理想汽车｜中国｜新一代理想 L6 后装",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "快科技",
+                "platform": "证券之星",
+                "url": "https://auto.stockstar.com/IG2026122400016318.shtml",
+                "text": "把 800 万像素、120° 视角放到后排屏幕和头枕遮挡场景中解释。",
+                "scope": "理想汽车｜中国｜新一代理想 L6 后装",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "详情还缺 1 家媒体。IT之家、车质网、快科技已计入。其他同源转刊已合并。",
+            "searchLog": [
+              {
+                "channel": "IT之家",
+                "query": "https://www.ithome.com/1/047/224.htm",
+                "result": "已计入。区分 3,499 元常规价格与限时 2,999 元，列出安装需要拆装的部件。"
+              },
+              {
+                "channel": "车质网",
+                "query": "https://m.12365auto.com/parts/20261224/581627.shtml",
+                "result": "指出此前后视镜随万元后排娱乐套装选购，此次未选装车辆可单独加装。"
+              },
+              {
+                "channel": "快科技",
+                "query": "https://auto.stockstar.com/IG2026122400016318.shtml",
+                "result": "把 800 万像素、120° 视角放到后排屏幕和头枕遮挡场景中解释。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "理想汽车｜中国｜新一代理想 L6 后装",
+            "conclusion": "有乘客觉得使用次数很少，另有留言特地指出雨天和夜晚的视野改善。也有人想知道后排屏幕是否会挡住视线。",
+            "entries": [
+              {
+                "author": "st33",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77777513&sn=8ee0ca6bdf3a526a&appver=900",
+                "text": "认为接近三千元的价格偏高。",
+                "scope": "理想汽车｜中国｜新一代理想 L6 后装｜价格讨论 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "联发科秒天秒地秒自己",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77777534&sn=8ee0ca6bdf3a526a&appver=900",
+                "text": "担心后排娱乐屏展开后，驾驶员用普通后视镜会看不清后方。",
+                "scope": "理想汽车｜中国｜新一代理想 L6 后装｜后排观影场景 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "天宝文宣",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77777717&sn=8ee0ca6bdf3a526a&appver=900",
+                "text": "称自己只在副驾偶尔看过，觉得画面流畅，但使用频率太低，缺少付费动力。",
+                "scope": "理想汽车｜中国｜新一代理想 L6 后装｜乘客自述 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "和服娃娃",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77777792&sn=8ee0ca6bdf3a526a&appver=900",
+                "text": "觉得夜间和雨天使用这一功能尤其有帮助。",
+                "scope": "理想汽车｜中国｜新一代理想 L6 后装｜普通留言，车型未注明 · 公开留言",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "byd-controls-d24",
+      "brand": "比亚迪",
+      "category": "产品沟通",
+      "title": "比亚迪何志奇谈实体操纵件，强调驾驶中靠触感定位",
+      "facts": "12 月 24 日，比亚迪执行副总裁何志奇回应汽车实体操纵件新规。他以转向灯、雨刮和喇叭举例，解释固定位置如何减少驾驶过程中在触屏菜单里寻找功能的时间。",
+      "eventDate": "2026-12-24",
+      "topics": [
+        "产品沟通"
+      ],
+      "sources": [
+        {
+          "id": "47192",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/047/192.htm",
+          "label": "阅读高管观点与标准原文",
+          "supports": "高管观点与标准原文",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "doc",
+          "name": "工信部",
+          "url": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_5abaccae3cd7428a87b736c11539e190.html",
+          "label": "阅读强制性国标解读",
+          "supports": "强制性国标解读",
+          "publishedOn": "2026-12-15"
+        },
+        {
+          "id": "m1",
+          "name": "IT时代网",
+          "url": "https://www.itsdw.cn/news/64885.html",
+          "label": "阅读安全优先与功能举例",
+          "supports": "安全优先与功能举例",
+          "publishedOn": "2026-12-24"
+        }
+      ],
+      "summarySources": [
+        "47192",
+        "m1",
+        "doc"
+      ],
+      "detailIntro": [
+        "12 月 24 日，比亚迪执行副总裁何志奇回应汽车实体操纵件新规。他以转向灯、雨刮和喇叭举例，解释固定位置如何减少驾驶过程中在触屏菜单里寻找功能的时间。",
+        "工信部 12 月 15 日已解释挡位、刮水器、除霜除雾和危险警告信号灯等功能的实体操纵要求。12 月 24 日的新增信息为何志奇对设计取舍的公开说明。"
+      ],
+      "caseSummary": "做座舱演示时，可请用户在视线保持向前的条件下找到常用按键，记录完成时间和误触位置，再决定如何布置快捷入口。",
+      "media": [
+        {
+          "image": "assets/media/d24-47192-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/f315368e-5a61-47eb-8c4f-684d47301dd2.png",
+          "width": 1000,
+          "height": 830,
+          "label": "查看原始配图",
+          "caption": "工信部解读关键功能实体操纵件要求",
+          "alt": "工信部解读关键功能实体操纵件要求",
+          "credit": "工信部／IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "比亚迪｜中国｜实体操纵件与座舱设计",
+            "conclusion": "媒体依据何志奇同一篇发文。工信部文件另列具体适用项目，个人建议需与条款分开。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/047/192.htm",
+                "text": "报道何志奇关于固定按键有利于驾驶员通过肌肉记忆操作的说明。",
+                "scope": "比亚迪｜中国｜实体操纵件与座舱设计",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "IT时代网",
+                "platform": "IT时代网",
+                "url": "https://www.itsdw.cn/news/64885.html",
+                "text": "把操作转向灯和刮水器的场景，与驾驶员低头在屏幕逐层寻找菜单的过程对照。",
+                "scope": "比亚迪｜中国｜实体操纵件与座舱设计",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "还缺 2 家媒体。已查IT之家、IT时代网。工信部：12 月 15 日解读用于核对适用项目，属于主管部门文件。",
+            "searchLog": [
+              {
+                "channel": "IT之家",
+                "query": "https://www.ithome.com/1/047/192.htm",
+                "result": "已计入。报道何志奇关于固定按键有利于驾驶员通过肌肉记忆操作的说明。"
+              },
+              {
+                "channel": "IT时代网",
+                "query": "https://www.itsdw.cn/news/64885.html",
+                "result": "把操作转向灯和刮水器的场景，与驾驶员低头在屏幕逐层寻找菜单的过程对照。"
+              },
+              {
+                "channel": "工信部",
+                "query": "汽车操纵件 2026 年标准解读",
+                "result": "12 月 15 日解读用于核对适用项目，属于主管部门文件。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "比亚迪｜中国｜实体操纵件与座舱设计",
+            "conclusion": "用户从空调、换挡和车速表三个位置讨论驾驶时如何少移开视线，还问老款车型能否加装。",
+            "entries": [
+              {
+                "author": "扬帆远洋",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77776766&sn=a30b463339d5bd4f&appver=900",
+                "text": "希望空调开关、温度、风速都能用实体键，拨杆到位时有明确的机械反馈。",
+                "scope": "比亚迪｜中国｜实体操纵件与座舱设计｜座舱操作偏好 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "小瑞go",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77776872&sn=a30b463339d5bd4f&appver=900",
+                "text": "赞成同时提供语音与触屏操作，要求保留常用功能的实体按键。",
+                "scope": "比亚迪｜中国｜实体操纵件与座舱设计｜交互偏好 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "lenovotcldellhp",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77776732&sn=a30b463339d5bd4f&appver=900",
+                "text": "提到速度表在中央屏时要向右看，询问是否有驾驶员正前方显示的要求。",
+                "scope": "比亚迪｜中国｜实体操纵件与座舱设计｜驾驶视线讨论 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "i软TV",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77776671&sn=a30b463339d5bd4f&appver=900",
+                "text": "询问老车能否返厂加装实体操纵件。",
+                "scope": "比亚迪｜中国｜实体操纵件与座舱设计｜旧车加装询问 · 公开留言",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      }
+    }
+  ],
+  "cross": [
+    {
+      "id": "xiaomi-wuhan-d24",
+      "brand": "小米",
+      "category": "城市零售",
+      "title": "小米首家城市旗舰店定档武汉，门店把上车和回家串成一次体验",
+      "facts": "小米 12 月 24 日宣布，品牌在中国的首家城市旗舰店将于 12 月 31 日在武汉光谷万象天地开业。到店家庭可以体验上车时家里关灯、回家后自动开窗帘和亮灯的场景。",
+      "eventDate": "2026-12-24",
+      "topics": [
+        "城市零售"
+      ],
+      "sources": [
+        {
+          "id": "46668",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/668.htm",
+          "label": "阅读武汉首店及体验路线",
+          "supports": "武汉首店及体验路线",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "doc",
+          "name": "小米公司",
+          "url": "https://www.sina.cn/news/detail/5379604823937040.html",
+          "label": "阅读门店实景与开业公告",
+          "supports": "门店实景与开业公告",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m1",
+          "name": "快科技",
+          "url": "https://news.mydrivers.com/1/1175/1175671.htm",
+          "label": "阅读楼层与面积",
+          "supports": "楼层与面积",
+          "publishedOn": "2026-12-24"
+        }
+      ],
+      "summarySources": [
+        "46668",
+        "m1",
+        "doc"
+      ],
+      "detailIntro": [
+        "小米 12 月 24 日宣布，品牌在中国的首家城市旗舰店将于 12 月 31 日在武汉光谷万象天地开业。到店家庭可以体验上车时家里关灯、回家后自动开窗帘和亮灯的场景。",
+        "店内安排汽车、手机、家电联动演示及手机摄影课、宠物派对。开业期间，顾客还可在店内咖啡区尝试热干面风味拿铁。"
+      ],
+      "caseSummary": "到店人群有了两个理由，既能体验家人共同使用的场景，也能尝试武汉限定饮品。",
+      "media": [
+        {
+          "image": "assets/media/d24-46668-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/87efa8ed-391a-4f45-a5c7-78f06693a0b3.png",
+          "width": 750,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "小米武汉城市旗舰店开业海报",
+          "alt": "小米武汉城市旗舰店开业海报",
+          "credit": "小米／IT之家"
+        },
+        {
+          "image": "assets/media/d24-46668-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/d3da8531-13e8-4633-839d-616f0b3fcf29.png",
+          "width": 203,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "武汉开店预告与门店体验活动",
+          "alt": "武汉开店预告与门店体验活动",
+          "credit": "小米／IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "小米｜武汉光谷｜计划开业",
+            "conclusion": "媒体引用小米的开业预告。快科技核对独栋空间，IT之家给出场景细节。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/668.htm",
+                "text": "从人车家联动写到店内活动，举出开业季限定咖啡、手机摄影课和宠物派对三个具体例子。",
+                "scope": "小米｜武汉光谷｜计划开业",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "快科技",
+                "platform": "快科技",
+                "url": "https://news.mydrivers.com/1/1175/1175671.htm",
+                "text": "补充独栋两层、面积超过 1,800 平方米，说明汽车体验与全品类零售共用空间。",
+                "scope": "小米｜武汉光谷｜计划开业",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "还缺 2 家媒体。已查IT之家、快科技。小米官方微博：品牌预告列出体验区与开业时间，按品牌材料核对。",
+            "searchLog": [
+              {
+                "channel": "IT之家",
+                "query": "https://www.ithome.com/1/046/668.htm",
+                "result": "已计入。列出离家时自动关灯、回家后打开窗帘，以及手机摄影课、宠物派对等到店项目。"
+              },
+              {
+                "channel": "快科技",
+                "query": "https://news.mydrivers.com/1/1175/1175671.htm",
+                "result": "补充独栋两层、面积超过 1,800 平方米，说明汽车体验与全品类零售共用空间。"
+              },
+              {
+                "channel": "小米官方微博",
+                "query": "武汉光谷旗舰店 实景大片 12月31日",
+                "result": "品牌预告列出体验区与开业时间，按品牌材料核对。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "小米｜武汉光谷｜计划开业",
+            "conclusion": "读者想试喝限定咖啡，也有人关注周末拥堵和更长时间的住宿体验。",
+            "entries": [
+              {
+                "author": "安全是最大的豪华",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77772888&sn=110322078ed694da&appver=900",
+                "text": "担心周末光谷周边拥堵，会增加到店时间。",
+                "scope": "小米｜武汉光谷｜计划开业｜当地交通评价 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "软媒新友2379857",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77772329&sn=110322078ed694da&appver=900",
+                "text": "建议用可入住的酒店让用户在休息和日常起居中体验全套设备。",
+                "scope": "小米｜武汉光谷｜计划开业｜零售体验建议 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "月亮岛吴奇隆",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77773271&sn=110322078ed694da&appver=900",
+                "text": "好奇把热干面做成拿铁后会有什么味道。",
+                "scope": "小米｜武汉光谷｜计划开业｜到店意向 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "React",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77772912&sn=110322078ed694da&appver=900",
+                "text": "希望品牌少在咖啡口味上做实验。",
+                "scope": "小米｜武汉光谷｜计划开业｜饮品评价 · 公开留言",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      },
+      "why": "阿维塔可在城市展厅为同行家人设计一条共同完成的体验路线，记录顾客从特色活动转向实际试驾的比例。"
+    },
+    {
+      "id": "nova-view-d24",
+      "brand": "华为",
+      "category": "产品预热",
+      "title": "华为 nova 17 View 开放预订，商城先展示三色外观和一档容量",
+      "facts": "华为 12 月 24 日 12:08 为 nova 17 View 开放预订。商城展示红、黑、白三色，当时可选的是白色 12GB＋512GB 版本，页面尚未显示售价。",
+      "eventDate": "2026-12-24",
+      "topics": [
+        "产品预热"
+      ],
+      "sources": [
+        {
+          "id": "46940",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/940.htm",
+          "label": "阅读预订时间与商城版本",
+          "supports": "预订时间与商城版本",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m1",
+          "name": "安兔兔",
+          "url": "https://antutu.com/doc/138979",
+          "label": "阅读页面可点选的版本",
+          "supports": "页面可点选的版本",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m2",
+          "name": "快科技",
+          "url": "https://news.mydrivers.com/1/1175/1175741.htm",
+          "label": "阅读全款预售节点",
+          "supports": "全款预售节点",
+          "publishedOn": "2026-12-24"
+        }
+      ],
+      "summarySources": [
+        "46940",
+        "m1"
+      ],
+      "detailIntro": [
+        "华为 12 月 24 日 12:08 为 nova 17 View 开放预订。商城展示红、黑、白三色，当时可选的是白色 12GB＋512GB 版本，页面尚未显示售价。",
+        "华为已预告 2027 年 1 月 5 日举行系列发布会。页面所示的预订入口、全款预售和交货需分别确认。"
+      ],
+      "caseSummary": "对阔直板手机感兴趣的顾客可先了解尺寸比例与外观，再等正式价格做选择。",
+      "media": [
+        {
+          "image": "assets/media/d24-46940-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/dfbf5d86-7b93-419a-81ba-ca8ab346909f.jpg",
+          "width": 660,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "华为 nova 17 View 预订海报",
+          "alt": "华为 nova 17 View 预订海报",
+          "credit": "华为／IT之家"
+        },
+        {
+          "image": "assets/media/d24-46940-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/adbf1ac1-4eb4-47cd-8cdb-a0380dfc9299.jpg",
+          "width": 1000,
+          "height": 804,
+          "label": "查看原始配图",
+          "caption": "华为商城可选版本及预订时间",
+          "alt": "华为商城可选版本及预订时间",
+          "credit": "华为／IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "华为｜中国｜nova 17 View 预约",
+            "conclusion": "三家观察同一官方商城。安兔兔强调可选项，快科技梳理分阶段预售。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/940.htm",
+                "text": "列出 12:08 开启预订时的白色版本和暂未公开的规格。",
+                "scope": "华为｜中国｜nova 17 View 预约",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "安兔兔",
+                "platform": "安兔兔",
+                "url": "https://antutu.com/doc/138979",
+                "text": "三色外观展示中仅白色可选，当时商城显示暂无报价。",
+                "scope": "华为｜中国｜nova 17 View 预约",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "快科技",
+                "platform": "快科技",
+                "url": "https://news.mydrivers.com/1/1175/1175741.htm",
+                "text": "补充商城显示次年 1 月 5 日进入全款预售，并区分预订与付款。",
+                "scope": "华为｜中国｜nova 17 View 预约",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "详情还缺 1 家媒体。IT之家、安兔兔、快科技已计入。其他同源转刊已合并。",
+            "searchLog": [
+              {
+                "channel": "IT之家",
+                "query": "https://www.ithome.com/1/046/940.htm",
+                "result": "已计入。列出 12:08 开启预订时的白色版本和暂未公开的规格。"
+              },
+              {
+                "channel": "安兔兔",
+                "query": "https://antutu.com/doc/138979",
+                "result": "三色外观展示中仅白色可选，当时商城显示暂无报价。"
+              },
+              {
+                "channel": "快科技",
+                "query": "https://news.mydrivers.com/1/1175/1175741.htm",
+                "result": "补充商城显示次年 1 月 5 日进入全款预售，并区分预订与付款。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "华为｜中国｜nova 17 View 预约",
+            "conclusion": "用户期待低价阔屏、直板和阔屏错峰发布，对产品线复杂程度也有疑问。",
+            "entries": [
+              {
+                "author": "嘞喉啊",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77774107&sn=64f43622aa1df0ca&appver=900",
+                "text": "希望上半年推出窄直板、下半年推阔直板，让两种握持需求都能选。",
+                "scope": "华为｜中国｜nova 17 View 预约｜产品线建议 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "憨然之嘲风",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77774037&sn=64f43622aa1df0ca&appver=900",
+                "text": "关注 nova 的阔屏产品能否比星芒系列更容易入手。",
+                "scope": "华为｜中国｜nova 17 View 预约｜价格讨论 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "cmcm08",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77774612&sn=64f43622aa1df0ca&appver=900",
+                "text": "询问阔屏形态还会推出多少个不同版本。",
+                "scope": "华为｜中国｜nova 17 View 预约｜版本比较 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "小智好",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77773973&sn=64f43622aa1df0ca&appver=900",
+                "text": "建议把阔屏下放到更便宜的畅享系列，哪怕使用 TFT 屏。",
+                "scope": "华为｜中国｜nova 17 View 预约｜预算讨论 · 公开留言",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      },
+      "why": "车企新色预热页可并列展示效果图、当前能订的颜色和正式开售时间，避免顾客到店发现样车与可订配置有出入。"
+    },
+    {
+      "id": "mijia-case-d24",
+      "brand": "米家",
+      "category": "出行用品",
+      "title": "米家侧翻盖旅行箱 2 上市，449 元到手价主推狭窄空间取物",
+      "facts": "12 月 24 日，米家侧翻盖旅行箱 2 在中国开售。建议零售价 549 元，发布时到手价 449 元。箱盖与主仓按 1:9 分配空间，支持侧开和对半开。",
+      "eventDate": "2026-12-24",
+      "topics": [
+        "出行用品"
+      ],
+      "sources": [
+        {
+          "id": "46676",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/676.htm",
+          "label": "阅读开盖方式和仓体比例",
+          "supports": "开盖方式和仓体比例",
+          "publishedOn": "2026-12-24"
+        },
+        {
+          "id": "m1",
+          "name": "ITBear",
+          "url": "https://www.itbear.com.cn/html/2026-12/1641412.html",
+          "label": "阅读价格、轮组与短途使用",
+          "supports": "价格、轮组与短途使用",
+          "publishedOn": "2026-12-24"
+        }
+      ],
+      "summarySources": [
+        "46676",
+        "m1"
+      ],
+      "detailIntro": [
+        "12 月 24 日，米家侧翻盖旅行箱 2 在中国开售。建议零售价 549 元，发布时到手价 449 元。箱盖与主仓按 1:9 分配空间，支持侧开和对半开。",
+        "前盖可调节角度，内袋可做干湿分离，轮组直径 55 毫米。旅客在酒店窄过道里取一件衣服需要多少展开空间，是门店可以现场展示的卖点。"
+      ],
+      "caseSummary": "新品把开合动作与短途出行直接联系起来，旧款用户也提出拉链转角、轮噪和清洁等问题。",
+      "media": [
+        {
+          "image": "assets/media/d24-46676-1.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/b741bc93-df69-4212-98a1-248bacb02ee1.png",
+          "width": 750,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "米家旅行箱品牌海报与到手价",
+          "alt": "米家旅行箱品牌海报与到手价",
+          "credit": "米家／IT之家"
+        },
+        {
+          "image": "assets/media/d24-46676-2.jpg",
+          "url": "https://img.ithome.com/newsuploadfiles/2026/12/9c511671-aea7-4104-982b-fb7287346e81.jpg",
+          "width": 361,
+          "height": 1000,
+          "label": "查看原始配图",
+          "caption": "旅行箱开盖和收纳展示",
+          "alt": "旅行箱开盖和收纳展示",
+          "credit": "米家／IT之家"
+        }
+      ],
+      "feedback": {
+        "groups": [
+          {
+            "kind": "market",
+            "focus": "米家｜中国｜侧翻盖旅行箱 2",
+            "conclusion": "两家共同引用米家发布资料，IT之家解释箱体分区，ITBear 核对轮径与使用场景。",
+            "entries": [
+              {
+                "author": "IT之家",
+                "platform": "IT之家",
+                "url": "https://www.ithome.com/1/046/676.htm",
+                "text": "介绍侧开盖的调节角度、深仓和前盖干湿分离设计。",
+                "scope": "米家｜中国｜侧翻盖旅行箱 2",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "ITBear",
+                "platform": "ITBear",
+                "url": "https://www.itbear.com.cn/html/2026-12/1641412.html",
+                "text": "列出 549 元建议价与 449 元到手价，补充直径 55 毫米的轮组和三至五天出行场景。",
+                "scope": "米家｜中国｜侧翻盖旅行箱 2",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": [],
+            "shortfall": "还缺 2 家媒体。已查IT之家、ITBear。什么值得买：检索到前代和其他尺寸的商品信息，无法直接核对二代规格。",
+            "searchLog": [
+              {
+                "channel": "IT之家",
+                "query": "https://www.ithome.com/1/046/676.htm",
+                "result": "已计入。介绍侧开盖的调节角度、深仓和前盖干湿分离设计。"
+              },
+              {
+                "channel": "ITBear",
+                "query": "https://www.itbear.com.cn/html/2026-12/1641412.html",
+                "result": "列出 549 元建议价与 449 元到手价，补充直径 55 毫米的轮组和三至五天出行场景。"
+              },
+              {
+                "channel": "什么值得买",
+                "query": "米家侧翻盖旅行箱 2 449 静音轮",
+                "result": "检索到前代和其他尺寸的商品信息，无法直接核对二代规格。"
+              }
+            ]
+          },
+          {
+            "kind": "users",
+            "focus": "米家｜中国｜侧翻盖旅行箱 2",
+            "conclusion": "有人问能否带进客舱，旧款用户提到拉链拐角难拉、轮组安静以及箱体难清理。",
+            "entries": [
+              {
+                "author": "fallenn",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77772062&sn=8cfd22547dc26948&appver=900",
+                "text": "喜欢侧开盖，但称旧箱的拉链到了拐角特别难拉。",
+                "scope": "米家｜中国｜侧翻盖旅行箱 2｜一代使用者自述 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "PandaLee",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77771525&sn=8cfd22547dc26948&appver=900",
+                "text": "称家中行李箱已用六七年，近几年每周出差都带，最困扰的是清理不方便。",
+                "scope": "米家｜中国｜侧翻盖旅行箱 2｜小米前序箱包用户 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "L先森i",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77771700&sn=8cfd22547dc26948&appver=900",
+                "text": "出差一直用小米 20 英寸箱子，认为轮子安静、耐用。",
+                "scope": "米家｜中国｜侧翻盖旅行箱 2｜2019 年购买旧款用户 · 公开留言",
+                "date": "2026-12-24"
+              },
+              {
+                "author": "yi猪小伊",
+                "platform": "IT之家评论",
+                "url": "https://cmt.ithome.com/api/webcomment/getcommentcontent?commentId=77771365&sn=8cfd22547dc26948&appver=900",
+                "text": "想确认这款箱子能否直接带进客舱。",
+                "scope": "米家｜中国｜侧翻盖旅行箱 2｜选购询问 · 公开留言",
+                "date": "2026-12-24"
+              }
+            ],
+            "detailEntries": []
+          }
+        ]
+      },
+      "why": "车企可在商场展位摆出标准登机箱和婴儿车，让顾客在有限车位里试一次单手开尾门和取物。"
+    }
+  ],
+  "reading": {
+    "points": [
+      {
+        "title": "交付以后的承诺要能按车查询",
+        "text": "蔚来需要按生产日期、车机版本和通信模块定位受影响车辆。理想 L6 的后装套件又受电子架构限制。阿维塔可让车主输入车辆信息后同时看到适配结果、过渡期操作与门店预约入口，减少客服反复询问。",
+        "cases": [
+          {
+            "id": "nio-sos-d24",
+            "sources": [
+              "47067",
+              "m1"
+            ]
+          },
+          {
+            "id": "li-l6-mirror-d24",
+            "sources": [
+              "47224",
+              "m1"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "把发布节点对应到客户能做的动作",
+        "text": "极氪已给出意向金抵扣规则，坦克只开放意向登记，华为展示了暂不可选的配色。对外页面可把留下联系方式、支付意向金、锁定配置和开始交付分别列出，按当天进展更新按钮。",
+        "cases": [
+          {
+            "id": "zeekr-order-d24",
+            "sources": [
+              "46950",
+              "m1"
+            ]
+          },
+          {
+            "id": "tank-gf-d24",
+            "sources": [
+              "47195",
+              "m1"
+            ]
+          },
+          {
+            "id": "nova-view-d24",
+            "sources": [
+              "46940",
+              "m1"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "从用户最常遇到的限制出发设计演示",
+        "text": "比亚迪轻卡补电要考虑站点限高，米家旅行箱要在狭窄空间打开，武汉旗舰店把人车家联动搬到店内。车企可以请顾客带着自己的行李试装，在标明尺寸的车位里测试尾门和取物空间。",
+        "cases": [
+          {
+            "id": "byd-t5-sf-d24",
+            "sources": [
+              "47066",
+              "m1"
+            ]
+          },
+          {
+            "id": "xiaomi-wuhan-d24",
+            "sources": [
+              "46668",
+              "m1",
+              "doc"
+            ]
+          },
+          {
+            "id": "mijia-case-d24",
+            "sources": [
+              "46676",
+              "m1"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
